@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "9feadf168e805eb1",
-  "map.json": "33ca9314169f0698"
+  "history.json": "690439dff09a03b0",
+  "map.json": "130f4d4f1395dd17"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T05:31:26Z",
+ "measuredAt": "2026-12-01T05:45:26Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T05:30:26Z",
-  "revision": "b3d6962c4d843f8602e2641189458897fa107263",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46583458439",
-  "title": "Split EA SND files from the UEFA and FIFA 2005 maps; SND flags row (GV4E69-rev0) (#83)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b3d6962c4d843f8602e2641189458897fa107263"
+  "committedAt": "2026-12-01T05:44:33Z",
+  "revision": "2303fcfc7c8482ba1881b8f0dcd67780bb71e9e8",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46585180067",
+  "title": "Split the last map-checked EA files: realmemcard, spch, eaglutilSN; their flags (GV4E69-rev0) (#84)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2303fcfc7c8482ba1881b8f0dcd67780bb71e9e8"
  },
  "summary": {
   "code": {
@@ -32,8 +32,8 @@
   },
   "files": {
    "exact": 226,
-   "named": 394,
-   "total": 517
+   "named": 400,
+   "total": 526
   },
   "functions": {
    "exact": 1125,
