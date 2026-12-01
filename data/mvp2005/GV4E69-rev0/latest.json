@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "14dce0393249a027",
-  "map.json": "1d23a84c3d63fa4e"
+  "history.json": "d5a3bfff01de9361",
+  "map.json": "644cc21624554e42"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T15:48:07Z",
+ "measuredAt": "2026-12-01T15:50:35Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T15:47:14Z",
-  "revision": "efcd0e8508072da5bf2be8883693254189df9cee",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46683291577",
-  "title": "linkonce_data.py: leave compiler-made functions (.gnu.linkonce.t) to the DOL's pool (gameplay, GV4E69-rev0) (#97)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/efcd0e8508072da5bf2be8883693254189df9cee"
+  "committedAt": "2026-12-01T15:49:40Z",
+  "revision": "5225be62cacdd2f20298e496db4e845fcb9f430d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46683783924",
+  "title": "ball.cpp tuning records cBall/cBallTunables and the shared gamelib headers (ai_all, GV4E69-rev0) (#99)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5225be62cacdd2f20298e496db4e845fcb9f430d"
  },
  "summary": {
   "code": {
-   "fuzzy": 261119.64000164001,
+   "fuzzy": 262279.64000164,
    "linked": 248460,
-   "matched": 258968,
+   "matched": 260128,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 532
   },
   "functions": {
-   "exact": 1174,
-   "named": 1263,
+   "exact": 1190,
+   "named": 1298,
    "total": 24150
   }
  },
