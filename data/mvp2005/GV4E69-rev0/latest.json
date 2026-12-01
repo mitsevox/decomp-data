@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "db60354e6d456542",
-  "map.json": "521f7dbd5ad5846b"
+  "history.json": "2fbef4efdc32544d",
+  "map.json": "f4709fd10b8bd147"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:23:20Z",
+ "measuredAt": "2026-12-01T20:26:37Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:22:21Z",
-  "revision": "aaac0d95ba653aba835f179cdcb6d36626af85a9",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46736972154",
-  "title": "Pitcher AI list lookups and +0x18 accessors (pitcher_all, GV4E69-rev0) (#162)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/aaac0d95ba653aba835f179cdcb6d36626af85a9"
+  "committedAt": "2026-12-01T20:25:43Z",
+  "revision": "6e6e9f532761828a52524dc2d69f2db1cf48a7a0",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46737600884",
+  "title": "Three runner-watch methods (player_all, GV4E69-rev0) (#164)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6e6e9f532761828a52524dc2d69f2db1cf48a7a0"
  },
  "summary": {
   "code": {
-   "fuzzy": 329226.39989959996,
+   "fuzzy": 329481.1198996,
    "linked": 248460,
-   "matched": 316736,
+   "matched": 316904,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1651,
-   "named": 1935,
+   "exact": 1653,
+   "named": 1940,
    "total": 24150
   }
  },
