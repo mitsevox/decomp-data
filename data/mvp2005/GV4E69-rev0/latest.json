@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "1554cd35a8afc650",
-  "map.json": "61782d38f361e7c0"
+  "history.json": "db60354e6d456542",
+  "map.json": "521f7dbd5ad5846b"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:20:06Z",
+ "measuredAt": "2026-12-01T20:23:20Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:19:05Z",
-  "revision": "2a8b75d51634fb28d1fc1d33adeb6fb757a07a2c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46736346830",
-  "title": "cBatterAI and cBatterAICPU: point getters, a reset and two timing tests (batter_all, GV4E69-rev0) (#161)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2a8b75d51634fb28d1fc1d33adeb6fb757a07a2c"
+  "committedAt": "2026-12-01T20:22:21Z",
+  "revision": "aaac0d95ba653aba835f179cdcb6d36626af85a9",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46736972154",
+  "title": "Pitcher AI list lookups and +0x18 accessors (pitcher_all, GV4E69-rev0) (#162)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/aaac0d95ba653aba835f179cdcb6d36626af85a9"
  },
  "summary": {
   "code": {
-   "fuzzy": 329102.39989959996,
+   "fuzzy": 329226.39989959996,
    "linked": 248460,
-   "matched": 316612,
+   "matched": 316736,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1646,
-   "named": 1930,
+   "exact": 1651,
+   "named": 1935,
    "total": 24150
   }
  },
