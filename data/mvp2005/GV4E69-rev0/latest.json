@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "ef6384c2096e0e07",
-  "map.json": "2f59d09f5f20ccdd"
+  "history.json": "21c3925211f7630c",
+  "map.json": "b594465fabf47794"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T18:12:33Z",
+ "measuredAt": "2026-12-01T18:18:31Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T18:11:32Z",
-  "revision": "306b1de811407e7fe6c9b909c6dbc4dccbbcbf49",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46711862229",
-  "title": "cBallFlight::SetStart (ai_all, GV4E69-rev0) (#128)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/306b1de811407e7fe6c9b909c6dbc4dccbbcbf49"
+  "committedAt": "2026-12-01T18:17:32Z",
+  "revision": "8234cb22c6dca230f28a29b704926bdf0de503e7",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46713016092",
+  "title": "cBatterAIUnk8 and cBatterAICPUUnk6C: eight small functions (batter_all, GV4E69-rev0) (#130)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/8234cb22c6dca230f28a29b704926bdf0de503e7"
  },
  "summary": {
   "code": {
-   "fuzzy": 294116.9200402,
+   "fuzzy": 294760.9200402,
    "linked": 248460,
-   "matched": 288924,
+   "matched": 289568,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1444,
-   "named": 1661,
+   "exact": 1454,
+   "named": 1674,
    "total": 24150
   }
  },
