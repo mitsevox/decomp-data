@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "0d236c9f22044c1b",
-  "map.json": "4a564b6cf055ce76"
+  "history.json": "51e8062d74ce0847",
+  "map.json": "534cd81b4c162e0b"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:01:49Z",
+ "measuredAt": "2026-12-01T16:08:32Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:00:41Z",
-  "revision": "b11a56379971aeb26ba657c695768388c7e2a95b",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46686006480",
-  "title": "Merge evidence.tsv with git's union driver, reject duplicate rows, record the refresh rule (tools, GV4E69-rev0) (#103)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b11a56379971aeb26ba657c695768388c7e2a95b"
+  "committedAt": "2026-12-01T16:07:23Z",
+  "revision": "3b3c0277497ea647eed6159dd1ae71908681419e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46687356309",
+  "title": "animactor.cpp: cAnimActor 18/20 (animation_all, GV4E69-rev0) (#101)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/3b3c0277497ea647eed6159dd1ae71908681419e"
  },
  "summary": {
   "code": {
-   "fuzzy": 266471.64000164,
+   "fuzzy": 268534.51999244,
    "linked": 248460,
-   "matched": 264320,
+   "matched": 266012,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 533
   },
   "functions": {
-   "exact": 1234,
-   "named": 1345,
+   "exact": 1252,
+   "named": 1385,
    "total": 24150
   }
  },
