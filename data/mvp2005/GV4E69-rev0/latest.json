@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "5a15b75cf026049e",
-  "map.json": "6bc62219a7091017"
+  "history.json": "e6cea62c8992ad62",
+  "map.json": "b5c481a4d69a0610"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T19:48:35Z",
+ "measuredAt": "2026-12-01T19:52:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T19:47:29Z",
-  "revision": "eb5d211bde42fe815099ab5b1316aa6ef8b5e82d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46730334646",
-  "title": "Placeholder list: offset-named unions too (tools; GV4E69-rev0) (#153)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/eb5d211bde42fe815099ab5b1316aa6ef8b5e82d"
+  "committedAt": "2026-12-01T19:51:45Z",
+  "revision": "84b9ee59788b99cb336805257c2a3fd3b6533031",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46731152408",
+  "title": "cLinearChooser, cLinearList: the list and the small functions (animation_all, GV4E69-rev0) (#154)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/84b9ee59788b99cb336805257c2a3fd3b6533031"
  },
  "summary": {
   "code": {
-   "fuzzy": 322882.39989959996,
+   "fuzzy": 324202.39989959996,
    "linked": 248460,
-   "matched": 310392,
+   "matched": 311712,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1592,
-   "named": 1857,
+   "exact": 1604,
+   "named": 1870,
    "total": 24150
   }
  },
