@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "00668d57fada1148",
-  "map.json": "9b0565ae68e79c4e"
+  "history.json": "1554cd35a8afc650",
+  "map.json": "61782d38f361e7c0"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:17:12Z",
+ "measuredAt": "2026-12-01T20:20:06Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:16:07Z",
-  "revision": "81c03a2c5515942c0af46cdaeb10eafde4ed9b4e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46735777777",
-  "title": "cLinearList::Choose: pick or blend by a value (animation_all, GV4E69-rev0) (#160)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/81c03a2c5515942c0af46cdaeb10eafde4ed9b4e"
+  "committedAt": "2026-12-01T20:19:05Z",
+  "revision": "2a8b75d51634fb28d1fc1d33adeb6fb757a07a2c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46736346830",
+  "title": "cBatterAI and cBatterAICPU: point getters, a reset and two timing tests (batter_all, GV4E69-rev0) (#161)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2a8b75d51634fb28d1fc1d33adeb6fb757a07a2c"
  },
  "summary": {
   "code": {
-   "fuzzy": 328674.39989959996,
+   "fuzzy": 329102.39989959996,
    "linked": 248460,
-   "matched": 316184,
+   "matched": 316612,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1641,
-   "named": 1925,
+   "exact": 1646,
+   "named": 1930,
    "total": 24150
   }
  },
