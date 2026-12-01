@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "c178bd1038e358b6",
+  "history.json": "ed23bf263f1e0cf8",
   "map.json": "531d09ef703f32e2"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T03:17:18Z",
+ "measuredAt": "2026-12-01T03:21:10Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T03:16:20Z",
-  "revision": "8a869b23fa641545a3d5c397145e445e3c73e5db",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46567294894",
-  "title": "Kit sync 2026-11-09: constant check, evidence regime B, kit files (GV4E69-rev0) (#74)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8a869b23fa641545a3d5c397145e445e3c73e5db"
+  "committedAt": "2026-12-01T03:20:14Z",
+  "revision": "4fb343bc06e3a69f8d072e9c2ee072ab366b179d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46567774214",
+  "title": "MATCH notes out of source into evidence.tsv; library imports exempt from the fake-match ban (GV4E69-rev0) (#75)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/4fb343bc06e3a69f8d072e9c2ee072ab366b179d"
  },
  "summary": {
   "code": {
