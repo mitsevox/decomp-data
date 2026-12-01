@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d25f9725307e786e",
-  "map.json": "f31db1b661d520df"
+  "history.json": "ff5263c94d16ff00",
+  "map.json": "6cd2acf6d68b8327"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T17:33:35Z",
+ "measuredAt": "2026-12-01T17:43:25Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T17:32:37Z",
-  "revision": "43ea2c1de7633eda5762df011d426c211ed72e53",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46704378241",
-  "title": "Match geomspheregroup.cpp in the geomlib unit (GeomSphereGroup, 11 of 11) (GV4E69-rev0) (#118)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/43ea2c1de7633eda5762df011d426c211ed72e53"
+  "committedAt": "2026-12-01T17:42:24Z",
+  "revision": "b38b8430717fa2b60170cfe91a75bfdfe42806cb",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46706281733",
+  "title": "Fielder alignment lookups: GetSpot, GetFixedSpot, UsesFixedSpot (fielder_all, GV4E69-rev0) (#121)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/b38b8430717fa2b60170cfe91a75bfdfe42806cb"
  },
  "summary": {
   "code": {
-   "fuzzy": 283405.3200506,
+   "fuzzy": 285477.3200506,
    "linked": 248460,
-   "matched": 278428,
+   "matched": 280500,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1366,
-   "named": 1545,
+   "exact": 1382,
+   "named": 1567,
    "total": 24150
   }
  },
