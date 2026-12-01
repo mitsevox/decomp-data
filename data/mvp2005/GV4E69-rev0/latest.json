@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "290e08588b8111c9",
-  "map.json": "698f755cee5b48fa"
+  "history.json": "fcee47ef76495ae8",
+  "map.json": "71fbd13f81fdc2a5"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T19:14:19Z",
+ "measuredAt": "2026-12-01T19:17:33Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T19:13:11Z",
-  "revision": "e21e458471fcaa010ef3c3e034c9652641bb96d8",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46723803256",
-  "title": "Pitch accuracy and edge checks: IsOnEdge, AreCloseOnEdge, IsExtremeAccuracy, GetAccuracy (pitcher_all, GV4E69-rev0) (#143)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e21e458471fcaa010ef3c3e034c9652641bb96d8"
+  "committedAt": "2026-12-01T19:16:17Z",
+  "revision": "1b0d0ede3ab79b27b4b1f64e5ba682295bccf790",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46724399566",
+  "title": "cBatterAICPU constructor and setup, two small calls (batter_all, GV4E69-rev0) (#144)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1b0d0ede3ab79b27b4b1f64e5ba682295bccf790"
  },
  "summary": {
   "code": {
-   "fuzzy": 310996.7999196,
+   "fuzzy": 311216.7999196,
    "linked": 248460,
-   "matched": 300508,
+   "matched": 300728,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1528,
-   "named": 1776,
+   "exact": 1532,
+   "named": 1780,
    "total": 24150
   }
  },
