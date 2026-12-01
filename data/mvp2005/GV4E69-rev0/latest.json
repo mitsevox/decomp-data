@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "97d74e9250a7c0c9",
-  "map.json": "2a6fbb1e5ac9e084"
+  "history.json": "c95f1a79cdede6bc",
+  "map.json": "7329acaa0b70db08"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T14:36:07Z",
+ "measuredAt": "2026-12-01T14:44:42Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T14:29:58Z",
-  "revision": "c9bdf1b46ac296bae48cece21fb9d9f129ca5fc2",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46668086589",
-  "title": "geomlib as one unit (geomlib_all.cpp) with geomray.cpp 6/6 (GV4E69-rev0) (#87)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/c9bdf1b46ac296bae48cece21fb9d9f129ca5fc2"
+  "committedAt": "2026-12-01T14:43:52Z",
+  "revision": "d0899fdb70b6e00e7c3c8cffb12e8725f368edba",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46670761177",
+  "title": "Split the seven gameplay objects: ai, batter, fielder, pitcher, player, runner, animation (GV4E69-rev0) (#88)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/d0899fdb70b6e00e7c3c8cffb12e8725f368edba"
  },
  "summary": {
   "code": {
@@ -32,8 +32,8 @@
   },
   "files": {
    "exact": 225,
-   "named": 399,
-   "total": 524
+   "named": 406,
+   "total": 532
   },
   "functions": {
    "exact": 1131,
