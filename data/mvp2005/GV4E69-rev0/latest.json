@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "2676183c8609d5df",
-  "map.json": "6637eedb6ae99d16"
+  "history.json": "00668d57fada1148",
+  "map.json": "9b0565ae68e79c4e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:10:50Z",
+ "measuredAt": "2026-12-01T20:17:12Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:09:50Z",
-  "revision": "2d72bf6374b1a878227eb9e4bc6416f60bcba5fa",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46734581005",
-  "title": "Runner watch constructor and record helpers, +0xA0C part constructor (player_all, GV4E69-rev0) (#159)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2d72bf6374b1a878227eb9e4bc6416f60bcba5fa"
+  "committedAt": "2026-12-01T20:16:07Z",
+  "revision": "81c03a2c5515942c0af46cdaeb10eafde4ed9b4e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46735777777",
+  "title": "cLinearList::Choose: pick or blend by a value (animation_all, GV4E69-rev0) (#160)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/81c03a2c5515942c0af46cdaeb10eafde4ed9b4e"
  },
  "summary": {
   "code": {
-   "fuzzy": 327574.39989959996,
+   "fuzzy": 328674.39989959996,
    "linked": 248460,
-   "matched": 315084,
+   "matched": 316184,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1640,
-   "named": 1921,
+   "exact": 1641,
+   "named": 1925,
    "total": 24150
   }
  },
