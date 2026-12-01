@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "ed23bf263f1e0cf8",
-  "map.json": "531d09ef703f32e2"
+  "history.json": "fceda5615a73440e",
+  "map.json": "6aab2739f0ed15e4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T03:21:10Z",
+ "measuredAt": "2026-12-01T04:10:13Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T03:20:14Z",
-  "revision": "4fb343bc06e3a69f8d072e9c2ee072ab366b179d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46567774214",
-  "title": "MATCH notes out of source into evidence.tsv; library imports exempt from the fake-match ban (GV4E69-rev0) (#75)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/4fb343bc06e3a69f8d072e9c2ee072ab366b179d"
+  "committedAt": "2026-12-01T04:09:19Z",
+  "revision": "d507608d03d88d8622bdfc38e28b32f726aaa154",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46573688106",
+  "title": "Split realcore files (realfile, realsystem, realmath) from the FIFA/UEFA maps; realcore flags (GV4E69-rev0) (#77)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/d507608d03d88d8622bdfc38e28b32f726aaa154"
  },
  "summary": {
   "code": {
@@ -32,8 +32,8 @@
   },
   "files": {
    "exact": 226,
-   "named": 228,
-   "total": 305
+   "named": 248,
+   "total": 337
   },
   "functions": {
    "exact": 1125,
