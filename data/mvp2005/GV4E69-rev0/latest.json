@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "fceda5615a73440e",
-  "map.json": "6aab2739f0ed15e4"
+  "history.json": "f5a57996d85eefcb",
+  "map.json": "ab05232eef7918ce"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T04:10:13Z",
+ "measuredAt": "2026-12-01T04:39:09Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T04:09:19Z",
-  "revision": "d507608d03d88d8622bdfc38e28b32f726aaa154",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46573688106",
-  "title": "Split realcore files (realfile, realsystem, realmath) from the FIFA/UEFA maps; realcore flags (GV4E69-rev0) (#77)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/d507608d03d88d8622bdfc38e28b32f726aaa154"
+  "committedAt": "2026-12-01T04:38:10Z",
+  "revision": "f4f184ef094a24d646bed70d7fd9e5bf69e94cc7",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46577154361",
+  "title": "Split realgraph realshape and realfont files; their flags (GV4E69-rev0) (#79)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f4f184ef094a24d646bed70d7fd9e5bf69e94cc7"
  },
  "summary": {
   "code": {
@@ -32,8 +32,8 @@
   },
   "files": {
    "exact": 226,
-   "named": 248,
-   "total": 337
+   "named": 276,
+   "total": 377
   },
   "functions": {
    "exact": 1125,
