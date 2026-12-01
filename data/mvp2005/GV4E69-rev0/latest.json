@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "2e1014a0d9fa94cf",
+  "history.json": "4a31b69c7930a951",
   "map.json": "2faec13ca48972f1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T14:50:30Z",
+ "measuredAt": "2026-12-01T15:03:04Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T14:49:28Z",
-  "revision": "421ffb54c69349a75bb4dba9d454365fbc83776d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46671842013",
-  "title": "Match geomsphere.cpp in the geomlib unit (GeomSphere, 4 of 5) (GV4E69-rev0) (#89)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/421ffb54c69349a75bb4dba9d454365fbc83776d"
+  "committedAt": "2026-12-01T15:01:57Z",
+  "revision": "fc0ae656c8ea8bc17593fabd35f6e8bea5e4b6b7",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46674255940",
+  "title": "geomlib: build with -ffast-math, write its float tests plainly (common/geomlib/geomlib_all.cpp) (GV4E69-rev0) (#93)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/fc0ae656c8ea8bc17593fabd35f6e8bea5e4b6b7"
  },
  "summary": {
   "code": {
