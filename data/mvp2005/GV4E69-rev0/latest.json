@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "4837c47067137d90",
-  "map.json": "534cd81b4c162e0b"
+  "history.json": "61e4e8d2fdf60a21",
+  "map.json": "275c0327ab95d057"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:11:47Z",
+ "measuredAt": "2026-12-01T16:15:43Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:10:45Z",
-  "revision": "f5e3793faa2db4677582b68d541edf6283402aec",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46688030824",
-  "title": "linkonce_data.py: compare sizes, fail closed on unknown relocations (gameplay, GV4E69-rev0) (#105)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/f5e3793faa2db4677582b68d541edf6283402aec"
+  "committedAt": "2026-12-01T16:14:45Z",
+  "revision": "18c59965d8c9e79b4de477929cbe7eb789d252d5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46688819251",
+  "title": "cBatterAI: six AI-manager event handlers (batter_all, GV4E69-rev0) (#106)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/18c59965d8c9e79b4de477929cbe7eb789d252d5"
  },
  "summary": {
   "code": {
-   "fuzzy": 268534.51999244,
+   "fuzzy": 269002.51999244,
    "linked": 248460,
-   "matched": 266012,
+   "matched": 266480,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 533
   },
   "functions": {
-   "exact": 1252,
-   "named": 1385,
+   "exact": 1258,
+   "named": 1398,
    "total": 24150
   }
  },
