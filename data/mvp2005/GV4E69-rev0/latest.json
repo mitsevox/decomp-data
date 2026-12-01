@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "86bd941c43b17627",
-  "map.json": "54242c3425f48426"
+  "history.json": "092f6c128fdde758",
+  "map.json": "df052c693925742c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:28:26Z",
+ "measuredAt": "2026-12-01T16:32:59Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:27:00Z",
-  "revision": "bb19584869bf4249d30bd1bcd6208b594383fc1f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46691308021",
-  "title": "cBatterTunable: 15 of 16 functions (batter_all, GV4E69-rev0) (#110)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/bb19584869bf4249d30bd1bcd6208b594383fc1f"
+  "committedAt": "2026-12-01T16:32:01Z",
+  "revision": "2fb1cc40d1f0e2472560c0d7be68f5760b0c6571",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46692334873",
+  "title": "cPitcherTunables and cParsable/cSpline/AddParsable (pitcher_all, GV4E69-rev0) (#108)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2fb1cc40d1f0e2472560c0d7be68f5760b0c6571"
  },
  "summary": {
   "code": {
-   "fuzzy": 272329.92004044,
+   "fuzzy": 273441.92004044,
    "linked": 248460,
-   "matched": 268440,
+   "matched": 269552,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 533
   },
   "functions": {
-   "exact": 1280,
-   "named": 1429,
+   "exact": 1287,
+   "named": 1437,
    "total": 24150
   }
  },
