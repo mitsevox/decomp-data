@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "1007dccc7bc0a4e6",
-  "map.json": "33f7a02ab3c3236c"
+  "history.json": "8eababf00914848e",
+  "map.json": "db0f05d69a7df9be"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T18:21:59Z",
+ "measuredAt": "2026-12-01T18:25:16Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T18:21:05Z",
-  "revision": "aeafce5c638a97a0eeb607554dde45fac3028f89",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46713710829",
-  "title": "cBallState::IsRunning; gIdentityQuat is the zero quaternion (ai_all, GV4E69-rev0) (#131)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/aeafce5c638a97a0eeb607554dde45fac3028f89"
+  "committedAt": "2026-12-01T18:24:14Z",
+  "revision": "3396d9e0f967b833cd27f459e4123b5745c12654",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46714330757",
+  "title": "cBallFlight::SelectUnkAF8 and IsWithinLimit (ai_all, GV4E69-rev0) (#132)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/3396d9e0f967b833cd27f459e4123b5745c12654"
  },
  "summary": {
   "code": {
-   "fuzzy": 294816.9200402,
+   "fuzzy": 294960.9200402,
    "linked": 248460,
-   "matched": 289624,
+   "matched": 289768,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1455,
-   "named": 1675,
+   "exact": 1457,
+   "named": 1677,
    "total": 24150
   }
  },
