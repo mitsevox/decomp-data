@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "690439dff09a03b0",
+  "history.json": "1796cca5b7700297",
   "map.json": "130f4d4f1395dd17"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T05:45:26Z",
+ "measuredAt": "2026-12-01T05:56:41Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T05:44:33Z",
-  "revision": "2303fcfc7c8482ba1881b8f0dcd67780bb71e9e8",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46585180067",
-  "title": "Split the last map-checked EA files: realmemcard, spch, eaglutilSN; their flags (GV4E69-rev0) (#84)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2303fcfc7c8482ba1881b8f0dcd67780bb71e9e8"
+  "committedAt": "2026-12-01T05:55:44Z",
+  "revision": "f37c69314f91bd4ac3140913a271382bd0c92f88",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46586562859",
+  "title": "Settle four review notes from the EA library mapping pass (GV4E69-rev0) (#85)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f37c69314f91bd4ac3140913a271382bd0c92f88"
  },
  "summary": {
   "code": {
