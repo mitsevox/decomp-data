@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "a5ea5008c185dc8a",
-  "map.json": "8f1ceeec68b64f09"
+  "history.json": "6ab8cc6c98848c6b",
+  "map.json": "7f776d89e88ddbf1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T17:21:06Z",
+ "measuredAt": "2026-12-01T17:24:08Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T17:19:58Z",
-  "revision": "9196d2881bb413ed482d8bbb177749e11ef5537b",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46701905984",
-  "title": "Fielder alignment manager: cDefensiveAlignments constructor and destructor (fielder_all, GV4E69-rev0) (#116)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/9196d2881bb413ed482d8bbb177749e11ef5537b"
+  "committedAt": "2026-12-01T17:23:01Z",
+  "revision": "721133efcedd80b1b2f9b0686de6c45ae67cccb5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46702503911",
+  "title": "cBatterAIUnkE0 and cAIBase header (batter_all, GV4E69-rev0) (#114)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/721133efcedd80b1b2f9b0686de6c45ae67cccb5"
  },
  "summary": {
   "code": {
-   "fuzzy": 280981.3200506,
+   "fuzzy": 281081.3200506,
    "linked": 248460,
-   "matched": 276004,
+   "matched": 276104,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1350,
-   "named": 1532,
+   "exact": 1355,
+   "named": 1534,
    "total": 24150
   }
  },
