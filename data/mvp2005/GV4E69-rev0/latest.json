@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "4e5f7bbdd0393764",
-  "map.json": "acc0748e75b3035a"
+  "history.json": "1b5f80604f6cde59",
+  "map.json": "501903b674474365"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T19:56:22Z",
+ "measuredAt": "2026-12-01T19:59:25Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T19:55:14Z",
-  "revision": "993387e04b853eb5fe3e76f4c8ec577989cdb52d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46731805778",
-  "title": "Write the intersection-test table: RegisterTests and the swapped tests (geomlib_all, GV4E69-rev0) (#155)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/993387e04b853eb5fe3e76f4c8ec577989cdb52d"
+  "committedAt": "2026-12-01T19:58:22Z",
+  "revision": "ef8dc70d6755c024c9089f8010fc081b1616e89b",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46732384495",
+  "title": "Pitch effectiveness and its debug override: GetEffectiveness (pitcher_all, GV4E69-rev0) (#156)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ef8dc70d6755c024c9089f8010fc081b1616e89b"
  },
  "summary": {
   "code": {
-   "fuzzy": 325810.39989959996,
+   "fuzzy": 325850.39989959996,
    "linked": 248460,
-   "matched": 313320,
+   "matched": 313360,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1616,
-   "named": 1893,
+   "exact": 1617,
+   "named": 1894,
    "total": 24150
   }
  },
