@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "43fb92f01bbe82c4",
-  "map.json": "12bb65433f2ba8ce"
+  "history.json": "290e08588b8111c9",
+  "map.json": "698f755cee5b48fa"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T19:11:08Z",
+ "measuredAt": "2026-12-01T19:14:19Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T19:10:02Z",
-  "revision": "80e45fa2b0876eea168e87f745c76e2af5176bbe",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46723194179",
-  "title": "Runner watch resets, the +0xA0C part's Reset, cPlayer::Unk80242E28 (player_all, GV4E69-rev0) (#142)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/80e45fa2b0876eea168e87f745c76e2af5176bbe"
+  "committedAt": "2026-12-01T19:13:11Z",
+  "revision": "e21e458471fcaa010ef3c3e034c9652641bb96d8",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46723803256",
+  "title": "Pitch accuracy and edge checks: IsOnEdge, AreCloseOnEdge, IsExtremeAccuracy, GetAccuracy (pitcher_all, GV4E69-rev0) (#143)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/e21e458471fcaa010ef3c3e034c9652641bb96d8"
  },
  "summary": {
   "code": {
-   "fuzzy": 310576.7999196,
+   "fuzzy": 310996.7999196,
    "linked": 248460,
-   "matched": 300088,
+   "matched": 300508,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1524,
-   "named": 1772,
+   "exact": 1528,
+   "named": 1776,
    "total": 24150
   }
  },
