@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "51e8062d74ce0847",
+  "history.json": "4837c47067137d90",
   "map.json": "534cd81b4c162e0b"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:08:32Z",
+ "measuredAt": "2026-12-01T16:11:47Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:07:23Z",
-  "revision": "3b3c0277497ea647eed6159dd1ae71908681419e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46687356309",
-  "title": "animactor.cpp: cAnimActor 18/20 (animation_all, GV4E69-rev0) (#101)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/3b3c0277497ea647eed6159dd1ae71908681419e"
+  "committedAt": "2026-12-01T16:10:45Z",
+  "revision": "f5e3793faa2db4677582b68d541edf6283402aec",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46688030824",
+  "title": "linkonce_data.py: compare sizes, fail closed on unknown relocations (gameplay, GV4E69-rev0) (#105)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f5e3793faa2db4677582b68d541edf6283402aec"
  },
  "summary": {
   "code": {
