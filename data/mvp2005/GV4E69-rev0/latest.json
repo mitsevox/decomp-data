@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "092f6c128fdde758",
-  "map.json": "df052c693925742c"
+  "history.json": "704b3c00d7799232",
+  "map.json": "cbf01d500bcf52db"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:32:59Z",
+ "measuredAt": "2026-12-01T16:36:04Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:32:01Z",
-  "revision": "2fb1cc40d1f0e2472560c0d7be68f5760b0c6571",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46692334873",
-  "title": "cPitcherTunables and cParsable/cSpline/AddParsable (pitcher_all, GV4E69-rev0) (#108)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2fb1cc40d1f0e2472560c0d7be68f5760b0c6571"
+  "committedAt": "2026-12-01T16:35:12Z",
+  "revision": "15cdbe2ab456e178c7090ad8e703899d88cf35fb",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46692981404",
+  "title": "randomchooser.cpp, playeridchooser.cpp: cRandom, ICommonPlayerID, cSignatureChooser 47/50 (animation_all, GV4E69-rev0) (#109)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/15cdbe2ab456e178c7090ad8e703899d88cf35fb"
  },
  "summary": {
   "code": {
-   "fuzzy": 273441.92004044,
+   "fuzzy": 279849.3200506,
    "linked": 248460,
-   "matched": 269552,
+   "matched": 274872,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 533
   },
   "functions": {
-   "exact": 1287,
-   "named": 1437,
+   "exact": 1334,
+   "named": 1499,
    "total": 24150
   }
  },
