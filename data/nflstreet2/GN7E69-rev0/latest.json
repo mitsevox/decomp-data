@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "113aeb71c4ad1fa8",
-  "history.json": "8120c8248f38d014",
-  "map.json": "fae983b86bf8b6ea"
+  "contributors.json": "11669cefd7d6a67c",
+  "history.json": "eaf5faa40cbfc825",
+  "map.json": "e13b0cbb000fe6fb"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-01T03:50:22Z",
+ "measuredAt": "2026-12-01T05:43:02Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T03:46:57Z",
-  "revision": "e94c08671fca7a523cd918797412d2100070ef19",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/46571026244",
-  "title": "Land #1551 with #1549, #1550, #1553-#1557 and gate review fixes (GN7E69-rev0) (#1558)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/e94c08671fca7a523cd918797412d2100070ef19"
+  "committedAt": "2026-12-01T05:39:12Z",
+  "revision": "2c1c9b2eab3220348f8be8aa99e4785c379907a0",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/46584528978",
+  "title": "cu_8008E978.cpp: remaining names, labels, types and holdouts (GN7E69-rev0) (#1559)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/2c1c9b2eab3220348f8be8aa99e4785c379907a0"
  },
  "summary": {
   "code": {
-   "fuzzy": 2636810.52043344,
-   "linked": 2460680,
-   "matched": 2462816,
+   "fuzzy": 2637082.0004684795,
+   "linked": 2462448,
+   "matched": 2464584,
    "total": 2648352
   },
   "data": {
@@ -38,8 +38,8 @@
    "total": 1037
   },
   "functions": {
-   "exact": 13927,
-   "named": 13511,
+   "exact": 13929,
+   "named": 13852,
    "total": 14155
   }
  },
