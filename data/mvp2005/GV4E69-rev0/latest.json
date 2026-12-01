@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "7dedbbd46e9f5011",
-  "map.json": "5515c6351bbd9f5b"
+  "history.json": "b06cf3fe3e3717bd",
+  "map.json": "0d9348886d94e54f"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:19:07Z",
+ "measuredAt": "2026-12-01T16:23:29Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:18:08Z",
-  "revision": "c6b4b2a6cd0c49f4829207291fa77fd0144aae8d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46689514043",
-  "title": "Outfield spot math: cOutfieldStrategyCoords GetCoords, Index, CalcCoords (fielder_all, GV4E69-rev0) (#107)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/c6b4b2a6cd0c49f4829207291fa77fd0144aae8d"
+  "committedAt": "2026-12-01T16:22:16Z",
+  "revision": "427f4aef8bafd238d0c6c38fd4022fc2c483755f",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46690351005",
+  "title": "player.cpp: cPlayerActor and cPlayerAnim::Reset, 38 of 430 (player_all, GV4E69-rev0) (#104)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/427f4aef8bafd238d0c6c38fd4022fc2c483755f"
  },
  "summary": {
   "code": {
-   "fuzzy": 269746.51999244,
+   "fuzzy": 270158.51999244,
    "linked": 248460,
-   "matched": 267224,
+   "matched": 267636,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 533
   },
   "functions": {
-   "exact": 1261,
-   "named": 1403,
+   "exact": 1264,
+   "named": 1406,
    "total": 24150
   }
  },
