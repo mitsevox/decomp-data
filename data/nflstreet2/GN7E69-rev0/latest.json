@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "11669cefd7d6a67c",
-  "history.json": "eaf5faa40cbfc825",
+  "history.json": "c4aa2a1952b00a4b",
   "map.json": "e13b0cbb000fe6fb"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-01T05:43:02Z",
+ "measuredAt": "2026-12-01T13:58:43Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T05:39:12Z",
-  "revision": "2c1c9b2eab3220348f8be8aa99e4785c379907a0",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/46584528978",
-  "title": "cu_8008E978.cpp: remaining names, labels, types and holdouts (GN7E69-rev0) (#1559)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/2c1c9b2eab3220348f8be8aa99e4785c379907a0"
+  "committedAt": "2026-12-01T13:53:50Z",
+  "revision": "eeac24bc9988cf97eb9c658ab6e5bb46b2e9069c",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/46661281284",
+  "title": "Tools: files.tsv rows, Closes: and trial.py for #included source files; lane 8 claim on src/game/cu_8008E978.cpp (GN7E69-rev0) (#1571)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/eeac24bc9988cf97eb9c658ab6e5bb46b2e9069c"
  },
  "summary": {
   "code": {
