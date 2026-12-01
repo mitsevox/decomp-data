@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "2dca06a1f50c5e7f",
+  "history.json": "c178bd1038e358b6",
   "map.json": "531d09ef703f32e2"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T03:12:43Z",
+ "measuredAt": "2026-12-01T03:17:18Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T03:11:56Z",
-  "revision": "a7b9ffac95ba47af8a64c74200421014351f444e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46566747056",
-  "title": "Owner rules: no fake matches (plausibility test), Claude merges; geomlib sweep (GV4E69-rev0) (#73)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/a7b9ffac95ba47af8a64c74200421014351f444e"
+  "committedAt": "2026-12-01T03:16:20Z",
+  "revision": "8a869b23fa641545a3d5c397145e445e3c73e5db",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46567294894",
+  "title": "Kit sync 2026-11-09: constant check, evidence regime B, kit files (GV4E69-rev0) (#74)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/8a869b23fa641545a3d5c397145e445e3c73e5db"
  },
  "summary": {
   "code": {
