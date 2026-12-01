@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "41fdf01190fd95f9",
-  "map.json": "192c1b5ca2a8378a"
+  "history.json": "ab92b8c8b6d92c2e",
+  "map.json": "1d23a84c3d63fa4e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T15:32:17Z",
+ "measuredAt": "2026-12-01T15:35:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T15:31:08Z",
-  "revision": "44b499b425b5bd7f9ffadfaa79ff67e78b1947ef",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46680050200",
-  "title": "player.cpp rating modifiers: cAttributeModifier family, 35 of 430 (player_all, GV4E69-rev0) (#100)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/44b499b425b5bd7f9ffadfaa79ff67e78b1947ef"
+  "committedAt": "2026-12-01T15:34:46Z",
+  "revision": "e02b1feb06bd19f153a470dcd0f48cc9d29f3020",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46680775212",
+  "title": "cBatterAI: destructor, Reset, Update, SetState (batter_all, GV4E69-rev0) (#98)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/e02b1feb06bd19f153a470dcd0f48cc9d29f3020"
  },
  "summary": {
   "code": {
-   "fuzzy": 260963.64000164001,
+   "fuzzy": 261119.64000164001,
    "linked": 248460,
-   "matched": 258812,
+   "matched": 258968,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 532
   },
   "functions": {
-   "exact": 1170,
-   "named": 1257,
+   "exact": 1174,
+   "named": 1263,
    "total": 24150
   }
  },
