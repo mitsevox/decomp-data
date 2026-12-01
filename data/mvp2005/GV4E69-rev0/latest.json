@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "ff5263c94d16ff00",
-  "map.json": "6cd2acf6d68b8327"
+  "history.json": "3c8059457d05541b",
+  "map.json": "daf3795efc6908de"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T17:43:25Z",
+ "measuredAt": "2026-12-01T17:46:37Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T17:42:24Z",
-  "revision": "b38b8430717fa2b60170cfe91a75bfdfe42806cb",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46706281733",
-  "title": "Fielder alignment lookups: GetSpot, GetFixedSpot, UsesFixedSpot (fielder_all, GV4E69-rev0) (#121)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b38b8430717fa2b60170cfe91a75bfdfe42806cb"
+  "committedAt": "2026-12-01T17:45:41Z",
+  "revision": "13b835ede6ad6efd61af5a44c36ff24375489218",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46706920698",
+  "title": "cPitcherAI and cPitcherAIState: six small functions, COORD2 and gZeroCoord2 (pitcher_all, GV4E69-rev0) (#122)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/13b835ede6ad6efd61af5a44c36ff24375489218"
  },
  "summary": {
   "code": {
-   "fuzzy": 285477.3200506,
+   "fuzzy": 285661.3200506,
    "linked": 248460,
-   "matched": 280500,
+   "matched": 280684,
    "total": 5896192
   },
   "data": {
-   "fuzzy": 161917.122699344,
+   "fuzzy": 161916.62269930402,
    "linked": 161908,
    "matched": 161908,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1382,
-   "named": 1567,
+   "exact": 1388,
+   "named": 1574,
    "total": 24150
   }
  },
