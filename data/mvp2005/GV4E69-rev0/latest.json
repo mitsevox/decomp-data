@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d06de3a78bffc96b",
-  "map.json": "0f41af79f5276350"
+  "history.json": "4f5fa18aa8acbb0e",
+  "map.json": "ead45bcd078848b4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T19:33:56Z",
+ "measuredAt": "2026-12-01T19:37:38Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T19:32:54Z",
-  "revision": "e2d765565885b4dc3ce27dc0ae2f555195567187",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46727575884",
-  "title": "Pitch target and aim, six pitch checks and seven getters (pitcher_all, GV4E69-rev0) (#149)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e2d765565885b4dc3ce27dc0ae2f555195567187"
+  "committedAt": "2026-12-01T19:36:49Z",
+  "revision": "c09136dc0922dafbe84f9498b09b97372dd026fd",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46728308961",
+  "title": "cBatterAI and cBatterAICPU: six small functions (batter_all, GV4E69-rev0) (#150)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/c09136dc0922dafbe84f9498b09b97372dd026fd"
  },
  "summary": {
   "code": {
-   "fuzzy": 322346.9599282,
+   "fuzzy": 322650.9599282,
    "linked": 248460,
-   "matched": 308816,
+   "matched": 309120,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1584,
-   "named": 1845,
+   "exact": 1590,
+   "named": 1857,
    "total": 24150
   }
  },
