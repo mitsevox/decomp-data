@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "44b922ea3aadae7d",
+  "history.json": "e3254aaa624a5f15",
   "map.json": "4cc93e003c1c2d63"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T18:52:06Z",
+ "measuredAt": "2026-12-01T18:55:11Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T18:51:12Z",
-  "revision": "f9968431c2995d42723705b00725e570abf31895",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46719571650",
-  "title": "cScene::GetPlayer, cRunnerAIPrivate runner lookups 3 (runner_all, GV4E69-rev0) (#137)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/f9968431c2995d42723705b00725e570abf31895"
+  "committedAt": "2026-12-01T18:54:14Z",
+  "revision": "53434855b761c5a98250e6e9379d50cd1bad4d02",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46720153720",
+  "title": "Placeholder names: rule 6 and a tracked list (docs, tools; GV4E69-rev0) (#136)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/53434855b761c5a98250e6e9379d50cd1bad4d02"
  },
  "summary": {
   "code": {
