@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "704b3c00d7799232",
-  "map.json": "cbf01d500bcf52db"
+  "history.json": "cba5faac73fe76e9",
+  "map.json": "170310899935f143"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:36:04Z",
+ "measuredAt": "2026-12-01T16:43:29Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:35:12Z",
-  "revision": "15cdbe2ab456e178c7090ad8e703899d88cf35fb",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46692981404",
-  "title": "randomchooser.cpp, playeridchooser.cpp: cRandom, ICommonPlayerID, cSignatureChooser 47/50 (animation_all, GV4E69-rev0) (#109)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/15cdbe2ab456e178c7090ad8e703899d88cf35fb"
+  "committedAt": "2026-12-01T16:42:23Z",
+  "revision": "5801baed1e06fb45707bb3df878a25d270aab441",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46694436185",
+  "title": "cBatterAI: seven small helpers (batter_all, GV4E69-rev0) (#111)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5801baed1e06fb45707bb3df878a25d270aab441"
  },
  "summary": {
   "code": {
-   "fuzzy": 279849.3200506,
+   "fuzzy": 280237.3200506,
    "linked": 248460,
-   "matched": 274872,
+   "matched": 275260,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 533
   },
   "functions": {
-   "exact": 1334,
-   "named": 1499,
+   "exact": 1341,
+   "named": 1512,
    "total": 24150
   }
  },
