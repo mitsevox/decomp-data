@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d0f6198f2a6ed395",
-  "map.json": "2e9abd9de102ef35"
+  "history.json": "e2830fdfafedb8b6",
+  "map.json": "356e3c16d7d4101a"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T18:37:06Z",
+ "measuredAt": "2026-12-01T18:40:36Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T18:36:03Z",
-  "revision": "9ccef327c20928f834d999b90b9a80f5ee787e63",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46716661077",
-  "title": "cPlayer::Init (88%), cPlayerPitcher::Reset and cPlayerPart58C::Reset (player_all, GV4E69-rev0) (#133)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/9ccef327c20928f834d999b90b9a80f5ee787e63"
+  "committedAt": "2026-12-01T18:39:29Z",
+  "revision": "5d1e15e12b0ae79ad4eccea91ba708ec4111fc01",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46717314698",
+  "title": "Import GCC 2.95.3's cmath; cPitcherAI::IsWithin (pitcher_all, GV4E69-rev0) (#138)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5d1e15e12b0ae79ad4eccea91ba708ec4111fc01"
  },
  "summary": {
   "code": {
-   "fuzzy": 300104.0000048,
+   "fuzzy": 300224.0000048,
    "linked": 248460,
-   "matched": 291572,
+   "matched": 291692,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1473,
-   "named": 1715,
+   "exact": 1474,
+   "named": 1716,
    "total": 24150
   }
  },
