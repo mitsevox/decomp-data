@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "e2830fdfafedb8b6",
-  "map.json": "356e3c16d7d4101a"
+  "history.json": "cf4c0d4d539bc8bd",
+  "map.json": "7ac037985ddd7cd6"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T18:40:36Z",
+ "measuredAt": "2026-12-01T18:43:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T18:39:29Z",
-  "revision": "5d1e15e12b0ae79ad4eccea91ba708ec4111fc01",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46717314698",
-  "title": "Import GCC 2.95.3's cmath; cPitcherAI::IsWithin (pitcher_all, GV4E69-rev0) (#138)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/5d1e15e12b0ae79ad4eccea91ba708ec4111fc01"
+  "committedAt": "2026-12-01T18:42:22Z",
+  "revision": "5cc5264965a65235eb03465ed3c9bd914a54e5fb",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46717877124",
+  "title": "cBatterAI and cBatterAICPU: four small setters (batter_all, GV4E69-rev0) (#139)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5cc5264965a65235eb03465ed3c9bd914a54e5fb"
  },
  "summary": {
   "code": {
-   "fuzzy": 300224.0000048,
+   "fuzzy": 300272.0000048,
    "linked": 248460,
-   "matched": 291692,
+   "matched": 291740,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1474,
-   "named": 1716,
+   "exact": 1478,
+   "named": 1720,
    "total": 24150
   }
  },
