@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "46f4882f1829c79e",
-  "map.json": "384a7b6b9e7ff818"
+  "history.json": "84c3a60a69bff037",
+  "map.json": "ba9843995ea4442e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:46:32Z",
+ "measuredAt": "2026-12-01T17:15:11Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:45:27Z",
-  "revision": "da5056b9a3c4cc5d52f8ff21bc27ab29eafd5905",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46695051022",
-  "title": "Split pitcher_all's .data and .bss; define sClassName and the pitcher name hash (pitcher_all, GV4E69-rev0) (#112)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/da5056b9a3c4cc5d52f8ff21bc27ab29eafd5905"
+  "committedAt": "2026-12-01T17:14:15Z",
+  "revision": "7e461b64393391cd09b2de6a5cd9d1e271fbc065",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46700768867",
+  "title": "cPitcherAI constructor and destructor (pitcher_all, GV4E69-rev0) (#115)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/7e461b64393391cd09b2de6a5cd9d1e271fbc065"
  },
  "summary": {
   "code": {
-   "fuzzy": 280237.3200506,
+   "fuzzy": 280737.3200506,
    "linked": 248460,
-   "matched": 275260,
+   "matched": 275760,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1341,
-   "named": 1512,
+   "exact": 1348,
+   "named": 1530,
    "total": 24150
   }
  },
