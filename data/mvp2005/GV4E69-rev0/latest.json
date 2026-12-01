@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "b780c59fc52c2c10",
-  "map.json": "169fd5bc694797b2"
+  "history.json": "938c7bb63c7b69ca",
+  "map.json": "70660e7546023d6f"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:37:10Z",
+ "measuredAt": "2026-12-01T20:40:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:36:08Z",
-  "revision": "08836b766670036d7f644b64ac86247bf8efdd71",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46739549279",
-  "title": "cBatterAI and cBatterAICPU: a -1..1 sorter and a setup of mUnk44 (batter_all, GV4E69-rev0) (#165)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/08836b766670036d7f644b64ac86247bf8efdd71"
+  "committedAt": "2026-12-01T20:39:17Z",
+  "revision": "99b5813ae4163aac9e16d4413b03fd32ac0c1d5d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46740131525",
+  "title": "Pitching meter at scene +0x720 and three pitch checks (pitcher_all, GV4E69-rev0) (#166)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/99b5813ae4163aac9e16d4413b03fd32ac0c1d5d"
  },
  "summary": {
   "code": {
-   "fuzzy": 330601.1198996,
+   "fuzzy": 331017.1198996,
    "linked": 248460,
-   "matched": 318024,
+   "matched": 318440,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1674,
-   "named": 1966,
+   "exact": 1677,
+   "named": 1970,
    "total": 24150
   }
  },
