@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "21c3925211f7630c",
-  "map.json": "b594465fabf47794"
+  "history.json": "1007dccc7bc0a4e6",
+  "map.json": "33f7a02ab3c3236c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T18:18:31Z",
+ "measuredAt": "2026-12-01T18:21:59Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T18:17:32Z",
-  "revision": "8234cb22c6dca230f28a29b704926bdf0de503e7",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46713016092",
-  "title": "cBatterAIUnk8 and cBatterAICPUUnk6C: eight small functions (batter_all, GV4E69-rev0) (#130)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8234cb22c6dca230f28a29b704926bdf0de503e7"
+  "committedAt": "2026-12-01T18:21:05Z",
+  "revision": "aeafce5c638a97a0eeb607554dde45fac3028f89",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46713710829",
+  "title": "cBallState::IsRunning; gIdentityQuat is the zero quaternion (ai_all, GV4E69-rev0) (#131)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/aeafce5c638a97a0eeb607554dde45fac3028f89"
  },
  "summary": {
   "code": {
-   "fuzzy": 294760.9200402,
+   "fuzzy": 294816.9200402,
    "linked": 248460,
-   "matched": 289568,
+   "matched": 289624,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 534
   },
   "functions": {
-   "exact": 1454,
-   "named": 1674,
+   "exact": 1455,
+   "named": 1675,
    "total": 24150
   }
  },
