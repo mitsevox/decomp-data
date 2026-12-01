@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "cba5faac73fe76e9",
-  "map.json": "170310899935f143"
+  "history.json": "46f4882f1829c79e",
+  "map.json": "384a7b6b9e7ff818"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T16:43:29Z",
+ "measuredAt": "2026-12-01T16:46:32Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T16:42:23Z",
-  "revision": "5801baed1e06fb45707bb3df878a25d270aab441",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46694436185",
-  "title": "cBatterAI: seven small helpers (batter_all, GV4E69-rev0) (#111)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/5801baed1e06fb45707bb3df878a25d270aab441"
+  "committedAt": "2026-12-01T16:45:27Z",
+  "revision": "da5056b9a3c4cc5d52f8ff21bc27ab29eafd5905",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46695051022",
+  "title": "Split pitcher_all's .data and .bss; define sClassName and the pitcher name hash (pitcher_all, GV4E69-rev0) (#112)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/da5056b9a3c4cc5d52f8ff21bc27ab29eafd5905"
  },
  "summary": {
   "code": {
@@ -25,7 +25,7 @@
    "total": 5896192
   },
   "data": {
-   "fuzzy": 161911.000000064,
+   "fuzzy": 161917.122699344,
    "linked": 161908,
    "matched": 161908,
    "total": 1369112
@@ -33,7 +33,7 @@
   "files": {
    "exact": 225,
    "named": 406,
-   "total": 533
+   "total": 534
   },
   "functions": {
    "exact": 1341,
