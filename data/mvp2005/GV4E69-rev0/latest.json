@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "379fb9334b910e82",
-  "map.json": "a06b17f86986282e"
+  "history.json": "b780c59fc52c2c10",
+  "map.json": "169fd5bc694797b2"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:33:12Z",
+ "measuredAt": "2026-12-01T20:37:10Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:32:05Z",
-  "revision": "dfbe7f68002fb2742537a61f8402cf3ef29ae0a8",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46738802911",
-  "title": "EAGL device and device_cmn: 19 functions (eagl, GV4E69-rev0) (#163)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/dfbe7f68002fb2742537a61f8402cf3ef29ae0a8"
+  "committedAt": "2026-12-01T20:36:08Z",
+  "revision": "08836b766670036d7f644b64ac86247bf8efdd71",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46739549279",
+  "title": "cBatterAI and cBatterAICPU: a -1..1 sorter and a setup of mUnk44 (batter_all, GV4E69-rev0) (#165)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/08836b766670036d7f644b64ac86247bf8efdd71"
  },
  "summary": {
   "code": {
-   "fuzzy": 330421.1198996,
+   "fuzzy": 330601.1198996,
    "linked": 248460,
-   "matched": 317844,
+   "matched": 318024,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1672,
-   "named": 1962,
+   "exact": 1674,
+   "named": 1966,
    "total": 24150
   }
  },
