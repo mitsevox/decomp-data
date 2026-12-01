@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "7e26a2afbd8f070d",
-  "map.json": "def8b69a58e58184"
+  "history.json": "74f672c85cb34443",
+  "map.json": "7226f92352639b80"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:44:07Z",
+ "measuredAt": "2026-12-01T20:48:44Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:43:05Z",
-  "revision": "27fa5e115a69ea5131777cd89625c3d15089a424",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46740837871",
-  "title": "Runner watch start-watching methods; scene +0x3A4 is the batter AI (player_all, GV4E69-rev0) (#168)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/27fa5e115a69ea5131777cd89625c3d15089a424"
+  "committedAt": "2026-12-01T20:47:46Z",
+  "revision": "8c839189d5d242e0511f2d3cf94ac0876dec7479",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46741707557",
+  "title": "cLinearChooser::Choose written, SnapToRange and IsPlayerCloser exact (animation_all, GV4E69-rev0) (#167)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/8c839189d5d242e0511f2d3cf94ac0876dec7479"
  },
  "summary": {
   "code": {
-   "fuzzy": 331573.1198996,
+   "fuzzy": 342572.9195636,
    "linked": 248460,
-   "matched": 318996,
+   "matched": 319452,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1679,
-   "named": 1978,
+   "exact": 1681,
+   "named": 1996,
    "total": 24150
   }
  },
