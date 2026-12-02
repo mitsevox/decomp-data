@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "01032d474cc5b079",
-  "map.json": "22aaedd4d34691c8"
+  "history.json": "13d674ea4f957c88",
+  "map.json": "14d688ece8a9c739"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T11:35:07Z",
+ "measuredAt": "2026-12-02T12:03:14Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T11:34:00Z",
-  "revision": "501e6ea3da8e8b101339afff06308ac411d40896",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46872479944",
-  "title": "Recover loaded choices, reach and pickup goals (animation_all; GV4E69-rev0) (#193)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/501e6ea3da8e8b101339afff06308ac411d40896"
+  "committedAt": "2026-12-02T12:02:05Z",
+  "revision": "28b495e32d593b0e0b60f3b045b670b469a25ad5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46877082359",
+  "title": "Recover animation warp tuning and playback helpers (animation_all; GV4E69-rev0) (#196)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/28b495e32d593b0e0b60f3b045b670b469a25ad5"
  },
  "summary": {
   "code": {
-   "fuzzy": 482059.95958271995,
+   "fuzzy": 485895.9595791999,
    "linked": 248576,
-   "matched": 432040,
+   "matched": 435792,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 551
   },
   "functions": {
-   "exact": 2953,
-   "named": 3572,
+   "exact": 3022,
+   "named": 3648,
    "total": 24150
   }
  },
