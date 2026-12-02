@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "244a5b9f037ab565",
-  "map.json": "f0591ec5f9e1c395"
+  "history.json": "7877eb73251bc363",
+  "map.json": "93b3f1516feaeb69"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T14:10:03Z",
+ "measuredAt": "2026-12-02T14:38:36Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T14:08:50Z",
-  "revision": "3286b8fff775d429b09b0c5b8484ccd1b64f9e89",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46899257332",
-  "title": "Recover scripted scene commands (script_all; GV4E69-rev0) (#205)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/3286b8fff775d429b09b0c5b8484ccd1b64f9e89"
+  "committedAt": "2026-12-02T14:37:35Z",
+  "revision": "41c8745a3035ecc4e1682259445e8054cec5eb69",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46904794402",
+  "title": "Recover pitching, baserunning and movement goals (pitcher_all, runner_all, animation_all; GV4E69-rev0) (#206)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/41c8745a3035ecc4e1682259445e8054cec5eb69"
  },
  "summary": {
   "code": {
-   "fuzzy": 549391.95962504,
+   "fuzzy": 553685.4795878399,
    "linked": 248576,
-   "matched": 492448,
+   "matched": 495444,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 557
   },
   "functions": {
-   "exact": 3727,
-   "named": 4493,
+   "exact": 3758,
+   "named": 4546,
    "total": 24150
   }
  },
