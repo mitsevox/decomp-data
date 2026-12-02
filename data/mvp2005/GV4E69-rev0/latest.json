@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "aded4a29374eb132",
-  "map.json": "b9cf4d9939eeca97"
+  "history.json": "ce061eaaeeaa18ae",
+  "map.json": "2d25511f14f6f0dc"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T13:21:03Z",
+ "measuredAt": "2026-12-02T13:26:37Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T13:19:43Z",
-  "revision": "1a7b88b35643519fed2cd4ff14e7306bcf80ff01",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46890304282",
-  "title": "Recover AI manager, stadium and defensive strategy helpers (ai_all; GV4E69-rev0) (#201)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1a7b88b35643519fed2cd4ff14e7306bcf80ff01"
+  "committedAt": "2026-12-02T13:25:32Z",
+  "revision": "20285cbc622dd9a2022d8b74247e2f87da9e8e51",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46891335247",
+  "title": "Recover ball motion, defense and player state (ai_all, fielder_all, player_all; GV4E69-rev0) (#202)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/20285cbc622dd9a2022d8b74247e2f87da9e8e51"
  },
  "summary": {
   "code": {
-   "fuzzy": 526438.39958288,
+   "fuzzy": 529900.03960316,
    "linked": 248576,
-   "matched": 472664,
+   "matched": 475344,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 551
   },
   "functions": {
-   "exact": 3435,
-   "named": 4128,
+   "exact": 3480,
+   "named": 4179,
    "total": 24150
   }
  },
