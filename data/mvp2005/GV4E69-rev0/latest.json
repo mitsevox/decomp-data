@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "ce061eaaeeaa18ae",
-  "map.json": "2d25511f14f6f0dc"
+  "history.json": "0c8e97334c191309",
+  "map.json": "a5563bc8b21d663d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T13:26:37Z",
+ "measuredAt": "2026-12-02T14:02:21Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T13:25:32Z",
-  "revision": "20285cbc622dd9a2022d8b74247e2f87da9e8e51",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46891335247",
-  "title": "Recover ball motion, defense and player state (ai_all, fielder_all, player_all; GV4E69-rev0) (#202)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/20285cbc622dd9a2022d8b74247e2f87da9e8e51"
+  "committedAt": "2026-12-02T13:59:39Z",
+  "revision": "41bde44ea66f5775f4d0061d055838096e67be96",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46897525494",
+  "title": "Recover bench roles, scene helpers and umpire rulings (ai_all; GV4E69-rev0) (#204)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/41bde44ea66f5775f4d0061d055838096e67be96"
  },
  "summary": {
   "code": {
-   "fuzzy": 529900.03960316,
+   "fuzzy": 535733.07962424,
    "linked": 248576,
-   "matched": 475344,
+   "matched": 479128,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 551
   },
   "functions": {
-   "exact": 3480,
-   "named": 4179,
+   "exact": 3524,
+   "named": 4240,
    "total": 24150
   }
  },
