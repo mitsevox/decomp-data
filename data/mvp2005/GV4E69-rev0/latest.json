@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "746bb6a903d0a4da",
-  "map.json": "5c9f3d9ec6229ed5"
+  "history.json": "2ccc95591dbf0b9d",
+  "map.json": "a1a79aba7ee4d7db"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T14:45:18Z",
+ "measuredAt": "2026-12-02T15:01:10Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T14:43:59Z",
-  "revision": "ba56b1a79f39e9536fb87eda61d12ea34575b075",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46906046774",
-  "title": "Recover memory-card and file request APIs (gc_public, interfaceimp, hlafile, hlsfile, syncfile, filedev, inittmr; GV4E69-rev0) (#207)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ba56b1a79f39e9536fb87eda61d12ea34575b075"
+  "committedAt": "2026-12-02T14:59:57Z",
+  "revision": "132e0db59e1ad53cc46c3c3109dddddea225b5e3",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46909216514",
+  "title": "Recover script conditions, goals and position records (script_all; GV4E69-rev0) (#209)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/132e0db59e1ad53cc46c3c3109dddddea225b5e3"
  },
  "summary": {
   "code": {
-   "fuzzy": 566610.27955056,
+   "fuzzy": 569683.5595541601,
    "linked": 248576,
-   "matched": 506304,
+   "matched": 508760,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 560
   },
   "functions": {
-   "exact": 3873,
-   "named": 4704,
+   "exact": 3924,
+   "named": 4779,
    "total": 24150
   }
  },
