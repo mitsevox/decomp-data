@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "8643328049bdb057",
-  "map.json": "8f0d741c83b78bb4"
+  "history.json": "90cd680196d6dc7c",
+  "map.json": "89322060e3b101b2"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T08:03:02Z",
+ "measuredAt": "2026-12-02T08:08:58Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T08:02:08Z",
-  "revision": "06b46068207d1eeb53ffc78380c97a50cad5bb48",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46837659930",
-  "title": "Recover EAGL render targets, profiling, and loader helpers (texturerc, rendercontext, profiler_cmn, fonteagl, dlopen, sympool; GV4E69-rev0) (#178)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/06b46068207d1eeb53ffc78380c97a50cad5bb48"
+  "committedAt": "2026-12-02T08:07:42Z",
+  "revision": "85481a5522d4d9bc577482b2e6377582dd5496d9",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46838479725",
+  "title": "Match audio controls, storage and media helpers (sstcrtap, filesys, rcmpbase; GV4E69-rev0) (#177)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/85481a5522d4d9bc577482b2e6377582dd5496d9"
  },
  "summary": {
   "code": {
-   "fuzzy": 370559.75954992,
+   "fuzzy": 376939.91955343995,
    "linked": 248576,
-   "matched": 344128,
+   "matched": 349764,
    "total": 5896192
   },
   "data": {
@@ -31,13 +31,13 @@
    "total": 1369112
   },
   "files": {
-   "exact": 267,
+   "exact": 284,
    "named": 406,
    "total": 535
   },
   "functions": {
-   "exact": 2012,
-   "named": 2351,
+   "exact": 2087,
+   "named": 2463,
    "total": 24150
   }
  },
