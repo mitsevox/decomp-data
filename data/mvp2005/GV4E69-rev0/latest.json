@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "374eef0a084e351e",
-  "map.json": "10bd3c27462d354f"
+  "history.json": "22af0e18bed360ae",
+  "map.json": "aa26069db86e0a46"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T08:53:52Z",
+ "measuredAt": "2026-12-02T09:32:33Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T08:52:44Z",
-  "revision": "44bd6f46e770db257d34e8468fb0044a5c82279a",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46845438285",
-  "title": "Recover shape, font, and texture helpers (creates, shpsize, realfont, shpswizzle, TAR; GV4E69-rev0) (#181)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/44bd6f46e770db257d34e8468fb0044a5c82279a"
+  "committedAt": "2026-12-02T09:31:34Z",
+  "revision": "984b95731931035e44aee18a64dc28faa115e033",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46851886772",
+  "title": "Recover audio driver, VP6 decode and movie playback helpers (snddrv, scale, rcmp_vp6_codec; GV4E69-rev0) (#183)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/984b95731931035e44aee18a64dc28faa115e033"
  },
  "summary": {
   "code": {
-   "fuzzy": 394058.31950816,
+   "fuzzy": 401559.07950212003,
    "linked": 248576,
-   "matched": 362580,
+   "matched": 369068,
    "total": 5896192
   },
   "data": {
@@ -31,13 +31,13 @@
    "total": 1369112
   },
   "files": {
-   "exact": 301,
+   "exact": 305,
    "named": 413,
    "total": 540
   },
   "functions": {
-   "exact": 2262,
-   "named": 2694,
+   "exact": 2325,
+   "named": 2766,
    "total": 24150
   }
  },
