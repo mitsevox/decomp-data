@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "ef1cda9883ab2962",
-  "map.json": "e8f3e65c5a82bca0"
+  "history.json": "8d0303b1ed91fd72",
+  "map.json": "04fccbe63affd274"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T10:13:44Z",
+ "measuredAt": "2026-12-02T10:17:24Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T10:12:36Z",
-  "revision": "47e07874df209209a15c5ffb0b651a2ef0910a3a",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46858823047",
-  "title": "Match ball motion, fielding and baserunning helpers (ai_all, fielder_all, runner_all; GV4E69-rev0) (#186)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/47e07874df209209a15c5ffb0b651a2ef0910a3a"
+  "committedAt": "2026-12-02T10:16:15Z",
+  "revision": "ea063d599b5c1bc001209dd1ba2d5b21024a801a",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46859448155",
+  "title": "Recover graphics math, lighting and resource helpers (mat4math, singledraw, dlopen; GV4E69-rev0) (#187)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ea063d599b5c1bc001209dd1ba2d5b21024a801a"
  },
  "summary": {
   "code": {
-   "fuzzy": 434516.1595919199,
+   "fuzzy": 445580.55965815997,
    "linked": 248576,
-   "matched": 395104,
+   "matched": 402928,
    "total": 5896192
   },
   "data": {
-   "fuzzy": 162092.62269930402,
+   "fuzzy": 162116.62269930402,
    "linked": 161908,
-   "matched": 162084,
+   "matched": 162108,
    "total": 1369112
   },
   "files": {
-   "exact": 315,
-   "named": 416,
-   "total": 547
+   "exact": 319,
+   "named": 422,
+   "total": 551
   },
   "functions": {
-   "exact": 2578,
-   "named": 3096,
+   "exact": 2618,
+   "named": 3139,
    "total": 24150
   }
  },
