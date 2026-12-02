@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "74f672c85cb34443",
-  "map.json": "7226f92352639b80"
+  "history.json": "a9391097566f9997",
+  "map.json": "c8e91f2a27023a1c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-01T20:48:44Z",
+ "measuredAt": "2026-12-02T05:54:17Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T20:47:46Z",
-  "revision": "8c839189d5d242e0511f2d3cf94ac0876dec7479",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46741707557",
-  "title": "cLinearChooser::Choose written, SnapToRange and IsPlayerCloser exact (animation_all, GV4E69-rev0) (#167)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8c839189d5d242e0511f2d3cf94ac0876dec7479"
+  "committedAt": "2026-12-02T05:53:22Z",
+  "revision": "3e8b48e97749e2d0d69ff2c7e1dc6c19c44c92ee",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46820431909",
+  "title": "cBatterAI: a heading in degrees and the two y limits (batter_all, GV4E69-rev0) (#170)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/3e8b48e97749e2d0d69ff2c7e1dc6c19c44c92ee"
  },
  "summary": {
   "code": {
-   "fuzzy": 342572.9195636,
+   "fuzzy": 342680.9195636,
    "linked": 248460,
-   "matched": 319452,
+   "matched": 319560,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1681,
-   "named": 1996,
+   "exact": 1684,
+   "named": 2000,
    "total": 24150
   }
  },
