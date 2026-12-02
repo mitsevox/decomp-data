@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "b014eebf8cdba79d",
-  "map.json": "b296ff2ad7814fab"
+  "history.json": "aded4a29374eb132",
+  "map.json": "b9cf4d9939eeca97"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T13:16:58Z",
+ "measuredAt": "2026-12-02T13:21:03Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T13:15:48Z",
-  "revision": "a05597d16ebbdb530ef1e2a3728b8c26d0ec5213",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46889628118",
-  "title": "Recover movie display, VP6 decode, and audio driver helpers (hwvideodisplaylist, criticalpath, snddrv; GV4E69-rev0) (#200)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/a05597d16ebbdb530ef1e2a3728b8c26d0ec5213"
+  "committedAt": "2026-12-02T13:19:43Z",
+  "revision": "1a7b88b35643519fed2cd4ff14e7306bcf80ff01",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46890304282",
+  "title": "Recover AI manager, stadium and defensive strategy helpers (ai_all; GV4E69-rev0) (#201)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1a7b88b35643519fed2cd4ff14e7306bcf80ff01"
  },
  "summary": {
   "code": {
-   "fuzzy": 520558.47958899994,
+   "fuzzy": 526438.39958288,
    "linked": 248576,
-   "matched": 467016,
+   "matched": 472664,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 551
   },
   "functions": {
-   "exact": 3372,
-   "named": 4047,
+   "exact": 3435,
+   "named": 4128,
    "total": 24150
   }
  },
