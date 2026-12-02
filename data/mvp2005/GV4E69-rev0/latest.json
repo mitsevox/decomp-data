@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "93a3f9bc7d185b02",
-  "map.json": "6a347695a0ba3599"
+  "history.json": "d4015ee62992c4a7",
+  "map.json": "485ad971e7b1c721"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T07:04:20Z",
+ "measuredAt": "2026-12-02T07:12:13Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T07:03:19Z",
-  "revision": "576d4e9b3dccd1c79b7d396a178204a1cf0a600c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46829527642",
-  "title": "Recover shape format, system and math helpers (realshape, realsystem, realmath; GV4E69-rev0) (#173)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/576d4e9b3dccd1c79b7d396a178204a1cf0a600c"
+  "committedAt": "2026-12-02T07:11:16Z",
+  "revision": "caba5c6f083a319a7f89ca02095544cd7d4dc2fa",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46830610834",
+  "title": "Match fielder, runner and collision functions (fielder_all, runner_all, geomlib_all, GV4E69-rev0) (#172)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/caba5c6f083a319a7f89ca02095544cd7d4dc2fa"
  },
  "summary": {
   "code": {
-   "fuzzy": 348480.9195636,
+   "fuzzy": 350832.9195636,
    "linked": 248576,
-   "matched": 325360,
+   "matched": 327712,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1729,
-   "named": 2055,
+   "exact": 1740,
+   "named": 2064,
    "total": 24150
   }
  },
