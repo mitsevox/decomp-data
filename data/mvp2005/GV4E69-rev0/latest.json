@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "53a5c5ab359356e2",
-  "map.json": "d0fefdeb73fa77d1"
+  "history.json": "546943d087aee6e5",
+  "map.json": "3a0564d56e9f0c0a"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T22:27:27Z",
+ "measuredAt": "2026-12-02T23:32:27Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T22:26:25Z",
-  "revision": "55c0777a66796d50eaee3d1d1ff6d3cc7efef256",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46984989100",
-  "title": "Recover EAGL and GameLib infrastructure (eagl, corelib, animlib; GV4E69-rev0) (#216)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/55c0777a66796d50eaee3d1d1ff6d3cc7efef256"
+  "committedAt": "2026-12-02T23:31:14Z",
+  "revision": "675829dea91582cfdc6ca3ed8aa4966e4df15b43",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46995378191",
+  "title": "Recover scene placement, GameLib helpers and EAGL channels (GV4E69-rev0) (#217)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/675829dea91582cfdc6ca3ed8aa4966e4df15b43"
  },
  "summary": {
   "code": {
-   "fuzzy": 588791.83950876,
+   "fuzzy": 594351.9595055601,
    "linked": 248576,
-   "matched": 524116,
+   "matched": 529516,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4124,
-   "named": 4963,
+   "exact": 4206,
+   "named": 5038,
    "total": 24153
   }
  },
