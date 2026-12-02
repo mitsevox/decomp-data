@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "effda741c299e8e1",
-  "map.json": "6d5b357a39f9d66c"
+  "history.json": "b014eebf8cdba79d",
+  "map.json": "b296ff2ad7814fab"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T12:53:58Z",
+ "measuredAt": "2026-12-02T13:16:58Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T12:52:54Z",
-  "revision": "1aed5b59d3d616e773899d32b9c81264c2f7a840",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46885595489",
-  "title": "Recover batting decisions, fielding assignments and runner commands (batter_all, fielder_all, runner_all; GV4E69-rev0) (#199)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1aed5b59d3d616e773899d32b9c81264c2f7a840"
+  "committedAt": "2026-12-02T13:15:48Z",
+  "revision": "a05597d16ebbdb530ef1e2a3728b8c26d0ec5213",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46889628118",
+  "title": "Recover movie display, VP6 decode, and audio driver helpers (hwvideodisplaylist, criticalpath, snddrv; GV4E69-rev0) (#200)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/a05597d16ebbdb530ef1e2a3728b8c26d0ec5213"
  },
  "summary": {
   "code": {
-   "fuzzy": 513276.19959055993,
+   "fuzzy": 520558.47958899994,
    "linked": 248576,
-   "matched": 459716,
+   "matched": 467016,
    "total": 5896192
   },
   "data": {
@@ -31,13 +31,13 @@
    "total": 1369112
   },
   "files": {
-   "exact": 324,
+   "exact": 328,
    "named": 422,
    "total": 551
   },
   "functions": {
-   "exact": 3332,
-   "named": 4008,
+   "exact": 3372,
+   "named": 4047,
    "total": 24150
   }
  },
