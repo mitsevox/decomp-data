@@ -1,44 +1,44 @@
 {
  "digests": {
-  "contributors.json": "63c36edf32d262c6",
-  "history.json": "7e888f4667ef75c2",
-  "map.json": "67c3e0f4cd6c0aa2"
+  "contributors.json": "11c793af4188027c",
+  "history.json": "39233f17f2be9941",
+  "map.json": "ce26d8458ab5bef1"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-01T21:10:25Z",
+ "measuredAt": "2026-12-02T23:04:59Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-01T21:04:46Z",
-  "revision": "b4d438d133f17776155e3d018dcd9a8e4148d605",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/46744855119",
-  "title": "Land wave g1 rest (#1576) with gate fixes (GN7E69-rev0) (#1577)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/b4d438d133f17776155e3d018dcd9a8e4148d605"
+  "committedAt": "2026-12-02T23:00:59Z",
+  "revision": "8852b95a9c2a9fde0d61184c556f5461d2e19626",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/46990631808",
+  "title": "Complete StoryTeamList and six files' data (GN7E69-rev0) (#1580)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/8852b95a9c2a9fde0d61184c556f5461d2e19626"
  },
  "summary": {
   "code": {
-   "fuzzy": 2638343.480302239,
-   "linked": 2484296,
-   "matched": 2486432,
+   "fuzzy": 2638392.440312079,
+   "linked": 2484940,
+   "matched": 2487076,
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1407837.0,
-   "linked": 1407189,
-   "matched": 1407837,
+   "fuzzy": 1408583.0,
+   "linked": 1408207,
+   "matched": 1408583,
    "total": 1460833
   },
   "files": {
-   "closed": 854,
-   "exact": 934,
-   "named": 935,
+   "closed": 855,
+   "exact": 935,
+   "named": 936,
    "total": 1048
   },
   "functions": {
-   "exact": 13968,
+   "exact": 13969,
    "named": 13853,
    "total": 14155
   }
