@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "8d0303b1ed91fd72",
-  "map.json": "04fccbe63affd274"
+  "history.json": "21a4191f06bd7f2d",
+  "map.json": "aa5de1437f4d26c6"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T10:17:24Z",
+ "measuredAt": "2026-12-02T10:43:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T10:16:15Z",
-  "revision": "ea063d599b5c1bc001209dd1ba2d5b21024a801a",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46859448155",
-  "title": "Recover graphics math, lighting and resource helpers (mat4math, singledraw, dlopen; GV4E69-rev0) (#187)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ea063d599b5c1bc001209dd1ba2d5b21024a801a"
+  "committedAt": "2026-12-02T10:42:56Z",
+  "revision": "a9320abb57d50a7a03de20c0ffad753ab65dcaf9",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46863970867",
+  "title": "Match pitching, player decisions and animation choices (pitcher_all, player_all, animation_all; GV4E69-rev0) (#189)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/a9320abb57d50a7a03de20c0ffad753ab65dcaf9"
  },
  "summary": {
   "code": {
-   "fuzzy": 445580.55965815997,
+   "fuzzy": 450226.15966159996,
    "linked": 248576,
-   "matched": 402928,
+   "matched": 406896,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 551
   },
   "functions": {
-   "exact": 2618,
-   "named": 3139,
+   "exact": 2682,
+   "named": 3234,
    "total": 24150
   }
  },
