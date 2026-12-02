@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "ecfff7ba8cb8dac6",
-  "map.json": "20e1606319d77e1f"
+  "history.json": "8a0c93fc4f59c1b6",
+  "map.json": "7b0c151ffaf5e2e4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T11:26:20Z",
+ "measuredAt": "2026-12-02T11:30:22Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T11:25:12Z",
-  "revision": "b03c038fbc39531867014bd120e9f6d9d12203fa",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46871026285",
-  "title": "Recover bench, bullpen, stadium and team AI helpers (ai_all; GV4E69-rev0) (#192)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b03c038fbc39531867014bd120e9f6d9d12203fa"
+  "committedAt": "2026-12-02T11:28:58Z",
+  "revision": "1a0bc5e0ce046516b8798018ee51afc0e5259968",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46871699432",
+  "title": "Match batting, fielding and baserunning decision helpers (batter_all, fielder_all, runner_all; GV4E69-rev0) (#191)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1a0bc5e0ce046516b8798018ee51afc0e5259968"
  },
  "summary": {
   "code": {
-   "fuzzy": 468044.15960464,
+   "fuzzy": 477579.35959904,
    "linked": 248576,
-   "matched": 420624,
+   "matched": 428628,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 551
   },
   "functions": {
-   "exact": 2812,
-   "named": 3395,
+   "exact": 2897,
+   "named": 3502,
    "total": 24150
   }
  },
