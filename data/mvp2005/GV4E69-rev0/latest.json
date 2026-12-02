@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "286dfb98f8dc7661",
-  "map.json": "36e05495e3a732a4"
+  "history.json": "2037c9af799c8fe3",
+  "map.json": "ea6a74a8effc1e32"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T07:24:08Z",
+ "measuredAt": "2026-12-02T07:57:16Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T07:23:15Z",
-  "revision": "dc010d0d1191adee707e7e51fe63c56ab7c036d7",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46832229575",
-  "title": "Recover EAGL render context, primitive state, and texture helpers (rendercontext, state, tar; GV4E69-rev0) (#174)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/dc010d0d1191adee707e7e51fe63c56ab7c036d7"
+  "committedAt": "2026-12-02T07:56:17Z",
+  "revision": "59780972545d0a859b0788b162d003a6d2485f6f",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46836815206",
+  "title": "Match ball flight, player state, and animation helpers (ai_all, player_all, animation_all; GV4E69-rev0) (#176)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/59780972545d0a859b0788b162d003a6d2485f6f"
  },
  "summary": {
   "code": {
-   "fuzzy": 360252.7995612,
+   "fuzzy": 363779.51955112,
    "linked": 248576,
-   "matched": 336896,
+   "matched": 339900,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 535
   },
   "functions": {
-   "exact": 1889,
-   "named": 2218,
+   "exact": 1960,
+   "named": 2293,
    "total": 24150
   }
  },
