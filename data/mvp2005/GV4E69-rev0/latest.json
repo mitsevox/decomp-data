@@ -1,28 +1,28 @@
 {
  "digests": {
-  "history.json": "2ccc95591dbf0b9d",
-  "map.json": "a1a79aba7ee4d7db"
+  "history.json": "41d1b17b117d6813",
+  "map.json": "391bd31b94d0cc80"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T15:01:10Z",
+ "measuredAt": "2026-12-02T18:16:21Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T14:59:57Z",
-  "revision": "132e0db59e1ad53cc46c3c3109dddddea225b5e3",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46909216514",
-  "title": "Recover script conditions, goals and position records (script_all; GV4E69-rev0) (#209)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/132e0db59e1ad53cc46c3c3109dddddea225b5e3"
+  "committedAt": "2026-12-02T18:13:58Z",
+  "revision": "617087552f06f7a99cfa4f5146b35200138fb0a4",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46937191826",
+  "title": "Split the 24 remaining game-code objects; objedges.py edge scorecard (unk_*, database_all, frontend_all, exception_all, assetmanager_all; GV4E69-rev0) (#210)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/617087552f06f7a99cfa4f5146b35200138fb0a4"
  },
  "summary": {
   "code": {
    "fuzzy": 569683.5595541601,
    "linked": 248576,
    "matched": 508760,
-   "total": 5896192
+   "total": 5896232
   },
   "data": {
    "fuzzy": 162116.62269930402,
@@ -32,13 +32,13 @@
   },
   "files": {
    "exact": 328,
-   "named": 432,
-   "total": 560
+   "named": 456,
+   "total": 581
   },
   "functions": {
    "exact": 3924,
-   "named": 4779,
-   "total": 24150
+   "named": 4781,
+   "total": 24152
   }
  },
  "target": "GV4E69-rev0",
