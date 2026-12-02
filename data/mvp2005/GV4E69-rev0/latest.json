@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "a64ce640ebc61f60",
-  "map.json": "56d65048bcb66706"
+  "history.json": "f28d8017cc178693",
+  "map.json": "3bf0db008c9aaf8d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T19:25:51Z",
+ "measuredAt": "2026-12-02T22:23:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T19:24:42Z",
-  "revision": "e0cf2de354eed6a066fc31f8dd6180fbd7e63fa3",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46951535537",
-  "title": "Neighbouring units grade a shared edge alike (evidence.py check; model, conspool, fontkern, gc_interface, gc_blockcalculator, inittmr, random, rmtrigfl, geomlib .rodata; GV4E69-rev0) (#213)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e0cf2de354eed6a066fc31f8dd6180fbd7e63fa3"
+  "committedAt": "2026-12-02T22:22:44Z",
+  "revision": "b24f4bc11e6f69e197a7ba0f3e2660945193c8b6",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46984354207",
+  "title": "Recover EA foundation library functions (RealMem, RealFile, RealSystem, RealStd; GV4E69-rev0) (#214)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/b24f4bc11e6f69e197a7ba0f3e2660945193c8b6"
  },
  "summary": {
   "code": {
-   "fuzzy": 569683.5595541601,
+   "fuzzy": 575822.35951344,
    "linked": 248576,
-   "matched": 508760,
+   "matched": 513916,
    "total": 5896240
   },
   "data": {
@@ -31,13 +31,13 @@
    "total": 1369112
   },
   "files": {
-   "exact": 328,
+   "exact": 333,
    "named": 579,
    "total": 650
   },
   "functions": {
-   "exact": 3924,
-   "named": 4782,
+   "exact": 3985,
+   "named": 4849,
    "total": 24153
   }
  },
