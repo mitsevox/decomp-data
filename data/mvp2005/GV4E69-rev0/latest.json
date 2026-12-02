@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "2037c9af799c8fe3",
-  "map.json": "ea6a74a8effc1e32"
+  "history.json": "8643328049bdb057",
+  "map.json": "8f0d741c83b78bb4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T07:57:16Z",
+ "measuredAt": "2026-12-02T08:03:02Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T07:56:17Z",
-  "revision": "59780972545d0a859b0788b162d003a6d2485f6f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46836815206",
-  "title": "Match ball flight, player state, and animation helpers (ai_all, player_all, animation_all; GV4E69-rev0) (#176)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/59780972545d0a859b0788b162d003a6d2485f6f"
+  "committedAt": "2026-12-02T08:02:08Z",
+  "revision": "06b46068207d1eeb53ffc78380c97a50cad5bb48",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46837659930",
+  "title": "Recover EAGL render targets, profiling, and loader helpers (texturerc, rendercontext, profiler_cmn, fonteagl, dlopen, sympool; GV4E69-rev0) (#178)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/06b46068207d1eeb53ffc78380c97a50cad5bb48"
  },
  "summary": {
   "code": {
-   "fuzzy": 363779.51955112,
+   "fuzzy": 370559.75954992,
    "linked": 248576,
-   "matched": 339900,
+   "matched": 344128,
    "total": 5896192
   },
   "data": {
@@ -31,13 +31,13 @@
    "total": 1369112
   },
   "files": {
-   "exact": 263,
+   "exact": 267,
    "named": 406,
    "total": 535
   },
   "functions": {
-   "exact": 1960,
-   "named": 2293,
+   "exact": 2012,
+   "named": 2351,
    "total": 24150
   }
  },
