@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "8a0c93fc4f59c1b6",
-  "map.json": "7b0c151ffaf5e2e4"
+  "history.json": "01032d474cc5b079",
+  "map.json": "22aaedd4d34691c8"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T11:30:22Z",
+ "measuredAt": "2026-12-02T11:35:07Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T11:28:58Z",
-  "revision": "1a0bc5e0ce046516b8798018ee51afc0e5259968",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46871699432",
-  "title": "Match batting, fielding and baserunning decision helpers (batter_all, fielder_all, runner_all; GV4E69-rev0) (#191)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1a0bc5e0ce046516b8798018ee51afc0e5259968"
+  "committedAt": "2026-12-02T11:34:00Z",
+  "revision": "501e6ea3da8e8b101339afff06308ac411d40896",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46872479944",
+  "title": "Recover loaded choices, reach and pickup goals (animation_all; GV4E69-rev0) (#193)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/501e6ea3da8e8b101339afff06308ac411d40896"
  },
  "summary": {
   "code": {
-   "fuzzy": 477579.35959904,
+   "fuzzy": 482059.95958271995,
    "linked": 248576,
-   "matched": 428628,
+   "matched": 432040,
    "total": 5896192
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 551
   },
   "functions": {
-   "exact": 2897,
-   "named": 3502,
+   "exact": 2953,
+   "named": 3572,
    "total": 24150
   }
  },
