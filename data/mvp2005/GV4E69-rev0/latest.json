@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d3960ab255a4cec9",
-  "map.json": "48d53ea97637e40d"
+  "history.json": "b5fbfc93f7c7ffe8",
+  "map.json": "e1795012f4accd5e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T12:51:48Z",
+ "measuredAt": "2026-12-03T12:53:37Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T12:50:32Z",
-  "revision": "48b9677e7b27eeadd2d1d25ce895da838b7a40a3",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47109603285",
-  "title": "Compare typed row bounds, decoders and storage (database_all; GV4E69-rev0) (#266)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/48b9677e7b27eeadd2d1d25ce895da838b7a40a3"
+  "committedAt": "2026-12-03T12:52:13Z",
+  "revision": "daa45769eb2677b24b433db2aefb1629adbb403f",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47109881936",
+  "title": "Compare typed lookup, wide and auxiliary database rows (database_all; GV4E69-rev0) (#267)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/daa45769eb2677b24b433db2aefb1629adbb403f"
  },
  "summary": {
   "code": {
-   "fuzzy": 816093.6797790799,
+   "fuzzy": 828129.6797790799,
    "linked": 248576,
-   "matched": 731036,
+   "matched": 743072,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6158,
-   "named": 7013,
+   "exact": 6191,
+   "named": 7031,
    "total": 24153
   }
  },
