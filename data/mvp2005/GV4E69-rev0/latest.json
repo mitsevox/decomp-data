@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "da08967cd2b79ab6",
-  "map.json": "276742efaf3f7c7c"
+  "history.json": "32fb849efc9e76dd",
+  "map.json": "b5123a9d35ddf06a"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T05:28:32Z",
+ "measuredAt": "2026-12-03T05:29:58Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T05:27:25Z",
-  "revision": "71dcd3edc71d957061c4b17b0e7b48a6490c7243",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47042714236",
-  "title": "Compare script and resource-access helpers (script_all, assetmanager_all; GV4E69-rev0) (#234)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/71dcd3edc71d957061c4b17b0e7b48a6490c7243"
+  "committedAt": "2026-12-03T05:28:58Z",
+  "revision": "c37a9621696312b4069096af1dcca4decab3ef79",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47042898046",
+  "title": "Compare on-field role and stadium families (ai_all, fielder_all; GV4E69-rev0) (#235)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/c37a9621696312b4069096af1dcca4decab3ef79"
  },
  "summary": {
   "code": {
-   "fuzzy": 665890.6395808,
+   "fuzzy": 677309.0395832,
    "linked": 248576,
-   "matched": 584888,
+   "matched": 596032,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 164317.8091501488,
+   "fuzzy": 164452.70163966878,
    "linked": 161908,
    "matched": 162108,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4868,
-   "named": 5687,
+   "exact": 4931,
+   "named": 5751,
    "total": 24153
   }
  },
