@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "383b3023e5718d6a",
-  "map.json": "8429219cb1572ad4"
+  "history.json": "e6ac2cb08ac564b5",
+  "map.json": "806f9e844e4f2b95"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T08:40:30Z",
+ "measuredAt": "2026-12-03T08:43:55Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T08:39:20Z",
-  "revision": "22314e693158cb1ad67b0401718185c6c7536922",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47068482978",
-  "title": "Compare SND, SPCH, RCMP and VP6 library routines (GV4E69-rev0) (#247)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/22314e693158cb1ad67b0401718185c6c7536922"
+  "committedAt": "2026-12-03T08:42:47Z",
+  "revision": "15666f71f92c695cc20f1255151862c440c30be6",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47069018323",
+  "title": "Compare controller, camera, and EAGL channel support (unk_802D73E8, unk_802CB808, Unk803BD944; GV4E69-rev0) (#246)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/15666f71f92c695cc20f1255151862c440c30be6"
  },
  "summary": {
   "code": {
-   "fuzzy": 736370.0395793599,
+   "fuzzy": 739354.0395793599,
    "linked": 248576,
-   "matched": 654120,
+   "matched": 657104,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 164759.4052491088,
+   "fuzzy": 165579.4398132688,
    "linked": 161908,
    "matched": 162108,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5494,
-   "named": 6323,
+   "exact": 5539,
+   "named": 6367,
    "total": 24153
   }
  },
