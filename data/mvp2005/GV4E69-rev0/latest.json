@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "b6fc676a539ae027",
-  "map.json": "7a1eac6964e97581"
+  "history.json": "4debd7882f6df3a1",
+  "map.json": "f154f2afa015516b"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-02T23:36:25Z",
+ "measuredAt": "2026-12-03T00:35:23Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-02T23:35:14Z",
-  "revision": "39bfe02d9cf108b610865a521d1961eca7fa8103",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/46995982339",
-  "title": "Recover VP6 decoder, SND mixer and streams, and RCMP audio status (GV4E69-rev0) (#219)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/39bfe02d9cf108b610865a521d1961eca7fa8103"
+  "committedAt": "2026-12-03T00:34:05Z",
+  "revision": "782ecf47923615695b4e45ba2c15f71c51d6730c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47004344558",
+  "title": "Recover batting and pitching decisions (batter_all, pitcher_all; GV4E69-rev0) (#220)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/782ecf47923615695b4e45ba2c15f71c51d6730c"
  },
  "summary": {
   "code": {
-   "fuzzy": 614247.4795134801,
+   "fuzzy": 622735.6794966401,
    "linked": 248576,
-   "matched": 543532,
+   "matched": 545976,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 163856.4666180592,
+   "fuzzy": 163855.96661814878,
    "linked": 161908,
    "matched": 162108,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4288,
-   "named": 5125,
+   "exact": 4296,
+   "named": 5144,
    "total": 24153
   }
  },
