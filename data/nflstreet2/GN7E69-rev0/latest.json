@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "69396d073c6b3f13",
-  "history.json": "f28db46623ab655e",
-  "map.json": "2583eaf2ca4bf023"
+  "contributors.json": "22ab83cbeec9a38b",
+  "history.json": "35c0b2e6fc0f5ccf",
+  "map.json": "015fa1c8726298c9"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T00:28:02Z",
+ "measuredAt": "2026-12-03T00:44:31Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T00:23:46Z",
-  "revision": "7effbdccea800ec532f624af0670947d08a538f0",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47002922500",
-  "title": "Close lane 3: PlyrAnimTurn, PlayerActionAnim, PlayerActionStates, PlyrAlignApproach, PlyrTackle, Handoff, CarrierRun, camreplay, camplay, MiniGames, PlaModel, PlyrStars, PlayAlign, StevTable, GlowRender, PlayArtRender (GN7E69-rev0) (#1593)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/7effbdccea800ec532f624af0670947d08a538f0"
+  "committedAt": "2026-12-03T00:40:07Z",
+  "revision": "3b0721eecc749ca99aefc6cfd95ea189a7e7a53d",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47005170373",
+  "title": "Close lane 1: front end, screens, databases 0x80000000-0x8008E978 (GN7E69-rev0) (#1590)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/3b0721eecc749ca99aefc6cfd95ea189a7e7a53d"
  },
  "summary": {
   "code": {
-   "fuzzy": 2638455.840334239,
-   "linked": 2487756,
-   "matched": 2489892,
+   "fuzzy": 2638494.760341679,
+   "linked": 2488160,
+   "matched": 2490296,
    "total": 2648352
   },
   "data": {
@@ -32,14 +32,14 @@
    "total": 1460833
   },
   "files": {
-   "closed": 858,
+   "closed": 859,
    "exact": 935,
    "named": 936,
-   "total": 1045
+   "total": 1039
   },
   "functions": {
-   "exact": 13974,
-   "named": 13875,
+   "exact": 13976,
+   "named": 13876,
    "total": 14155
   }
  },
