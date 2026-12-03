@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "7bfe3f7262ab91dd",
-  "map.json": "05b9db91d385be97"
+  "history.json": "8e187ba9d39777e8",
+  "map.json": "b20282c301a6bb3f"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T11:53:47Z",
+ "measuredAt": "2026-12-03T12:13:43Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T11:52:36Z",
-  "revision": "f5dcbb3854f6802f5005e57c5a7dd6824692351d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47100125110",
-  "title": "Compare speech-bank, VP6 and native audio helpers (Unk803912F8, criticalpath, snddrv; GV4E69-rev0) (#261)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/f5dcbb3854f6802f5005e57c5a7dd6824692351d"
+  "committedAt": "2026-12-03T12:12:27Z",
+  "revision": "0f7b01ebbd814ab9e8e4081f0e2ad30bf2e2762a",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47103351781",
+  "title": "Compare animation channel playback and graph storage (Unk803BD944, Unk8037B3AC, Unk80377048; GV4E69-rev0) (#262)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/0f7b01ebbd814ab9e8e4081f0e2ad30bf2e2762a"
  },
  "summary": {
   "code": {
-   "fuzzy": 800010.3596765199,
+   "fuzzy": 802811.0396541998,
    "linked": 248576,
-   "matched": 716200,
+   "matched": 718560,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6059,
-   "named": 6913,
+   "exact": 6071,
+   "named": 6927,
    "total": 24153
   }
  },
