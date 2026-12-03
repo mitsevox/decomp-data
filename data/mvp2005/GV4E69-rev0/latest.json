@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "bfa3eb297311ae39",
-  "map.json": "0582ff2a25e0720f"
+  "history.json": "aac913553cd9f136",
+  "map.json": "551e0c6dc4d623cf"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T07:54:51Z",
+ "measuredAt": "2026-12-03T08:38:29Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T07:53:50Z",
-  "revision": "80cd5fdda66a5aae543a9cccea16304095ce4d51",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47061742831",
-  "title": "Compare input and camera support (unk_802D73E8, unk_802CB808; GV4E69-rev0) (#244)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/80cd5fdda66a5aae543a9cccea16304095ce4d51"
+  "committedAt": "2026-12-03T08:37:17Z",
+  "revision": "422b1e456e42e3fdb18dcf2fd2fce486239daf0c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47068178119",
+  "title": "Compare database indexing, row storage and archive support (database_all, assetmanager_all; GV4E69-rev0) (#245)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/422b1e456e42e3fdb18dcf2fd2fce486239daf0c"
  },
  "summary": {
   "code": {
-   "fuzzy": 725911.7195755199,
+   "fuzzy": 731647.7195772799,
    "linked": 248576,
-   "matched": 644224,
+   "matched": 649812,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5382,
-   "named": 6209,
+   "exact": 5456,
+   "named": 6284,
    "total": 24153
   }
  },
