@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "9c4cfc0062ed9d23",
-  "history.json": "4cd3550e5e31b090",
-  "map.json": "1a11857ab75fd7aa"
+  "history.json": "ca4463a162ab611a",
+  "map.json": "ca9262df50c0eacc"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T05:57:49Z",
+ "measuredAt": "2026-12-03T07:00:20Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T05:53:40Z",
-  "revision": "93e94e6f4c844c82fcc83f4f516123b9b92cb1bc",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47045926120",
-  "title": "Lane F: name 31 shared address-named types and labels (GN7E69-rev0) (#1600)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/93e94e6f4c844c82fcc83f4f516123b9b92cb1bc"
+  "committedAt": "2026-12-03T06:56:37Z",
+  "revision": "8ae1adf47d25734e371c72934c022f3e5cbdf647",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47053930312",
+  "title": "source_build: extracted assets, units without kept code, linker padding credit (GN7E69-rev0) (#1604)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/8ae1adf47d25734e371c72934c022f3e5cbdf647"
  },
  "summary": {
   "code": {
@@ -26,9 +26,9 @@
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1410567.0,
-   "linked": 1410191,
-   "matched": 1410567,
+   "fuzzy": 1411312.0,
+   "linked": 1410936,
+   "matched": 1411312,
    "total": 1460833
   },
   "files": {
