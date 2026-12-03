@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "834db3ddfae1b202",
-  "map.json": "be3a50faa8dad9b3"
+  "history.json": "d3960ab255a4cec9",
+  "map.json": "48d53ea97637e40d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T12:44:38Z",
+ "measuredAt": "2026-12-03T12:51:48Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T12:43:20Z",
-  "revision": "3bb29a330839cfc55bf5113e6f8d417304711838",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47108413604",
-  "title": "Compare pad sampling, model lookup and loader lookup (unk_802D73E8, model, dlopen; GV4E69-rev0) (#265)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/3bb29a330839cfc55bf5113e6f8d417304711838"
+  "committedAt": "2026-12-03T12:50:32Z",
+  "revision": "48b9677e7b27eeadd2d1d25ce895da838b7a40a3",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47109603285",
+  "title": "Compare typed row bounds, decoders and storage (database_all; GV4E69-rev0) (#266)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/48b9677e7b27eeadd2d1d25ce895da838b7a40a3"
  },
  "summary": {
   "code": {
-   "fuzzy": 809761.6797790799,
+   "fuzzy": 816093.6797790799,
    "linked": 248576,
-   "matched": 724704,
+   "matched": 731036,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6116,
-   "named": 7007,
+   "exact": 6158,
+   "named": 7013,
    "total": 24153
   }
  },
