@@ -1,44 +1,44 @@
 {
  "digests": {
-  "contributors.json": "62da6ae6d520aa3c",
-  "history.json": "745369035b4d8420",
-  "map.json": "4ad11139c0d35dbd"
+  "contributors.json": "85b8f37b6f0451f6",
+  "history.json": "098d303e80b82597",
+  "map.json": "e8deb3661ea0281d"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T05:04:23Z",
+ "measuredAt": "2026-12-03T05:15:29Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T05:00:21Z",
-  "revision": "a6483fd9a4dbb138adebb582024557a419dcad79",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47039389870",
-  "title": "Lane B single holdouts: +7 exact, closes PlyrCtrl, Gamebreaker, PreSnapPhase (GN7E69-rev0) (#1597)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/a6483fd9a4dbb138adebb582024557a419dcad79"
+  "committedAt": "2026-12-03T05:11:47Z",
+  "revision": "310a866777f1249238bf3be57a1ad5f6fcb8045d",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47040795602",
+  "title": "Lane E single holdouts: UISStack.c, uigarc.c, dbtatscopy.c, llmodel.c, lllight.c, vfprintf.c, sst.c, stagpat.c, srender.c, saramman.c, sfir.c (GN7E69-rev0) (#1598)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/310a866777f1249238bf3be57a1ad5f6fcb8045d"
  },
  "summary": {
   "code": {
-   "fuzzy": 2640434.0801370405,
-   "linked": 2516148,
-   "matched": 2518284,
+   "fuzzy": 2640725.4801808405,
+   "linked": 2517676,
+   "matched": 2519812,
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1408615.0,
-   "linked": 1408239,
-   "matched": 1408615,
+   "fuzzy": 1408823.0,
+   "linked": 1408447,
+   "matched": 1408823,
    "total": 1460833
   },
   "files": {
-   "closed": 869,
+   "closed": 870,
    "exact": 935,
    "named": 936,
-   "total": 1019
+   "total": 1018
   },
   "functions": {
-   "exact": 14012,
+   "exact": 14013,
    "named": 14143,
    "total": 14155
   }
