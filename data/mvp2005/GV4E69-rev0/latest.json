@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "32fb849efc9e76dd",
-  "map.json": "b5123a9d35ddf06a"
+  "history.json": "af0f0dd4bc6bf7a2",
+  "map.json": "7c78483795777836"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T05:29:58Z",
+ "measuredAt": "2026-12-03T06:09:14Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T05:28:58Z",
-  "revision": "c37a9621696312b4069096af1dcca4decab3ef79",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47042898046",
-  "title": "Compare on-field role and stadium families (ai_all, fielder_all; GV4E69-rev0) (#235)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/c37a9621696312b4069096af1dcca4decab3ef79"
+  "committedAt": "2026-12-03T06:08:04Z",
+  "revision": "8f8ff2c67758ead8066f0c46c7ba21f48b105eb4",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47047720578",
+  "title": "Compare resource lookup and archive support (assetmanager_all; GV4E69-rev0) (#236)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/8f8ff2c67758ead8066f0c46c7ba21f48b105eb4"
  },
  "summary": {
   "code": {
-   "fuzzy": 677309.0395832,
+   "fuzzy": 681057.0395832,
    "linked": 248576,
-   "matched": 596032,
+   "matched": 599588,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4931,
-   "named": 5751,
+   "exact": 4977,
+   "named": 5799,
    "total": 24153
   }
  },
