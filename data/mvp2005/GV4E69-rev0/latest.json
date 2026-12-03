@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "be0607ced64e2616",
-  "map.json": "39aea569f7b461c9"
+  "history.json": "da08967cd2b79ab6",
+  "map.json": "276742efaf3f7c7c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T05:26:50Z",
+ "measuredAt": "2026-12-03T05:28:32Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T05:25:35Z",
-  "revision": "1a9fada9260c7b2204afc531bc628fef05342621",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47042495623",
-  "title": "Compare animation marker and warp helpers (animation_all; GV4E69-rev0) (#233)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1a9fada9260c7b2204afc531bc628fef05342621"
+  "committedAt": "2026-12-03T05:27:25Z",
+  "revision": "71dcd3edc71d957061c4b17b0e7b48a6490c7243",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47042714236",
+  "title": "Compare script and resource-access helpers (script_all, assetmanager_all; GV4E69-rev0) (#234)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/71dcd3edc71d957061c4b17b0e7b48a6490c7243"
  },
  "summary": {
   "code": {
-   "fuzzy": 662350.6795711999,
+   "fuzzy": 665890.6395808,
    "linked": 248576,
-   "matched": 581620,
+   "matched": 584888,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4833,
-   "named": 5660,
+   "exact": 4868,
+   "named": 5687,
    "total": 24153
   }
  },
