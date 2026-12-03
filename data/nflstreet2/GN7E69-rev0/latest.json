@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "9c4cfc0062ed9d23",
-  "history.json": "ca4463a162ab611a",
-  "map.json": "ca9262df50c0eacc"
+  "history.json": "fa157a03f549a9e3",
+  "map.json": "674220e62ee7ff49"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T07:00:20Z",
+ "measuredAt": "2026-12-03T07:15:19Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T06:56:37Z",
-  "revision": "8ae1adf47d25734e371c72934c022f3e5cbdf647",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47053930312",
-  "title": "source_build: extracted assets, units without kept code, linker padding credit (GN7E69-rev0) (#1604)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/8ae1adf47d25734e371c72934c022f3e5cbdf647"
+  "committedAt": "2026-12-03T07:11:33Z",
+  "revision": "2cdf3c4af39831996503007c6ae11fa93e1edc33",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47055927328",
+  "title": "Data lane: ControllerMaps.cpp, PositionLabels.cpp, dbmtts.c/dbsrpt.c data (GN7E69-rev0) (#1603)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/2cdf3c4af39831996503007c6ae11fa93e1edc33"
  },
  "summary": {
   "code": {
@@ -26,16 +26,16 @@
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1411312.0,
-   "linked": 1410936,
-   "matched": 1411312,
+   "fuzzy": 1422384.0,
+   "linked": 1422008,
+   "matched": 1422384,
    "total": 1460833
   },
   "files": {
-   "closed": 872,
-   "exact": 935,
-   "named": 936,
-   "total": 1016
+   "closed": 874,
+   "exact": 937,
+   "named": 938,
+   "total": 1018
   },
   "functions": {
    "exact": 14015,
