@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "c6717ba7f59aa4d8",
-  "map.json": "63733fbe1f644e49"
+  "history.json": "b927b79687c42110",
+  "map.json": "d2f4f1e5120958d3"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T14:05:53Z",
+ "measuredAt": "2026-12-03T14:07:48Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T14:04:28Z",
-  "revision": "ffef47ded16aed76542ba2e123f5da7abe84624a",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47122560678",
-  "title": "Compare native descriptor ownership and storage (database_all; GV4E69-rev0) (#272)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ffef47ded16aed76542ba2e123f5da7abe84624a"
+  "committedAt": "2026-12-03T14:06:32Z",
+  "revision": "f9c5df1a24d11362e3930d8e32ac4b7d4a51bd40",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47122947334",
+  "title": "Compare native cache and packed-resource storage (assetmanager_all; GV4E69-rev0) (#273)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f9c5df1a24d11362e3930d8e32ac4b7d4a51bd40"
  },
  "summary": {
   "code": {
-   "fuzzy": 853896.99978748,
+   "fuzzy": 855992.99978748,
    "linked": 248576,
-   "matched": 768568,
+   "matched": 770664,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6349,
-   "named": 7222,
+   "exact": 6360,
+   "named": 7235,
    "total": 24153
   }
  },
