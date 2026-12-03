@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "42ca9188bd4dc8ed",
-  "map.json": "f989f288ae8e2b1a"
+  "history.json": "fb0cbc1a2fc16ddf",
+  "map.json": "41dd6e683a84a3a0"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T23:37:46Z",
+ "measuredAt": "2026-12-03T23:39:52Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T23:36:22Z",
-  "revision": "bdc62e7fc2cf85deb2eb822166ba7dbd582f832e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47228881681",
-  "title": "[GV4E69-rev0] database_all and unk_8016FF40 storage helpers (#293)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/bdc62e7fc2cf85deb2eb822166ba7dbd582f832e"
+  "committedAt": "2026-12-03T23:38:34Z",
+  "revision": "78e3dcb222044f909831905e592cca61bb371ea0",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47229208829",
+  "title": "GV4E69-rev0: upper native database and frontend archive storage (unk_8052A208, frontend_all) (#294)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/78e3dcb222044f909831905e592cca61bb371ea0"
  },
  "summary": {
   "code": {
-   "fuzzy": 940731.07977564,
+   "fuzzy": 944291.07977564,
    "linked": 248576,
-   "matched": 852052,
+   "matched": 855612,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 7110,
-   "named": 8033,
+   "exact": 7161,
+   "named": 8089,
    "total": 24153
   }
  },
