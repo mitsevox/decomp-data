@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "44d79f7e08d20791",
-  "map.json": "526e6709b1fb51e2"
+  "history.json": "0c8f73adae815b65",
+  "map.json": "9cc02ba7c5accad1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T16:13:08Z",
+ "measuredAt": "2026-12-03T16:25:23Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T16:11:48Z",
-  "revision": "d1f9a3cafd50ec1c6193693ca28f87691ae83642",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47147696888",
-  "title": "Compare native numbered database table storage (unk_8052A208; GV4E69-rev0) (#280)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/d1f9a3cafd50ec1c6193693ca28f87691ae83642"
+  "committedAt": "2026-12-03T16:24:13Z",
+  "revision": "cf437de3b17c4c5be7466a755f3e2076ce09012c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47150160644",
+  "title": "Compare database link and descriptor storage (database_all, unk_8052A208; GV4E69-rev0) (#281)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/cf437de3b17c4c5be7466a755f3e2076ce09012c"
  },
  "summary": {
   "code": {
-   "fuzzy": 876618.51980296,
+   "fuzzy": 881598.51980296,
    "linked": 248576,
-   "matched": 789376,
+   "matched": 794356,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6539,
-   "named": 7429,
+   "exact": 6601,
+   "named": 7488,
    "total": 24153
   }
  },
