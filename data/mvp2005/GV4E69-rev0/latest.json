@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "4a4ca909c14fbde0",
-  "map.json": "3ec310c6f3374fbc"
+  "history.json": "2f9b0b8afe23a1aa",
+  "map.json": "c9e04b2d93942f80"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T03:30:31Z",
+ "measuredAt": "2026-12-03T03:32:40Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T03:29:27Z",
-  "revision": "75f4ccf1fb03994b31c1d8e758c54bb2aff75185",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47028049744",
-  "title": "Match animation events and playback helpers (animation_all; GV4E69-rev0) (#228)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/75f4ccf1fb03994b31c1d8e758c54bb2aff75185"
+  "committedAt": "2026-12-03T03:31:20Z",
+  "revision": "c436d65e61b239f74bf469767e8a15d772c6542c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47028301722",
+  "title": "Recover team, fielding and pitcher decisions (ai_all, fielder_all, pitcher_all, runner_all; GV4E69-rev0) (#229)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/c436d65e61b239f74bf469767e8a15d772c6542c"
  },
  "summary": {
   "code": {
-   "fuzzy": 647862.23956604,
+   "fuzzy": 652397.23956344,
    "linked": 248576,
-   "matched": 567184,
+   "matched": 571732,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 164157.7609072688,
+   "fuzzy": 164155.9203352688,
    "linked": 161908,
    "matched": 162108,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4609,
-   "named": 5449,
+   "exact": 4654,
+   "named": 5483,
    "total": 24153
   }
  },
