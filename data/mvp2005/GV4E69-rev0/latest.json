@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "47b67b7c8bdc1a50",
-  "map.json": "0984d870c4ca28a1"
+  "history.json": "4236e39039a42283",
+  "map.json": "bdbb024d86dd8164"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T06:57:05Z",
+ "measuredAt": "2026-12-03T07:51:30Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T06:55:50Z",
-  "revision": "2fff117dd72114816ed48b718711948f6c8f6475",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47053830309",
-  "title": "Compare on-field record and timeline support (ai_all, fielder_all, player_all; GV4E69-rev0) (#241)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2fff117dd72114816ed48b718711948f6c8f6475"
+  "committedAt": "2026-12-03T07:50:17Z",
+  "revision": "2240c609f1131e7940564bebd1fae16aac1f5344",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47061248015",
+  "title": "Compare table lookup and resource storage helpers (database_all, assetmanager_all; GV4E69-rev0) (#242)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2240c609f1131e7940564bebd1fae16aac1f5344"
  },
  "summary": {
   "code": {
-   "fuzzy": 712877.23958192,
+   "fuzzy": 718987.7195755199,
    "linked": 248576,
-   "matched": 631476,
+   "matched": 637300,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5227,
-   "named": 6049,
+   "exact": 5290,
+   "named": 6115,
    "total": 24153
   }
  },
