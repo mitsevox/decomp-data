@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "22ab83cbeec9a38b",
-  "history.json": "35c0b2e6fc0f5ccf",
-  "map.json": "015fa1c8726298c9"
+  "contributors.json": "8923834e2f725249",
+  "history.json": "6d28be78fa97f2cd",
+  "map.json": "838f1cdf1971bea6"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T00:44:31Z",
+ "measuredAt": "2026-12-03T01:27:29Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T00:40:07Z",
-  "revision": "3b0721eecc749ca99aefc6cfd95ea189a7e7a53d",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47005170373",
-  "title": "Close lane 1: front end, screens, databases 0x80000000-0x8008E978 (GN7E69-rev0) (#1590)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/3b0721eecc749ca99aefc6cfd95ea189a7e7a53d"
+  "committedAt": "2026-12-03T01:22:28Z",
+  "revision": "87a5643a1fc614dfc80cbc7aa47579e5aaa3055e",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47011022174",
+  "title": "Close lane 2: GamePhase.cpp included files, +7 exact, closes PlyrContact, PlyrContactQuery, PlyrAnimWall (GN7E69-rev0) (#1591)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/87a5643a1fc614dfc80cbc7aa47579e5aaa3055e"
  },
  "summary": {
   "code": {
-   "fuzzy": 2638494.760341679,
-   "linked": 2488160,
-   "matched": 2490296,
+   "fuzzy": 2639553.960169119,
+   "linked": 2495428,
+   "matched": 2497564,
    "total": 2648352
   },
   "data": {
@@ -35,10 +35,10 @@
    "closed": 859,
    "exact": 935,
    "named": 936,
-   "total": 1039
+   "total": 1036
   },
   "functions": {
-   "exact": 13976,
+   "exact": 13983,
    "named": 13876,
    "total": 14155
   }
