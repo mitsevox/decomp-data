@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "45983d478d983e70",
-  "map.json": "51b77c3f5a6597ed"
+  "history.json": "47b67b7c8bdc1a50",
+  "map.json": "0984d870c4ca28a1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T06:55:22Z",
+ "measuredAt": "2026-12-03T06:57:05Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T06:53:56Z",
-  "revision": "6154794ea57dc1d72b087c4f65c215674f800226",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47053582832",
-  "title": "Compare animation engine support (animation_all, animlib; GV4E69-rev0) (#240)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6154794ea57dc1d72b087c4f65c215674f800226"
+  "committedAt": "2026-12-03T06:55:50Z",
+  "revision": "2fff117dd72114816ed48b718711948f6c8f6475",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47053830309",
+  "title": "Compare on-field record and timeline support (ai_all, fielder_all, player_all; GV4E69-rev0) (#241)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2fff117dd72114816ed48b718711948f6c8f6475"
  },
  "summary": {
   "code": {
-   "fuzzy": 711828.4395832,
+   "fuzzy": 712877.23958192,
    "linked": 248576,
-   "matched": 630240,
+   "matched": 631476,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 164752.85549254878,
+   "fuzzy": 164759.4052491088,
    "linked": 161908,
    "matched": 162108,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5201,
-   "named": 6025,
+   "exact": 5227,
+   "named": 6049,
    "total": 24153
   }
  },
