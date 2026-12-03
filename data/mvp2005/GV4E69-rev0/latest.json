@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "b5fbfc93f7c7ffe8",
-  "map.json": "e1795012f4accd5e"
+  "history.json": "eb96a6215119ad84",
+  "map.json": "72c2f4fdffda9602"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T12:53:37Z",
+ "measuredAt": "2026-12-03T13:14:54Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T12:52:13Z",
-  "revision": "daa45769eb2677b24b433db2aefb1629adbb403f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47109881936",
-  "title": "Compare typed lookup, wide and auxiliary database rows (database_all; GV4E69-rev0) (#267)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/daa45769eb2677b24b433db2aefb1629adbb403f"
+  "committedAt": "2026-12-03T13:13:38Z",
+  "revision": "dd16a17f3129ec935769a92a8a8cea577535300e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47113506591",
+  "title": "Compare native records, queues and diagnostic logging (unk_8016FF40, exception_all, unk_800042B0; GV4E69-rev0) (#268)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/dd16a17f3129ec935769a92a8a8cea577535300e"
  },
  "summary": {
   "code": {
-   "fuzzy": 828129.6797790799,
+   "fuzzy": 830236.9997874799,
    "linked": 248576,
-   "matched": 743072,
+   "matched": 744908,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6191,
-   "named": 7031,
+   "exact": 6217,
+   "named": 7059,
    "total": 24153
   }
  },
