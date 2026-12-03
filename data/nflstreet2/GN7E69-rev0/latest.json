@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "aacad9e8dc9fa93f",
-  "history.json": "81e8011fa1abc3e0",
-  "map.json": "1abbc8252c6ba27b"
+  "contributors.json": "62da6ae6d520aa3c",
+  "history.json": "745369035b4d8420",
+  "map.json": "4ad11139c0d35dbd"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T04:53:37Z",
+ "measuredAt": "2026-12-03T05:04:23Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T04:49:46Z",
-  "revision": "bc467dd0fd57f58a069f8bafc55b340732fd00a3",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47038105512",
-  "title": "Lane A single holdouts: close StoreDb.cpp, record attempts on 12 holdouts 0x80000000-0x8008E978 (GN7E69-rev0) (#1601)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/bc467dd0fd57f58a069f8bafc55b340732fd00a3"
+  "committedAt": "2026-12-03T05:00:21Z",
+  "revision": "a6483fd9a4dbb138adebb582024557a419dcad79",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47039389870",
+  "title": "Lane B single holdouts: +7 exact, closes PlyrCtrl, Gamebreaker, PreSnapPhase (GN7E69-rev0) (#1597)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/a6483fd9a4dbb138adebb582024557a419dcad79"
  },
  "summary": {
   "code": {
-   "fuzzy": 2640223.9601372,
-   "linked": 2512192,
-   "matched": 2514328,
+   "fuzzy": 2640434.0801370405,
+   "linked": 2516148,
+   "matched": 2518284,
    "total": 2648352
   },
   "data": {
@@ -35,10 +35,10 @@
    "closed": 869,
    "exact": 935,
    "named": 936,
-   "total": 1026
+   "total": 1019
   },
   "functions": {
-   "exact": 14005,
+   "exact": 14012,
    "named": 14143,
    "total": 14155
   }
