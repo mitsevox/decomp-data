@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "6b659360a74a3caa",
-  "map.json": "88135b7f5b71b28e"
+  "history.json": "798f5ddc71b494ea",
+  "map.json": "3dea6fd33cf50867"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T04:32:11Z",
+ "measuredAt": "2026-12-03T04:33:51Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T04:30:58Z",
-  "revision": "519d753749f1d7044ec415d82e681c9a58930148",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47035838401",
-  "title": "Compare player state and script track helpers (player_all, script_all; GV4E69-rev0) (#230)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/519d753749f1d7044ec415d82e681c9a58930148"
+  "committedAt": "2026-12-03T04:32:46Z",
+  "revision": "225d1335fdf43b4b5019d29b96fd9a863eb4b598",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47036058801",
+  "title": "Compare animation track and action helpers (animation_all; GV4E69-rev0) (#231)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/225d1335fdf43b4b5019d29b96fd9a863eb4b598"
  },
  "summary": {
   "code": {
-   "fuzzy": 652949.2395693599,
+   "fuzzy": 655541.23956936,
    "linked": 248576,
-   "matched": 572264,
+   "matched": 574856,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4668,
-   "named": 5500,
+   "exact": 4732,
+   "named": 5564,
    "total": 24153
   }
  },
