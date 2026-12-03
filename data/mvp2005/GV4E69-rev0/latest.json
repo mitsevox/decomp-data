@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "c26ef3c364b205c3",
-  "map.json": "b4a057fa5e0c43cc"
+  "history.json": "4a4ca909c14fbde0",
+  "map.json": "3ec310c6f3374fbc"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T03:29:07Z",
+ "measuredAt": "2026-12-03T03:30:31Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T03:27:47Z",
-  "revision": "6e38515db78a03570b675f4012816e0884dcc3cd",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47027842822",
-  "title": "Match scripted play commands and playback helpers (script_all; GV4E69-rev0) (#227)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6e38515db78a03570b675f4012816e0884dcc3cd"
+  "committedAt": "2026-12-03T03:29:27Z",
+  "revision": "75f4ccf1fb03994b31c1d8e758c54bb2aff75185",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47028049744",
+  "title": "Match animation events and playback helpers (animation_all; GV4E69-rev0) (#228)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/75f4ccf1fb03994b31c1d8e758c54bb2aff75185"
  },
  "summary": {
   "code": {
-   "fuzzy": 645282.23956604,
+   "fuzzy": 647862.23956604,
    "linked": 248576,
-   "matched": 564604,
+   "matched": 567184,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4544,
-   "named": 5383,
+   "exact": 4609,
+   "named": 5449,
    "total": 24153
   }
  },
