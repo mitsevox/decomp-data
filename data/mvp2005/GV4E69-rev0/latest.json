@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "ca2a55edd9aa7c11",
-  "map.json": "d1d5399d7746c9f0"
+  "history.json": "d9a3ffc0d1ca1637",
+  "map.json": "f2c428b0085cd6fb"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T10:21:08Z",
+ "measuredAt": "2026-12-03T10:35:50Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T10:19:59Z",
-  "revision": "ededfd6f676448f5d65cb054ed2416ec7a1f539b",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47084985105",
-  "title": "Compare EAGL and GameLib runtime helpers (Unk803BD944, Unk80377048, Unk8037B3AC; GV4E69-rev0) (#252)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ededfd6f676448f5d65cb054ed2416ec7a1f539b"
+  "committedAt": "2026-12-03T10:34:40Z",
+  "revision": "9ad6a9308cccde9b8c6dd2a36353c2989ac7ba44",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47087442211",
+  "title": "Compare native database checksums and resource archive helpers (database_all, assetmanager_all; GV4E69-rev0) (#254)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/9ad6a9308cccde9b8c6dd2a36353c2989ac7ba44"
  },
  "summary": {
   "code": {
-   "fuzzy": 768605.07966936,
+   "fuzzy": 779617.0796693598,
    "linked": 248576,
-   "matched": 684356,
+   "matched": 695368,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5828,
-   "named": 6661,
+   "exact": 5888,
+   "named": 6719,
    "total": 24153
   }
  },
