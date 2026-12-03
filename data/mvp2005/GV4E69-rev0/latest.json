@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "936d37b8edb28bb5",
-  "map.json": "8c0255dedb656698"
+  "history.json": "d5502060e487f588",
+  "map.json": "138742f312eb4e46"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T14:49:00Z",
+ "measuredAt": "2026-12-03T14:50:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T14:47:44Z",
-  "revision": "0d4220bcd4f254db80fae486aa6f0a8e2ca8aacf",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47130813450",
-  "title": "Compare timeline, curve and diagnostic utilities (unk_803249D4, unk_80328234, exception_all; GV4E69-rev0) (#277)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/0d4220bcd4f254db80fae486aa6f0a8e2ca8aacf"
+  "committedAt": "2026-12-03T14:49:37Z",
+  "revision": "efe5af6bc81a1fe4eb62080c3d2bc0e03c16f038",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47131193381",
+  "title": "Compare native indexed-row providers (unk_8052A208; GV4E69-rev0) (#278)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/efe5af6bc81a1fe4eb62080c3d2bc0e03c16f038"
  },
  "summary": {
   "code": {
-   "fuzzy": 865583.11979412,
+   "fuzzy": 866411.11979412,
    "linked": 248576,
-   "matched": 778968,
+   "matched": 779796,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6438,
-   "named": 7337,
+   "exact": 6455,
+   "named": 7354,
    "total": 24153
   }
  },
