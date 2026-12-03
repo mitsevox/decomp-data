@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "e7f6ddc31183e185",
-  "map.json": "82ebd70efa144c2b"
+  "history.json": "e0de3ba3719a6ca8",
+  "map.json": "c9bd5bcdec793e28"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T21:00:37Z",
+ "measuredAt": "2026-12-03T21:02:48Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T20:59:14Z",
-  "revision": "e377b4a9a4721b44f87942b5a0188e05ef074da5",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47201779391",
-  "title": "Compare record, runtime and middleware storage (unk_8016FF40, GameLib, RealFile; GV4E69-rev0) (#289)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e377b4a9a4721b44f87942b5a0188e05ef074da5"
+  "committedAt": "2026-12-03T21:01:17Z",
+  "revision": "1bda440b5d86061deb2e8831ada78bc7faabe2c3",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47202162133",
+  "title": "Compare native record storage and transfer (unk_8052A208, database_all; GV4E69-rev0) (#290)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1bda440b5d86061deb2e8831ada78bc7faabe2c3"
  },
  "summary": {
   "code": {
-   "fuzzy": 928564.4797756401,
+   "fuzzy": 935703.0797756402,
    "linked": 248576,
-   "matched": 839628,
+   "matched": 847024,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6973,
-   "named": 7884,
+   "exact": 7048,
+   "named": 7969,
    "total": 24153
   }
  },
