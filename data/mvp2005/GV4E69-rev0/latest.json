@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "bf6d641a02d3fce4",
-  "map.json": "596e4b7b48258aa0"
+  "history.json": "be0607ced64e2616",
+  "map.json": "39aea569f7b461c9"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T04:35:39Z",
+ "measuredAt": "2026-12-03T05:26:50Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T04:34:32Z",
-  "revision": "38fc36d7e0415c6564f1b9d2ed8670083d23aa56",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47036273223",
-  "title": "Recover live-play notifications and decisions (ai_all, fielder_all, runner_all; GV4E69-rev0) (#232)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/38fc36d7e0415c6564f1b9d2ed8670083d23aa56"
+  "committedAt": "2026-12-03T05:25:35Z",
+  "revision": "1a9fada9260c7b2204afc531bc628fef05342621",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47042495623",
+  "title": "Compare animation marker and warp helpers (animation_all; GV4E69-rev0) (#233)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1a9fada9260c7b2204afc531bc628fef05342621"
  },
  "summary": {
   "code": {
-   "fuzzy": 660058.6795711999,
+   "fuzzy": 662350.6795711999,
    "linked": 248576,
-   "matched": 579328,
+   "matched": 581620,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4773,
-   "named": 5603,
+   "exact": 4833,
+   "named": 5660,
    "total": 24153
   }
  },
