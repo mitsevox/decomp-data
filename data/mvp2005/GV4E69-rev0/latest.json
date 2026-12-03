@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "666f7ebe9a74b433",
-  "map.json": "aec912eca70b2ce6"
+  "history.json": "19a9fe8c07699f2f",
+  "map.json": "9d6d010e0b69d9c0"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T13:29:00Z",
+ "measuredAt": "2026-12-03T13:30:41Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T13:27:23Z",
-  "revision": "2e694d10dc625b026ce70281e2ddc0489c6dec79",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47115950602",
-  "title": "Compare keyed row and descriptor storage (database_all; GV4E69-rev0) (#269)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2e694d10dc625b026ce70281e2ddc0489c6dec79"
+  "committedAt": "2026-12-03T13:29:04Z",
+  "revision": "87f21ee141a3a002c7f5377b16c74461ee840146",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47116175105",
+  "title": "Compare native row readers and bounded storage (database_all; GV4E69-rev0) (#270)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/87f21ee141a3a002c7f5377b16c74461ee840146"
  },
  "summary": {
   "code": {
-   "fuzzy": 833584.9997874799,
+   "fuzzy": 846828.99978748,
    "linked": 248576,
-   "matched": 748256,
+   "matched": 761500,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6252,
-   "named": 7102,
+   "exact": 6280,
+   "named": 7129,
    "total": 24153
   }
  },
