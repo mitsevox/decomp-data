@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "f123398e08586774",
-  "map.json": "cdd484d2b2777248"
+  "history.json": "7bf9117011d3f491",
+  "map.json": "97541030283b8468"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T12:20:43Z",
+ "measuredAt": "2026-12-03T12:22:24Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T12:19:23Z",
-  "revision": "c88ad80051a179dbcaafe68512a20845e730387f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47104482422",
-  "title": "Compare native index lifetimes, curves and render memory (database_all, unk_80303AC4, unk_80328234; GV4E69-rev0) (#263)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/c88ad80051a179dbcaafe68512a20845e730387f"
+  "committedAt": "2026-12-03T12:21:13Z",
+  "revision": "6b6911fe2dd325a7a08ab09d1a51632c3147d595",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47104784597",
+  "title": "Compare geometry kernels and native storage helpers (geomlib_all, gc_interface, filesys; GV4E69-rev0) (#264)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6b6911fe2dd325a7a08ab09d1a51632c3147d595"
  },
  "summary": {
   "code": {
-   "fuzzy": 807515.0396541998,
+   "fuzzy": 808835.1997614799,
    "linked": 248576,
-   "matched": 723264,
+   "matched": 724692,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6109,
-   "named": 6999,
+   "exact": 6115,
+   "named": 7003,
    "total": 24153
   }
  },
