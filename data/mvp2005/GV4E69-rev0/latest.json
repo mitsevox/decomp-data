@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "eb96a6215119ad84",
-  "map.json": "72c2f4fdffda9602"
+  "history.json": "666f7ebe9a74b433",
+  "map.json": "aec912eca70b2ce6"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T13:14:54Z",
+ "measuredAt": "2026-12-03T13:29:00Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T13:13:38Z",
-  "revision": "dd16a17f3129ec935769a92a8a8cea577535300e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47113506591",
-  "title": "Compare native records, queues and diagnostic logging (unk_8016FF40, exception_all, unk_800042B0; GV4E69-rev0) (#268)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/dd16a17f3129ec935769a92a8a8cea577535300e"
+  "committedAt": "2026-12-03T13:27:23Z",
+  "revision": "2e694d10dc625b026ce70281e2ddc0489c6dec79",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47115950602",
+  "title": "Compare keyed row and descriptor storage (database_all; GV4E69-rev0) (#269)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2e694d10dc625b026ce70281e2ddc0489c6dec79"
  },
  "summary": {
   "code": {
-   "fuzzy": 830236.9997874799,
+   "fuzzy": 833584.9997874799,
    "linked": 248576,
-   "matched": 744908,
+   "matched": 748256,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6217,
-   "named": 7059,
+   "exact": 6252,
+   "named": 7102,
    "total": 24153
   }
  },
