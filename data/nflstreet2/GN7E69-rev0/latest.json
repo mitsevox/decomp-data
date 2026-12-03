@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "9c4cfc0062ed9d23",
-  "history.json": "1292b967c700c082",
-  "map.json": "674220e62ee7ff49"
+  "history.json": "f11b1d972143b13e",
+  "map.json": "8c318f3ffeb66de5"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T07:32:30Z",
+ "measuredAt": "2026-12-03T08:06:41Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T07:28:34Z",
-  "revision": "8a9f6d9894cb1cbcb7c8166eb160277828dd02f6",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47058228225",
-  "title": "files_closed.py: a file that uses an address-built name is not closed (GN7E69-rev0) (#1606)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/8a9f6d9894cb1cbcb7c8166eb160277828dd02f6"
+  "committedAt": "2026-12-03T08:02:33Z",
+  "revision": "7fdc59eec1489ed558bec1a882ffd59f7a23c171",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47063004487",
+  "title": "Data lane: llFileioFont.c system font, PlayBuffer.cpp play-editor data (GN7E69-rev0) (#1607)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/7fdc59eec1489ed558bec1a882ffd59f7a23c171"
  },
  "summary": {
   "code": {
@@ -26,16 +26,16 @@
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1422384.0,
-   "linked": 1422008,
-   "matched": 1422384,
+   "fuzzy": 1446140.0,
+   "linked": 1445764,
+   "matched": 1446140,
    "total": 1460833
   },
   "files": {
-   "closed": 874,
-   "exact": 937,
-   "named": 938,
-   "total": 1018
+   "closed": 876,
+   "exact": 939,
+   "named": 940,
+   "total": 1020
   },
   "functions": {
    "exact": 14015,
