@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "437987105e38b1de",
-  "map.json": "f6d41e7dfe3dc6e4"
+  "history.json": "2a6b1ff1e4acf0d0",
+  "map.json": "328f62b778bbb621"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T06:11:10Z",
+ "measuredAt": "2026-12-03T06:12:59Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T06:10:04Z",
-  "revision": "3e782fd466c61771eac8154625f14f8854d4b1c3",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47047969312",
-  "title": "Compare animation transform and dispatch support (animation_all, animlib; GV4E69-rev0) (#237)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/3e782fd466c61771eac8154625f14f8854d4b1c3"
+  "committedAt": "2026-12-03T06:11:50Z",
+  "revision": "cfc22f771f5e24c1890c48266d289d653d8c5b9a",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47048203388",
+  "title": "Compare on-field dispatch and replacement families (ai_all, fielder_all, runner_all; GV4E69-rev0) (#238)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/cfc22f771f5e24c1890c48266d289d653d8c5b9a"
  },
  "summary": {
   "code": {
-   "fuzzy": 683469.0395831999,
+   "fuzzy": 703553.0395831999,
    "linked": 248576,
-   "matched": 602000,
+   "matched": 622084,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 164452.70163966878,
+   "fuzzy": 164752.85549254878,
    "linked": 161908,
    "matched": 162108,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5023,
-   "named": 5846,
+   "exact": 5086,
+   "named": 5909,
    "total": 24153
   }
  },
