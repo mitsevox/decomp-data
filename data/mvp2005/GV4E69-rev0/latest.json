@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "af0f0dd4bc6bf7a2",
-  "map.json": "7c78483795777836"
+  "history.json": "437987105e38b1de",
+  "map.json": "f6d41e7dfe3dc6e4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T06:09:14Z",
+ "measuredAt": "2026-12-03T06:11:10Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T06:08:04Z",
-  "revision": "8f8ff2c67758ead8066f0c46c7ba21f48b105eb4",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47047720578",
-  "title": "Compare resource lookup and archive support (assetmanager_all; GV4E69-rev0) (#236)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8f8ff2c67758ead8066f0c46c7ba21f48b105eb4"
+  "committedAt": "2026-12-03T06:10:04Z",
+  "revision": "3e782fd466c61771eac8154625f14f8854d4b1c3",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47047969312",
+  "title": "Compare animation transform and dispatch support (animation_all, animlib; GV4E69-rev0) (#237)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/3e782fd466c61771eac8154625f14f8854d4b1c3"
  },
  "summary": {
   "code": {
-   "fuzzy": 681057.0395832,
+   "fuzzy": 683469.0395831999,
    "linked": 248576,
-   "matched": 599588,
+   "matched": 602000,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4977,
-   "named": 5799,
+   "exact": 5023,
+   "named": 5846,
    "total": 24153
   }
  },
