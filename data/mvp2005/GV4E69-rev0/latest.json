@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "05e8066a4586c818",
-  "map.json": "a8c3adc11954f33f"
+  "history.json": "c6717ba7f59aa4d8",
+  "map.json": "63733fbe1f644e49"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T13:44:27Z",
+ "measuredAt": "2026-12-03T14:05:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T13:43:04Z",
-  "revision": "5a7679373efc89749386bd64c0821b03ba530183",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47118646422",
-  "title": "Compare diagnostic and numeric utilities (exception_all, unk_803249D4, Unk80377048, assetmanager_all; GV4E69-rev0) (#271)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/5a7679373efc89749386bd64c0821b03ba530183"
+  "committedAt": "2026-12-03T14:04:28Z",
+  "revision": "ffef47ded16aed76542ba2e123f5da7abe84624a",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47122560678",
+  "title": "Compare native descriptor ownership and storage (database_all; GV4E69-rev0) (#272)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ffef47ded16aed76542ba2e123f5da7abe84624a"
  },
  "summary": {
   "code": {
-   "fuzzy": 849560.99978748,
+   "fuzzy": 853896.99978748,
    "linked": 248576,
-   "matched": 764232,
+   "matched": 768568,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6307,
-   "named": 7156,
+   "exact": 6349,
+   "named": 7222,
    "total": 24153
   }
  },
