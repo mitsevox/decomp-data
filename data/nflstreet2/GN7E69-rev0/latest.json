@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "9aa57cc20657afdd",
-  "history.json": "21d9a81c5a8460df",
-  "map.json": "ab06598bdc6c1ccf"
+  "contributors.json": "100a967abbf31f85",
+  "history.json": "d74cc87967a7f8d2",
+  "map.json": "6baab932b300def5"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T03:09:23Z",
+ "measuredAt": "2026-12-03T04:36:03Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T03:05:40Z",
-  "revision": "f84f09223e91c745e62f8fd2767e3554c72e88a7",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47024958573",
-  "title": "Name Memory.c's ten placeholder functions at every caller (GN7E69-rev0) (#1596)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/f84f09223e91c745e62f8fd2767e3554c72e88a7"
+  "committedAt": "2026-12-03T04:32:11Z",
+  "revision": "ee6344d2163016112f890260fc5239a34ebd070d",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47035983599",
+  "title": "Lane D single holdouts: joypad, resources, speech, T3DB and XML files 0x801E0000-0x8021A000 (GN7E69-rev0) (#1599)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/ee6344d2163016112f890260fc5239a34ebd070d"
  },
  "summary": {
   "code": {
-   "fuzzy": 2640160.1602172,
-   "linked": 2508752,
-   "matched": 2510888,
+   "fuzzy": 2640211.8401244003,
+   "linked": 2511744,
+   "matched": 2513880,
    "total": 2648352
   },
   "data": {
@@ -32,13 +32,13 @@
    "total": 1460833
   },
   "files": {
-   "closed": 864,
+   "closed": 868,
    "exact": 935,
    "named": 936,
-   "total": 1031
+   "total": 1027
   },
   "functions": {
-   "exact": 14000,
+   "exact": 14004,
    "named": 14143,
    "total": 14155
   }
