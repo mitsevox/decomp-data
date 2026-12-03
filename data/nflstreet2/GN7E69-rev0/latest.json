@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "9c4cfc0062ed9d23",
-  "history.json": "fa157a03f549a9e3",
+  "history.json": "7247d701c8b08a81",
   "map.json": "674220e62ee7ff49"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T07:15:19Z",
+ "measuredAt": "2026-12-03T07:24:10Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T07:11:33Z",
-  "revision": "2cdf3c4af39831996503007c6ae11fa93e1edc33",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47055927328",
-  "title": "Data lane: ControllerMaps.cpp, PositionLabels.cpp, dbmtts.c/dbsrpt.c data (GN7E69-rev0) (#1603)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/2cdf3c4af39831996503007c6ae11fa93e1edc33"
+  "committedAt": "2026-12-03T07:20:17Z",
+  "revision": "e9bf9795a3c2c3e37b33b5b432ec7cd860223c5e",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47057112307",
+  "title": "Naming sweep: address-built types and labels that closed files use (GN7E69-rev0) (#1605)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/e9bf9795a3c2c3e37b33b5b432ec7cd860223c5e"
  },
  "summary": {
   "code": {
