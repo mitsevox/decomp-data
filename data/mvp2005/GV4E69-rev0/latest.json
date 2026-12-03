@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "b1743baa0bbc5fa1",
-  "map.json": "ab0fbde154ecf235"
+  "history.json": "bfa3eb297311ae39",
+  "map.json": "0582ff2a25e0720f"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T07:53:06Z",
+ "measuredAt": "2026-12-03T07:54:51Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T07:51:56Z",
-  "revision": "e461b0a9711e7d6afb0c6016aad128ee489c1e98",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47061479470",
-  "title": "Compare GameLib core and animation helpers (GV4E69-rev0) (#243)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e461b0a9711e7d6afb0c6016aad128ee489c1e98"
+  "committedAt": "2026-12-03T07:53:50Z",
+  "revision": "80cd5fdda66a5aae543a9cccea16304095ce4d51",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47061742831",
+  "title": "Compare input and camera support (unk_802D73E8, unk_802CB808; GV4E69-rev0) (#244)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/80cd5fdda66a5aae543a9cccea16304095ce4d51"
  },
  "summary": {
   "code": {
-   "fuzzy": 721651.7195755199,
+   "fuzzy": 725911.7195755199,
    "linked": 248576,
-   "matched": 639964,
+   "matched": 644224,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5318,
-   "named": 6140,
+   "exact": 5382,
+   "named": 6209,
    "total": 24153
   }
  },
