@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "4b2018cc2384fc0d",
-  "map.json": "27e5e9b84ee31c13"
+  "history.json": "49a4b9e49af9583c",
+  "map.json": "65223cea83572c3f"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T09:27:19Z",
+ "measuredAt": "2026-12-03T10:05:43Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T09:25:51Z",
-  "revision": "fd24d89f94c1e5165107166c02215a5e658cba3f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47075952337",
-  "title": "Compare RealMemCard, RealFile, VP6, SND and RealSystem helpers (GV4E69-rev0) (#250)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/fd24d89f94c1e5165107166c02215a5e658cba3f"
+  "committedAt": "2026-12-03T10:04:19Z",
+  "revision": "100c75332cfe3dc66e59cc82429d0753d3ef2de6",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47082372617",
+  "title": "Compare database payload, row storage and native index adapters (database_all; GV4E69-rev0) (#251)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/100c75332cfe3dc66e59cc82429d0753d3ef2de6"
  },
  "summary": {
   "code": {
-   "fuzzy": 757851.6396709599,
+   "fuzzy": 762203.6396709599,
    "linked": 248576,
-   "matched": 673260,
+   "matched": 677612,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5690,
-   "named": 6522,
+   "exact": 5756,
+   "named": 6588,
    "total": 24153
   }
  },
