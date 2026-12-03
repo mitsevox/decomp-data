@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "8eb8f15049db9b98",
-  "history.json": "e0d9025c3e2ae35b",
-  "map.json": "b55f8bb8bfb9c27e"
+  "contributors.json": "9aa57cc20657afdd",
+  "history.json": "9a24f8e3f69b122f",
+  "map.json": "6257d2c4caa48bbf"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T01:53:45Z",
+ "measuredAt": "2026-12-03T02:45:58Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T01:49:45Z",
-  "revision": "dc0856be7177a59453a43ff85f4bdc20e73163e5",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47014768397",
-  "title": "Close lane 6: UIS, database, sound and LZ engine files 0x8021A000-end (GN7E69-rev0) (#1594)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/dc0856be7177a59453a43ff85f4bdc20e73163e5"
+  "committedAt": "2026-12-03T02:42:38Z",
+  "revision": "815be6de876adcaa4f6ea5aa08cc754fe74f0867",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47021896054",
+  "title": "Close lane 4: name Assign.cpp, +10 exact holdouts (GN7E69-rev0) (#1592)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/815be6de876adcaa4f6ea5aa08cc754fe74f0867"
  },
  "summary": {
   "code": {
-   "fuzzy": 2639970.2002518,
-   "linked": 2500872,
-   "matched": 2503008,
+   "fuzzy": 2640160.1602172,
+   "linked": 2508752,
+   "matched": 2510888,
    "total": 2648352
   },
   "data": {
@@ -38,8 +38,8 @@
    "total": 1031
   },
   "functions": {
-   "exact": 13990,
-   "named": 13940,
+   "exact": 14000,
+   "named": 14133,
    "total": 14155
   }
  },
