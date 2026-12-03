@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "8923834e2f725249",
-  "history.json": "6d28be78fa97f2cd",
-  "map.json": "838f1cdf1971bea6"
+  "contributors.json": "b8a5729f1d0767af",
+  "history.json": "d171e9e814a661f2",
+  "map.json": "aaa6d4a19f285087"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T01:27:29Z",
+ "measuredAt": "2026-12-03T01:43:54Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T01:22:28Z",
-  "revision": "87a5643a1fc614dfc80cbc7aa47579e5aaa3055e",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47011022174",
-  "title": "Close lane 2: GamePhase.cpp included files, +7 exact, closes PlyrContact, PlyrContactQuery, PlyrAnimWall (GN7E69-rev0) (#1591)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/87a5643a1fc614dfc80cbc7aa47579e5aaa3055e"
+  "committedAt": "2026-12-03T01:39:54Z",
+  "revision": "d326cc8bc66556f390e6f532071a56789876a081",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47013440991",
+  "title": "Close lane 5: engine sound, memory card, video, T3DB 0x801AE000-0x8021A000 (GN7E69-rev0) (#1595)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/d326cc8bc66556f390e6f532071a56789876a081"
  },
  "summary": {
   "code": {
-   "fuzzy": 2639553.960169119,
-   "linked": 2495428,
-   "matched": 2497564,
+   "fuzzy": 2639840.9201973993,
+   "linked": 2498112,
+   "matched": 2500248,
    "total": 2648352
   },
   "data": {
@@ -32,13 +32,13 @@
    "total": 1460833
   },
   "files": {
-   "closed": 859,
+   "closed": 862,
    "exact": 935,
    "named": 936,
-   "total": 1036
+   "total": 1033
   },
   "functions": {
-   "exact": 13983,
+   "exact": 13987,
    "named": 13876,
    "total": 14155
   }
