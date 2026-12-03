@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "df43b4e9a9f1e834",
-  "map.json": "d64395abb5448c2b"
+  "history.json": "90bf4704cfa377a8",
+  "map.json": "7e50b30e0544826d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T14:34:44Z",
+ "measuredAt": "2026-12-03T14:41:25Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T14:33:27Z",
-  "revision": "09217804b8a1b1e8d5e85f8100580bf64df473d2",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47128039314",
-  "title": "Compare native indexed row storage (database_all; GV4E69-rev0) (#276)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/09217804b8a1b1e8d5e85f8100580bf64df473d2"
+  "committedAt": "2026-12-03T14:40:02Z",
+  "revision": "7b93d728bc9f8146f7931e52791daeb11ef286e5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47129306286",
+  "title": "Compare remaining descriptor storage (database_all; GV4E69-rev0) (#275)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/7b93d728bc9f8146f7931e52791daeb11ef286e5"
  },
  "summary": {
   "code": {
-   "fuzzy": 858019.7997866799,
+   "fuzzy": 863509.79979652,
    "linked": 248576,
-   "matched": 772236,
+   "matched": 777252,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6394,
-   "named": 7273,
+   "exact": 6421,
+   "named": 7317,
    "total": 24153
   }
  },
