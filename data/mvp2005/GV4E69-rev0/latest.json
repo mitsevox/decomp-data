@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d5502060e487f588",
-  "map.json": "138742f312eb4e46"
+  "history.json": "097046baa9e8728b",
+  "map.json": "34f364cb0b3138b9"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T14:50:53Z",
+ "measuredAt": "2026-12-03T15:52:52Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T14:49:37Z",
-  "revision": "efe5af6bc81a1fe4eb62080c3d2bc0e03c16f038",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47131193381",
-  "title": "Compare native indexed-row providers (unk_8052A208; GV4E69-rev0) (#278)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/efe5af6bc81a1fe4eb62080c3d2bc0e03c16f038"
+  "committedAt": "2026-12-03T15:51:43Z",
+  "revision": "a00a240c0e2e9113bde4337fc575eaa707932a8e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47143661363",
+  "title": "Compare database storage initialization (database_all; GV4E69-rev0) (#279)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/a00a240c0e2e9113bde4337fc575eaa707932a8e"
  },
  "summary": {
   "code": {
-   "fuzzy": 866411.11979412,
+   "fuzzy": 868398.51980296,
    "linked": 248576,
-   "matched": 779796,
+   "matched": 781156,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6455,
-   "named": 7354,
+   "exact": 6465,
+   "named": 7363,
    "total": 24153
   }
  },
