@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "e6ac2cb08ac564b5",
-  "map.json": "806f9e844e4f2b95"
+  "history.json": "fd7c1a1c21a89417",
+  "map.json": "2e9add5cf7262ebb"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T08:43:55Z",
+ "measuredAt": "2026-12-03T09:19:03Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T08:42:47Z",
-  "revision": "15666f71f92c695cc20f1255151862c440c30be6",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47069018323",
-  "title": "Compare controller, camera, and EAGL channel support (unk_802D73E8, unk_802CB808, Unk803BD944; GV4E69-rev0) (#246)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/15666f71f92c695cc20f1255151862c440c30be6"
+  "committedAt": "2026-12-03T09:17:50Z",
+  "revision": "8bfe18f0eae7ce39d90210ecee6443058c23d552",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47074628742",
+  "title": "Compare native database dispatch, storage and descriptor adapters (database_all; GV4E69-rev0) (#248)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/8bfe18f0eae7ce39d90210ecee6443058c23d552"
  },
  "summary": {
   "code": {
-   "fuzzy": 739354.0395793599,
+   "fuzzy": 743790.0395793599,
    "linked": 248576,
-   "matched": 657104,
+   "matched": 661540,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5539,
-   "named": 6367,
+   "exact": 5615,
+   "named": 6443,
    "total": 24153
   }
  },
