@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "798f5ddc71b494ea",
-  "map.json": "3dea6fd33cf50867"
+  "history.json": "bf6d641a02d3fce4",
+  "map.json": "596e4b7b48258aa0"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T04:33:51Z",
+ "measuredAt": "2026-12-03T04:35:39Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T04:32:46Z",
-  "revision": "225d1335fdf43b4b5019d29b96fd9a863eb4b598",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47036058801",
-  "title": "Compare animation track and action helpers (animation_all; GV4E69-rev0) (#231)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/225d1335fdf43b4b5019d29b96fd9a863eb4b598"
+  "committedAt": "2026-12-03T04:34:32Z",
+  "revision": "38fc36d7e0415c6564f1b9d2ed8670083d23aa56",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47036273223",
+  "title": "Recover live-play notifications and decisions (ai_all, fielder_all, runner_all; GV4E69-rev0) (#232)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/38fc36d7e0415c6564f1b9d2ed8670083d23aa56"
  },
  "summary": {
   "code": {
-   "fuzzy": 655541.23956936,
+   "fuzzy": 660058.6795711999,
    "linked": 248576,
-   "matched": 574856,
+   "matched": 579328,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 164155.9203352688,
+   "fuzzy": 164317.8091501488,
    "linked": 161908,
    "matched": 162108,
    "total": 1369112
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4732,
-   "named": 5564,
+   "exact": 4773,
+   "named": 5603,
    "total": 24153
   }
  },
