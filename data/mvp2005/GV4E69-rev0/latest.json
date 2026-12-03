@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "b927b79687c42110",
-  "map.json": "d2f4f1e5120958d3"
+  "history.json": "148ebfebb8010e8a",
+  "map.json": "93ea075aaa8a9d55"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T14:07:48Z",
+ "measuredAt": "2026-12-03T14:22:07Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T14:06:32Z",
-  "revision": "f9c5df1a24d11362e3930d8e32ac4b7d4a51bd40",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47122947334",
-  "title": "Compare native cache and packed-resource storage (assetmanager_all; GV4E69-rev0) (#273)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/f9c5df1a24d11362e3930d8e32ac4b7d4a51bd40"
+  "committedAt": "2026-12-03T14:20:44Z",
+  "revision": "5d479e6a0f5e58e4dc130f1ffec7ff01414d3128",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47125608593",
+  "title": "Compare platform storage and diagnostic support (unk_800057D8, unk_8000C2C4, unk_800042B0, unk_80328234; GV4E69-rev0) (#274)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5d479e6a0f5e58e4dc130f1ffec7ff01414d3128"
  },
  "summary": {
   "code": {
-   "fuzzy": 855992.99978748,
+   "fuzzy": 857304.99978748,
    "linked": 248576,
-   "matched": 770664,
+   "matched": 771976,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 6360,
-   "named": 7235,
+   "exact": 6391,
+   "named": 7267,
    "total": 24153
   }
  },
