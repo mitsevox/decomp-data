@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "100a967abbf31f85",
-  "history.json": "d74cc87967a7f8d2",
-  "map.json": "6baab932b300def5"
+  "contributors.json": "aacad9e8dc9fa93f",
+  "history.json": "81e8011fa1abc3e0",
+  "map.json": "1abbc8252c6ba27b"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T04:36:03Z",
+ "measuredAt": "2026-12-03T04:53:37Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T04:32:11Z",
-  "revision": "ee6344d2163016112f890260fc5239a34ebd070d",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47035983599",
-  "title": "Lane D single holdouts: joypad, resources, speech, T3DB and XML files 0x801E0000-0x8021A000 (GN7E69-rev0) (#1599)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/ee6344d2163016112f890260fc5239a34ebd070d"
+  "committedAt": "2026-12-03T04:49:46Z",
+  "revision": "bc467dd0fd57f58a069f8bafc55b340732fd00a3",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47038105512",
+  "title": "Lane A single holdouts: close StoreDb.cpp, record attempts on 12 holdouts 0x80000000-0x8008E978 (GN7E69-rev0) (#1601)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/bc467dd0fd57f58a069f8bafc55b340732fd00a3"
  },
  "summary": {
   "code": {
-   "fuzzy": 2640211.8401244003,
-   "linked": 2511744,
-   "matched": 2513880,
+   "fuzzy": 2640223.9601372,
+   "linked": 2512192,
+   "matched": 2514328,
    "total": 2648352
   },
   "data": {
@@ -32,13 +32,13 @@
    "total": 1460833
   },
   "files": {
-   "closed": 868,
+   "closed": 869,
    "exact": 935,
    "named": 936,
-   "total": 1027
+   "total": 1026
   },
   "functions": {
-   "exact": 14004,
+   "exact": 14005,
    "named": 14143,
    "total": 14155
   }
