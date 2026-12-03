@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "e98f5570b68a570e",
-  "map.json": "3db634a79ef012a9"
+  "history.json": "916e98de769b5135",
+  "map.json": "1cab45ff70cd718c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T11:18:27Z",
+ "measuredAt": "2026-12-03T11:39:26Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T11:17:09Z",
-  "revision": "9be01f3d1ff2de1dc23cb4f58b1c9f278152c79f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47094442284",
-  "title": "Compare archive records, shape storage and CSIS runtime (GV4E69-rev0) (#258)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/9be01f3d1ff2de1dc23cb4f58b1c9f278152c79f"
+  "committedAt": "2026-12-03T11:38:13Z",
+  "revision": "cb404aa06c676068101de4406c90625bfff54127",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47097847045",
+  "title": "Compare graphics resource caches and buffer ownership (assetmanager_all; GV4E69-rev0) (#259)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/cb404aa06c676068101de4406c90625bfff54127"
  },
  "summary": {
   "code": {
-   "fuzzy": 792386.1596769199,
+   "fuzzy": 795126.35967652,
    "linked": 248576,
-   "matched": 708784,
+   "matched": 711316,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 5993,
-   "named": 6819,
+   "exact": 6012,
+   "named": 6842,
    "total": 24153
   }
  },
