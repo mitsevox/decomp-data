@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "76624b79d865a680",
-  "map.json": "754e0f6c3d7d47d1"
+  "history.json": "42ca9188bd4dc8ed",
+  "map.json": "f989f288ae8e2b1a"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T23:35:53Z",
+ "measuredAt": "2026-12-03T23:37:46Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T23:34:22Z",
-  "revision": "2bdbc8708b26782d6c8240839925700fe59f2734",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47228577429",
-  "title": "GV4E69-rev0: native storage and runtime helpers (unk_8043FDB8, unk_80328234, script_all) (#292)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2bdbc8708b26782d6c8240839925700fe59f2734"
+  "committedAt": "2026-12-03T23:36:22Z",
+  "revision": "bdc62e7fc2cf85deb2eb822166ba7dbd582f832e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47228881681",
+  "title": "[GV4E69-rev0] database_all and unk_8016FF40 storage helpers (#293)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/bdc62e7fc2cf85deb2eb822166ba7dbd582f832e"
  },
  "summary": {
   "code": {
-   "fuzzy": 939627.0797756402,
+   "fuzzy": 940731.07977564,
    "linked": 248576,
-   "matched": 850948,
+   "matched": 852052,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 7095,
-   "named": 8018,
+   "exact": 7110,
+   "named": 8033,
    "total": 24153
   }
  },
