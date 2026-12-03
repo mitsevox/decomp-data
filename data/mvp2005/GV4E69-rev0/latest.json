@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "d964b66eb7f3fa4d",
-  "map.json": "6e0fcf1a7e6e9b6e"
+  "history.json": "2a0a49844ae7e7fb",
+  "map.json": "72a48352e0e37748"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T00:38:36Z",
+ "measuredAt": "2026-12-03T00:51:16Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T00:37:29Z",
-  "revision": "20813c6fc61d494a394d78c4a1950b52dde57292",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47004810914",
-  "title": "Recover baserunner decisions and movement goals (runner_all, animation_all; GV4E69-rev0) (#222)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/20813c6fc61d494a394d78c4a1950b52dde57292"
+  "committedAt": "2026-12-03T00:50:09Z",
+  "revision": "901507e0f7cb18b65fc68e2edfe699e01808ccbc",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47006542343",
+  "title": "Map: readable function names on the site (tools; GV4E69-rev0) (#226)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/901507e0f7cb18b65fc68e2edfe699e01808ccbc"
  },
  "summary": {
   "code": {
