@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "c1e434e8651f7a81",
-  "map.json": "a726615613eaa7f7"
+  "history.json": "7bfe3f7262ab91dd",
+  "map.json": "05b9db91d385be97"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T11:46:56Z",
+ "measuredAt": "2026-12-03T11:53:47Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T11:45:30Z",
-  "revision": "03e3d1e1acbca78305a80f58ebbcfa27da4a0b66",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47099011055",
-  "title": "Compare indexed-row access and binary database storage (database_all; GV4E69-rev0) (#260)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/03e3d1e1acbca78305a80f58ebbcfa27da4a0b66"
+  "committedAt": "2026-12-03T11:52:36Z",
+  "revision": "f5dcbb3854f6802f5005e57c5a7dd6824692351d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47100125110",
+  "title": "Compare speech-bank, VP6 and native audio helpers (Unk803912F8, criticalpath, snddrv; GV4E69-rev0) (#261)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f5dcbb3854f6802f5005e57c5a7dd6824692351d"
  },
  "summary": {
   "code": {
-   "fuzzy": 798542.3596765199,
+   "fuzzy": 800010.3596765199,
    "linked": 248576,
-   "matched": 714732,
+   "matched": 716200,
    "total": 5896240
   },
   "data": {
@@ -31,13 +31,13 @@
    "total": 1369112
   },
   "files": {
-   "exact": 367,
+   "exact": 368,
    "named": 579,
    "total": 650
   },
   "functions": {
-   "exact": 6049,
-   "named": 6907,
+   "exact": 6059,
+   "named": 6913,
    "total": 24153
   }
  },
