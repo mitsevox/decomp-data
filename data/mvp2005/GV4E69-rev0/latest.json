@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "9d8d59dde09222fb",
-  "map.json": "92be0dce008e30f0"
+  "history.json": "d964b66eb7f3fa4d",
+  "map.json": "6e0fcf1a7e6e9b6e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T00:37:03Z",
+ "measuredAt": "2026-12-03T00:38:36Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T00:35:43Z",
-  "revision": "373094a14cb0ee8059545ccc48b49bcac8a83ece",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47004569232",
-  "title": "Recover fielding decisions and live-play tasks (fielder_all; GV4E69-rev0) (#221)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/373094a14cb0ee8059545ccc48b49bcac8a83ece"
+  "committedAt": "2026-12-03T00:37:29Z",
+  "revision": "20813c6fc61d494a394d78c4a1950b52dde57292",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47004810914",
+  "title": "Recover baserunner decisions and movement goals (runner_all, animation_all; GV4E69-rev0) (#222)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/20813c6fc61d494a394d78c4a1950b52dde57292"
  },
  "summary": {
   "code": {
-   "fuzzy": 625847.1594970401,
+   "fuzzy": 628903.55948608,
    "linked": 248576,
-   "matched": 548852,
+   "matched": 550448,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 4329,
-   "named": 5190,
+   "exact": 4337,
+   "named": 5205,
    "total": 24153
   }
  },
