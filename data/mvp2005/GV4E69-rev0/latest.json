@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "fd7c1a1c21a89417",
-  "map.json": "2e9add5cf7262ebb"
+  "history.json": "830ac28aaf066130",
+  "map.json": "4baccbf99bc1b669"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T09:19:03Z",
+ "measuredAt": "2026-12-03T09:23:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T09:17:50Z",
-  "revision": "8bfe18f0eae7ce39d90210ecee6443058c23d552",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47074628742",
-  "title": "Compare native database dispatch, storage and descriptor adapters (database_all; GV4E69-rev0) (#248)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8bfe18f0eae7ce39d90210ecee6443058c23d552"
+  "committedAt": "2026-12-03T09:22:07Z",
+  "revision": "9a967e8c88216233e90e20ce184181a4d5ca4af5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47075334794",
+  "title": "Compare EAGL animation and runtime helpers (Unk803BD944, Unk803BA9DC, Unk803D7868, dlopen; GV4E69-rev0) (#249)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/9a967e8c88216233e90e20ce184181a4d5ca4af5"
  },
  "summary": {
   "code": {
-   "fuzzy": 743790.0395793599,
+   "fuzzy": 751804.7195775999,
    "linked": 248576,
-   "matched": 661540,
+   "matched": 669720,
    "total": 5896240
   },
   "data": {
@@ -31,13 +31,13 @@
    "total": 1369112
   },
   "files": {
-   "exact": 351,
+   "exact": 353,
    "named": 579,
    "total": 650
   },
   "functions": {
-   "exact": 5615,
-   "named": 6443,
+   "exact": 5673,
+   "named": 6504,
    "total": 24153
   }
  },
