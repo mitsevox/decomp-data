@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "0372592a0957db38",
-  "map.json": "7a9021a949ee67d0"
+  "history.json": "76624b79d865a680",
+  "map.json": "754e0f6c3d7d47d1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T21:04:41Z",
+ "measuredAt": "2026-12-03T23:35:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T21:03:07Z",
-  "revision": "329e34764014eed4b33e343616477900997941cb",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47202488244",
-  "title": "Compare AssetManager, EAGL and native geometry helpers (GV4E69-rev0) (#291)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/329e34764014eed4b33e343616477900997941cb"
+  "committedAt": "2026-12-03T23:34:22Z",
+  "revision": "2bdbc8708b26782d6c8240839925700fe59f2734",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47228577429",
+  "title": "GV4E69-rev0: native storage and runtime helpers (unk_8043FDB8, unk_80328234, script_all) (#292)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2bdbc8708b26782d6c8240839925700fe59f2734"
  },
  "summary": {
   "code": {
-   "fuzzy": 938643.0797756402,
+   "fuzzy": 939627.0797756402,
    "linked": 248576,
-   "matched": 849964,
+   "matched": 850948,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 7077,
-   "named": 8000,
+   "exact": 7095,
+   "named": 8018,
    "total": 24153
   }
  },
