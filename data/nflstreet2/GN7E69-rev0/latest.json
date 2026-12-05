@@ -1,44 +1,44 @@
 {
  "digests": {
-  "contributors.json": "9c4cfc0062ed9d23",
-  "history.json": "f11b1d972143b13e",
-  "map.json": "8c318f3ffeb66de5"
+  "contributors.json": "dd217df02cbc8bc9",
+  "history.json": "8a230e0785155da7",
+  "map.json": "16fff3ab82675871"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-03T08:06:41Z",
+ "measuredAt": "2026-12-05T09:39:25Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T08:02:33Z",
-  "revision": "7fdc59eec1489ed558bec1a882ffd59f7a23c171",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47063004487",
-  "title": "Data lane: llFileioFont.c system font, PlayBuffer.cpp play-editor data (GN7E69-rev0) (#1607)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/7fdc59eec1489ed558bec1a882ffd59f7a23c171"
+  "committedAt": "2026-12-05T09:35:19Z",
+  "revision": "a3d80518d939dfff892d3afdbd6414cc57e52e07",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47505026013",
+  "title": "Waves h6-r13: holdouts made exact, files closed (#1614, #1617, #1621, #1622) (GN7E69-rev0)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/a3d80518d939dfff892d3afdbd6414cc57e52e07"
  },
  "summary": {
   "code": {
-   "fuzzy": 2640761.5200426807,
-   "linked": 2519752,
-   "matched": 2521888,
+   "fuzzy": 2646045.7599053197,
+   "linked": 2604348,
+   "matched": 2606484,
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1446140.0,
-   "linked": 1445764,
-   "matched": 1446140,
+   "fuzzy": 1451484.0,
+   "linked": 1451108,
+   "matched": 1451484,
    "total": 1460833
   },
   "files": {
-   "closed": 876,
-   "exact": 939,
-   "named": 940,
-   "total": 1020
+   "closed": 915,
+   "exact": 942,
+   "named": 943,
+   "total": 984
   },
   "functions": {
-   "exact": 14015,
+   "exact": 14108,
    "named": 14143,
    "total": 14155
   }
