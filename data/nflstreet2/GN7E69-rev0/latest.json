@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "67230739b7745d97",
-  "history.json": "f8ff9485bbf1d77f",
+  "history.json": "05a8bf1d519d4146",
   "map.json": "c20c4d00a959d74c"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-06T10:10:54Z",
+ "measuredAt": "2026-12-06T10:20:23Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-06T10:07:33Z",
-  "revision": "ab11502424c966ae0f4b79757cfeb4918a1f54ad",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47636750253",
-  "title": "Waves r14-r18: holdouts made exact, data owned, files closed (#1623-#1633) (GN7E69-rev0)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/ab11502424c966ae0f4b79757cfeb4918a1f54ad"
+  "committedAt": "2026-12-06T10:16:42Z",
+  "revision": "0ed24b4ebe5d8e9b6fefa0a1fc4369f6ab9e62b2",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47637587575",
+  "title": "prodg_cc: CPP.exe crashes on GamePhase.cpp at path lengths 3 mod 4; pass drive-qualified paths (GN7E69-rev0) (#1620)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/0ed24b4ebe5d8e9b6fefa0a1fc4369f6ab9e62b2"
  },
  "summary": {
   "code": {
