@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "c950c2971cbc24d6",
-  "history.json": "e6410c879e3a6b04",
+  "history.json": "4e0dd15f10ab5fd7",
   "map.json": "6beac54af539dde5"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-07T16:08:51Z",
+ "measuredAt": "2026-12-07T16:13:39Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-07T16:05:05Z",
-  "revision": "e9da5bc5aa7259d2b07aa51ae71855d803f23846",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47861989704",
-  "title": "Link retained defaults, palettes, lookup tables and sound state (GN7E69-rev0) (#1609)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/e9da5bc5aa7259d2b07aa51ae71855d803f23846"
+  "committedAt": "2026-12-07T16:05:10Z",
+  "revision": "e0e28f8db080c826355ae66617e02e9df3d8262b",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47862007084",
+  "title": "test_source_build: pin the codeless SDK (mwcc) unit rules in main's discarded form (GN7E69-rev0) (#1618)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/e0e28f8db080c826355ae66617e02e9df3d8262b"
  },
  "summary": {
   "code": {
