@@ -1,44 +1,44 @@
 {
  "digests": {
-  "contributors.json": "67230739b7745d97",
-  "history.json": "05a8bf1d519d4146",
-  "map.json": "c20c4d00a959d74c"
+  "contributors.json": "c950c2971cbc24d6",
+  "history.json": "8a83129538a3ced5",
+  "map.json": "00bc0d47d1e0ecc4"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-06T10:20:23Z",
+ "measuredAt": "2026-12-07T16:02:00Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-06T10:16:42Z",
-  "revision": "0ed24b4ebe5d8e9b6fefa0a1fc4369f6ab9e62b2",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47637587575",
-  "title": "prodg_cc: CPP.exe crashes on GamePhase.cpp at path lengths 3 mod 4; pass drive-qualified paths (GN7E69-rev0) (#1620)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/0ed24b4ebe5d8e9b6fefa0a1fc4369f6ab9e62b2"
+  "committedAt": "2026-12-07T15:58:00Z",
+  "revision": "57b6c20b4a28452f9867ff8f553fb1d2c362fc38",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47860524683",
+  "title": "Wave r19: holdouts made exact (natural), Assign.cpp linked whole, llmodel.c (#1635, #1637, #1638) (GN7E69-rev0)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/57b6c20b4a28452f9867ff8f553fb1d2c362fc38"
  },
  "summary": {
   "code": {
-   "fuzzy": 2647958.3197922395,
-   "linked": 2638472,
-   "matched": 2638472,
+   "fuzzy": 2648079.959944,
+   "linked": 2644764,
+   "matched": 2644764,
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1455267.0,
-   "linked": 1455219,
-   "matched": 1455267,
+   "fuzzy": 1455795.0,
+   "linked": 1455795,
+   "matched": 1455795,
    "total": 1460833
   },
   "files": {
-   "closed": 942,
-   "exact": 949,
-   "named": 949,
+   "closed": 953,
+   "exact": 955,
+   "named": 955,
    "total": 966
   },
   "functions": {
-   "exact": 14147,
+   "exact": 14153,
    "named": 14143,
    "total": 14155
   }
