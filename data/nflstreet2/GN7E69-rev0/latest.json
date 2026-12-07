@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "c950c2971cbc24d6",
-  "history.json": "8a83129538a3ced5",
-  "map.json": "00bc0d47d1e0ecc4"
+  "history.json": "e6410c879e3a6b04",
+  "map.json": "6beac54af539dde5"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-07T16:02:00Z",
+ "measuredAt": "2026-12-07T16:08:51Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-07T15:58:00Z",
-  "revision": "57b6c20b4a28452f9867ff8f553fb1d2c362fc38",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47860524683",
-  "title": "Wave r19: holdouts made exact (natural), Assign.cpp linked whole, llmodel.c (#1635, #1637, #1638) (GN7E69-rev0)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/57b6c20b4a28452f9867ff8f553fb1d2c362fc38"
+  "committedAt": "2026-12-07T16:05:05Z",
+  "revision": "e9da5bc5aa7259d2b07aa51ae71855d803f23846",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/47861989704",
+  "title": "Link retained defaults, palettes, lookup tables and sound state (GN7E69-rev0) (#1609)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/e9da5bc5aa7259d2b07aa51ae71855d803f23846"
  },
  "summary": {
   "code": {
@@ -26,16 +26,16 @@
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1455795.0,
-   "linked": 1455795,
-   "matched": 1455795,
+   "fuzzy": 1458547.0,
+   "linked": 1458547,
+   "matched": 1458547,
    "total": 1460833
   },
   "files": {
-   "closed": 953,
-   "exact": 955,
-   "named": 955,
-   "total": 966
+   "closed": 954,
+   "exact": 956,
+   "named": 956,
+   "total": 967
   },
   "functions": {
    "exact": 14153,
