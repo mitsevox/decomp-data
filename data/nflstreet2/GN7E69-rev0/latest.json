@@ -1,28 +1,28 @@
 {
  "digests": {
-  "contributors.json": "cf8d95750ac54507",
-  "history.json": "50ce18fdeb8af7aa",
-  "map.json": "fc984c16069ffc95"
+  "contributors.json": "530293e4010ab56c",
+  "history.json": "2f76dbe0c21d60c7",
+  "map.json": "4eeb42865b7791cf"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:31:39Z",
+ "measuredAt": "2026-12-08T18:35:56Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T18:27:59Z",
-  "revision": "c55ccaf9ca79c0ee5c1558aa38b69c7cca11dc97",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48130527252",
-  "title": "saemstimupdt.c: binding-free hand-written client loop, assembly row (GN7E69-rev0) (#1643)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/c55ccaf9ca79c0ee5c1558aa38b69c7cca11dc97"
+  "committedAt": "2026-12-08T18:32:28Z",
+  "revision": "e8d6452527af72d87e45a0901772253fe86e2b9c",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48131435003",
+  "title": "Code padding before a unit's own .rodata and 8-byte fileserver.c PC* entries (GN7E69-rev0) (#1648)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/e8d6452527af72d87e45a0901772253fe86e2b9c"
  },
  "summary": {
   "code": {
-   "fuzzy": 2648260.0,
-   "linked": 2648260,
-   "matched": 2648260,
+   "fuzzy": 2648276.0,
+   "linked": 2648276,
+   "matched": 2648276,
    "total": 2648352
   },
   "data": {
@@ -38,9 +38,9 @@
    "total": 959
   },
   "functions": {
-   "exact": 14155,
+   "exact": 14143,
    "named": 14143,
-   "total": 14155
+   "total": 14143
   }
  },
  "target": "GN7E69-rev0",
