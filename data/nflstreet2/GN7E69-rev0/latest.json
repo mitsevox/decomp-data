@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "cf8d95750ac54507",
-  "history.json": "718baa636f56cb63",
+  "history.json": "0766603ea39f55c4",
   "map.json": "fc984c16069ffc95"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:17:26Z",
+ "measuredAt": "2026-12-08T18:22:27Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T18:12:55Z",
-  "revision": "3c801839fbfa5acc8ed22da21abeb0c7443d1ee6",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48127521235",
-  "title": "Register-steering do-while cleanup dw1: 13 of #1639's wrapper lines in 7 functions redone in plain exact code (+ UISStack case 88 with a labeled, build-proven dead initialiser), code unchanged (GN7E69-rev0) (#1644)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/3c801839fbfa5acc8ed22da21abeb0c7443d1ee6"
+  "committedAt": "2026-12-08T18:17:27Z",
+  "revision": "75a5710c064113912a7c6c5aed109801d82e8311",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48128420940",
+  "title": "Register-steering do-while cleanup dw4: AssignTurnAwayFromPlayers and AssignCoverTickReassign in plain code, per-arm statements proven by the PSP build, code unchanged (GN7E69-rev0) (#1647)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/75a5710c064113912a7c6c5aed109801d82e8311"
  },
  "summary": {
   "code": {
