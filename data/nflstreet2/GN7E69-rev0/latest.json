@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "cf8d95750ac54507",
-  "history.json": "a48365b3d579e0ff",
+  "history.json": "50ce18fdeb8af7aa",
   "map.json": "fc984c16069ffc95"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:26:40Z",
+ "measuredAt": "2026-12-08T18:31:39Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T18:23:30Z",
-  "revision": "66bffa176098fd3f272ae5f4352e28af1e9ff8d5",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48129629703",
-  "title": "Cleanup: asm and SDK pragma provenance, placeholder renames, unit/external rows and descriptive data subjects (GN7E69-rev0) (#1641)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/66bffa176098fd3f272ae5f4352e28af1e9ff8d5"
+  "committedAt": "2026-12-08T18:27:59Z",
+  "revision": "c55ccaf9ca79c0ee5c1558aa38b69c7cca11dc97",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48130527252",
+  "title": "saemstimupdt.c: binding-free hand-written client loop, assembly row (GN7E69-rev0) (#1643)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/c55ccaf9ca79c0ee5c1558aa38b69c7cca11dc97"
  },
  "summary": {
   "code": {
