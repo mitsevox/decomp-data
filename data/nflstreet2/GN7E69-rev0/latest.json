@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "cf8d95750ac54507",
-  "history.json": "d6bca7cfa8226fb9",
+  "history.json": "b87ea4608137ab58",
   "map.json": "fc984c16069ffc95"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:05:02Z",
+ "measuredAt": "2026-12-08T18:11:59Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T18:01:51Z",
-  "revision": "818c46c3201e82d5ab8bd1bf41b8349a8bb9ea81",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48125321672",
-  "title": "Register-steering do-while cleanup dw2: AssignCoverInitSlots in plain exact code from its debug-build ancestor, code unchanged (GN7E69-rev0) (#1645)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/818c46c3201e82d5ab8bd1bf41b8349a8bb9ea81"
+  "committedAt": "2026-12-08T18:07:53Z",
+  "revision": "f5a3056f2a41b9bc20fe9b3d183443d0c68270db",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48126521091",
+  "title": "CatchAnimComputeTiming: plain form, labeled dead initialiser, #1639 wrappers removed (GN7E69-rev0) (#1646)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/f5a3056f2a41b9bc20fe9b3d183443d0c68270db"
  },
  "summary": {
   "code": {
