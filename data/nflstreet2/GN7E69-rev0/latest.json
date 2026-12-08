@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "2f76dbe0c21d60c7",
+  "history.json": "7c1b963cee830c59",
   "map.json": "4eeb42865b7791cf"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:35:56Z",
+ "measuredAt": "2026-12-08T18:45:56Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T18:32:28Z",
-  "revision": "e8d6452527af72d87e45a0901772253fe86e2b9c",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48131435003",
-  "title": "Code padding before a unit's own .rodata and 8-byte fileserver.c PC* entries (GN7E69-rev0) (#1648)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/e8d6452527af72d87e45a0901772253fe86e2b9c"
+  "committedAt": "2026-12-08T18:42:28Z",
+  "revision": "2dd578669d683c983a4f37f189c8adacab80279a",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48133424584",
+  "title": "Owner ruling 2026-12-08: label the six kept do-while sites and record the six-build search for each (GN7E69-rev0) (#1650)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/2dd578669d683c983a4f37f189c8adacab80279a"
  },
  "summary": {
   "code": {
