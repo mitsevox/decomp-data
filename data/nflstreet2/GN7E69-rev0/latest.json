@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "cf8d95750ac54507",
-  "history.json": "3224310dec5c8141",
+  "history.json": "d6bca7cfa8226fb9",
   "map.json": "fc984c16069ffc95"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:00:22Z",
+ "measuredAt": "2026-12-08T18:05:02Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T17:56:14Z",
-  "revision": "e5c1edd5b21e756f99d7ca36b8b7bdd272208926",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48124218115",
-  "title": "Last two holdouts exact under the owner ruling of 2026-12-08 (CatchAnimSearch, PlayerIsLocked) and the PlayerDb data merge (GN7E69-rev0) (#1640)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/e5c1edd5b21e756f99d7ca36b8b7bdd272208926"
+  "committedAt": "2026-12-08T18:01:51Z",
+  "revision": "818c46c3201e82d5ab8bd1bf41b8349a8bb9ea81",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48125321672",
+  "title": "Register-steering do-while cleanup dw2: AssignCoverInitSlots in plain exact code from its debug-build ancestor, code unchanged (GN7E69-rev0) (#1645)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/818c46c3201e82d5ab8bd1bf41b8349a8bb9ea81"
  },
  "summary": {
   "code": {
