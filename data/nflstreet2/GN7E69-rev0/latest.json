@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "cf8d95750ac54507",
-  "history.json": "0766603ea39f55c4",
+  "history.json": "a48365b3d579e0ff",
   "map.json": "fc984c16069ffc95"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:22:27Z",
+ "measuredAt": "2026-12-08T18:26:40Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T18:17:27Z",
-  "revision": "75a5710c064113912a7c6c5aed109801d82e8311",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48128420940",
-  "title": "Register-steering do-while cleanup dw4: AssignTurnAwayFromPlayers and AssignCoverTickReassign in plain code, per-arm statements proven by the PSP build, code unchanged (GN7E69-rev0) (#1647)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/75a5710c064113912a7c6c5aed109801d82e8311"
+  "committedAt": "2026-12-08T18:23:30Z",
+  "revision": "66bffa176098fd3f272ae5f4352e28af1e9ff8d5",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48129629703",
+  "title": "Cleanup: asm and SDK pragma provenance, placeholder renames, unit/external rows and descriptive data subjects (GN7E69-rev0) (#1641)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/66bffa176098fd3f272ae5f4352e28af1e9ff8d5"
  },
  "summary": {
   "code": {
