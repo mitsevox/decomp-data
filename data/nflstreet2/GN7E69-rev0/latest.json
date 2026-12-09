@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "583af4f6b5ace082",
+  "history.json": "1a3ae7849b9030e7",
   "map.json": "f02d6891b2189880"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-09T12:40:01Z",
+ "measuredAt": "2026-12-09T12:46:59Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-09T12:35:23Z",
-  "revision": "eab8fb0cd744188a2f8c56d0078a0271c26d4e5e",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48303160328",
-  "title": "Data integration d1: r20dd/dh/lo/gap/dg/dg2/sc/lm, +989 B data, 6 new files closed (99.911% data) (GN7E69-rev0) (#1642)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/eab8fb0cd744188a2f8c56d0078a0271c26d4e5e"
+  "committedAt": "2026-12-09T12:43:20Z",
+  "revision": "5d6a7258ecafed254a02c27ce9fa7b46d4579535",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48304542068",
+  "title": "fftoa: newlib fdlibm.h EXTRACT_WORDS in place of the #1639 do-while forms (GN7E69-rev0) (#1649)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/5d6a7258ecafed254a02c27ce9fa7b46d4579535"
  },
  "summary": {
   "code": {
