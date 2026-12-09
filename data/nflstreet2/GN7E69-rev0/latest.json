@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "7c1b963cee830c59",
-  "map.json": "4eeb42865b7791cf"
+  "history.json": "583af4f6b5ace082",
+  "map.json": "f02d6891b2189880"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-08T18:45:56Z",
+ "measuredAt": "2026-12-09T12:40:01Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-08T18:42:28Z",
-  "revision": "2dd578669d683c983a4f37f189c8adacab80279a",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48133424584",
-  "title": "Owner ruling 2026-12-08: label the six kept do-while sites and record the six-build search for each (GN7E69-rev0) (#1650)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/2dd578669d683c983a4f37f189c8adacab80279a"
+  "committedAt": "2026-12-09T12:35:23Z",
+  "revision": "eab8fb0cd744188a2f8c56d0078a0271c26d4e5e",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48303160328",
+  "title": "Data integration d1: r20dd/dh/lo/gap/dg/dg2/sc/lm, +989 B data, 6 new files closed (99.911% data) (GN7E69-rev0) (#1642)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/eab8fb0cd744188a2f8c56d0078a0271c26d4e5e"
  },
  "summary": {
   "code": {
@@ -26,16 +26,16 @@
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1458723.0,
-   "linked": 1458723,
-   "matched": 1458723,
+   "fuzzy": 1459712.0,
+   "linked": 1459712,
+   "matched": 1459712,
    "total": 1460833
   },
   "files": {
-   "closed": 950,
-   "exact": 950,
-   "named": 950,
-   "total": 959
+   "closed": 956,
+   "exact": 956,
+   "named": 956,
+   "total": 965
   },
   "functions": {
    "exact": 14143,
