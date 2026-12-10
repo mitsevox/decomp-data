@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "12004e59e0048835",
+  "history.json": "18eab5fa1fd3610b",
   "map.json": "bc02f31c54cb4e36"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-10T02:08:40Z",
+ "measuredAt": "2026-12-10T02:13:24Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-10T02:05:16Z",
-  "revision": "f198ed22fb2710c9867a5976f34ddc2a6e47d388",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48453667154",
-  "title": "vector.c, llvector.c, llmatrix.c own the pools of ten discarded functions; two FAKEMATCH arrays removed (GN7E69-rev0) (#1654)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/f198ed22fb2710c9867a5976f34ddc2a6e47d388"
+  "committedAt": "2026-12-10T02:09:45Z",
+  "revision": "ee12465f4aba868dab5133cb44f6cbb6e939d127",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48454251424",
+  "title": "Evidence wording: refer to the reference builds generically (GN7E69-rev0) (#1655)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/ee12465f4aba868dab5133cb44f6cbb6e939d127"
  },
  "summary": {
   "code": {
