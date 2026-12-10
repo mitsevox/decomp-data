@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "1a3ae7849b9030e7",
-  "map.json": "f02d6891b2189880"
+  "history.json": "b03aa8a6e442deb6",
+  "map.json": "3c8f18e34e847c74"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-09T12:46:59Z",
+ "measuredAt": "2026-12-10T01:55:21Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-09T12:43:20Z",
-  "revision": "5d6a7258ecafed254a02c27ce9fa7b46d4579535",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48304542068",
-  "title": "fftoa: newlib fdlibm.h EXTRACT_WORDS in place of the #1639 do-while forms (GN7E69-rev0) (#1649)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/5d6a7258ecafed254a02c27ce9fa7b46d4579535"
+  "committedAt": "2026-12-10T01:51:48Z",
+  "revision": "52f5d5dda6c0a601a61ec94bf43afd6f7952bedb",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48451857203",
+  "title": "GamePhase.cpp .sdata2 contact constants (+20 B data) and PostPlayPhase::InitState label cleanup after #1640 (GN7E69-rev0) (#1651)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/52f5d5dda6c0a601a61ec94bf43afd6f7952bedb"
  },
  "summary": {
   "code": {
@@ -26,9 +26,9 @@
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1459712.0,
-   "linked": 1459712,
-   "matched": 1459712,
+   "fuzzy": 1459732.0,
+   "linked": 1459732,
+   "matched": 1459732,
    "total": 1460833
   },
   "files": {
