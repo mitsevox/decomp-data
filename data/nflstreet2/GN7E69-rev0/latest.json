@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "a35d1fce11cbed12",
-  "map.json": "c45dc02360a42923"
+  "history.json": "12004e59e0048835",
+  "map.json": "bc02f31c54cb4e36"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-10T02:04:45Z",
+ "measuredAt": "2026-12-10T02:08:40Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-10T02:00:47Z",
-  "revision": "a2c931d8c0faa11657deeea29fad5ff068f6d97a",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48453051290",
-  "title": "Discarded-function pools and PhysicsTime local tables: +52 B data in physworld, BigObjBirdFence, RouteRun, BigObj (GN7E69-rev0) (#1653)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/a2c931d8c0faa11657deeea29fad5ff068f6d97a"
+  "committedAt": "2026-12-10T02:05:16Z",
+  "revision": "f198ed22fb2710c9867a5976f34ddc2a6e47d388",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48453667154",
+  "title": "vector.c, llvector.c, llmatrix.c own the pools of ten discarded functions; two FAKEMATCH arrays removed (GN7E69-rev0) (#1654)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/f198ed22fb2710c9867a5976f34ddc2a6e47d388"
  },
  "summary": {
   "code": {
@@ -26,9 +26,9 @@
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1459958.0,
-   "linked": 1459958,
-   "matched": 1459958,
+   "fuzzy": 1459986.0,
+   "linked": 1459986,
+   "matched": 1459986,
    "total": 1460833
   },
   "files": {
