@@ -1,41 +1,41 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "b03aa8a6e442deb6",
-  "map.json": "3c8f18e34e847c74"
+  "history.json": "7ebe987e9f104f43",
+  "map.json": "8be9eec50625afc3"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-10T01:55:21Z",
+ "measuredAt": "2026-12-10T02:00:30Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-10T01:51:48Z",
-  "revision": "52f5d5dda6c0a601a61ec94bf43afd6f7952bedb",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48451857203",
-  "title": "GamePhase.cpp .sdata2 contact constants (+20 B data) and PostPlayPhase::InitState label cleanup after #1640 (GN7E69-rev0) (#1651)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/52f5d5dda6c0a601a61ec94bf43afd6f7952bedb"
+  "committedAt": "2026-12-10T01:56:18Z",
+  "revision": "2046f714203c583fdc3b4f18744fcf22eddcf1e7",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/48452458279",
+  "title": "Output-section padding and list framing to the linker entry, SN libsn .data sections, ppcdown.c code padding: code 100% (GN7E69-rev0) (#1652)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/2046f714203c583fdc3b4f18744fcf22eddcf1e7"
  },
  "summary": {
   "code": {
-   "fuzzy": 2648276.0,
-   "linked": 2648276,
-   "matched": 2648276,
+   "fuzzy": 2648352.0,
+   "linked": 2648352,
+   "matched": 2648352,
    "total": 2648352
   },
   "data": {
-   "fuzzy": 1459732.0,
-   "linked": 1459732,
-   "matched": 1459732,
+   "fuzzy": 1459906.0,
+   "linked": 1459906,
+   "matched": 1459906,
    "total": 1460833
   },
   "files": {
    "closed": 956,
    "exact": 956,
    "named": 956,
-   "total": 965
+   "total": 963
   },
   "functions": {
    "exact": 14143,
