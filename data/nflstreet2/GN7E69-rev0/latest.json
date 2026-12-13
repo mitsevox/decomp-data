@@ -1,22 +1,22 @@
 {
  "digests": {
   "contributors.json": "530293e4010ab56c",
-  "history.json": "10e87d8f4f9e71ab",
-  "map.json": "003a9c90f6798f26"
+  "history.json": "3125a74b895f9975",
+  "map.json": "78703876a446686d"
  },
  "game": "nflstreet2",
- "measuredAt": "2026-12-13T23:28:34Z",
+ "measuredAt": "2026-12-13T23:39:48Z",
  "modules": {
   "contributors": "contributors.json",
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-13T23:25:06Z",
-  "revision": "1481534778cc8c636868f0c4ac41cf2e62c35655",
-  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/49178581808",
-  "title": "Docs: current file names in evidence subjects, InitState subjects, fftoa labeled as the seventh #1639 exception, subsystems snapshot 5d6a7258e (GN7E69-rev0) (#1658)",
-  "url": "https://github.com/mitsevox/nflstreet2/commit/1481534778cc8c636868f0c4ac41cf2e62c35655"
+  "committedAt": "2026-12-13T23:36:37Z",
+  "revision": "ac5dba84a3840f7fe554f3a4c06a271cdd74b394",
+  "runUrl": "https://github.com/mitsevox/nflstreet2/actions/runs/49179762902",
+  "title": "r22: natural forms for 26 fixed functions, target proofs for seven kept labels, stale texts; real-condition release asserts open (GN7E69-rev0) (#1659)",
+  "url": "https://github.com/mitsevox/nflstreet2/commit/ac5dba84a3840f7fe554f3a4c06a271cdd74b394"
  },
  "summary": {
   "code": {
