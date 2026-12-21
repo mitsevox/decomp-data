@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "f5098dcab3661336",
-  "map.json": "1a71ceff92e443a5"
+  "history.json": "e54c4381219334e1",
+  "map.json": "2bfc5214ab267f2d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T23:54:15Z",
+ "measuredAt": "2026-12-21T23:58:58Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T23:52:48Z",
-  "revision": "e87c43e56d1032933309d3a6506efbfbf95b77f1",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50929476384",
-  "title": "EAGL: the file loader and model drawing (eagl/dlopen, eagl/model, GV4E69-rev0) (#316)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e87c43e56d1032933309d3a6506efbfbf95b77f1"
+  "committedAt": "2026-12-21T23:57:29Z",
+  "revision": "ed369717d0406db7d3020604213cfd5478bdea9e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50930231286",
+  "title": "In-game team and game state, 105 functions (database_all; GV4E69-rev0) (#315)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ed369717d0406db7d3020604213cfd5478bdea9e"
  },
  "summary": {
   "code": {
-   "fuzzy": 1204587.7596727202,
+   "fuzzy": 1240283.03965384,
    "linked": 304240,
-   "matched": 1130796,
+   "matched": 1165720,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 189649.0649983336,
+   "fuzzy": 189804.1597131336,
    "linked": 170568,
    "matched": 171156,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8868,
-   "named": 9796,
+   "exact": 8973,
+   "named": 9942,
    "total": 24153
   }
  },
