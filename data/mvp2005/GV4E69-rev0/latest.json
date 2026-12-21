@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "f0d1a1977a545323",
-  "map.json": "46f10c2081a23e98"
+  "history.json": "849563429982c087",
+  "map.json": "46b044de0b424c39"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T22:43:53Z",
+ "measuredAt": "2026-12-21T22:48:40Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T22:42:37Z",
-  "revision": "f6f6237c2190fe00fed359de765627a2097ccdc9",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50917212727",
-  "title": "GV4E69-rev0: the steps of a game and of a practice, and the scene's playback base (common/ai/ai_all) (#299)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/f6f6237c2190fe00fed359de765627a2097ccdc9"
+  "committedAt": "2026-12-21T22:47:28Z",
+  "revision": "624b95b281cbae02acd86856c5f6977f7c19df57",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50918086182",
+  "title": "Fielder: act out a fielder's command, 42 of 43 functions exact (fielder_all, GV4E69-rev0) (#300)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/624b95b281cbae02acd86856c5f6977f7c19df57"
  },
  "summary": {
   "code": {
-   "fuzzy": 1054511.0396480802,
+   "fuzzy": 1072062.6396592802,
    "linked": 296220,
-   "matched": 974968,
+   "matched": 992312,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 172227.88257988798,
+   "fuzzy": 172622.371024064,
    "linked": 167772,
    "matched": 167944,
    "total": 1369108
@@ -36,8 +36,8 @@
    "total": 671
   },
   "functions": {
-   "exact": 7986,
-   "named": 8883,
+   "exact": 8030,
+   "named": 8926,
    "total": 24153
   }
  },
