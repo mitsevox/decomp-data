@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "16a065cc410705e2",
-  "map.json": "836dfe5ab39b60f7"
+  "history.json": "f0d1a1977a545323",
+  "map.json": "46f10c2081a23e98"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T22:41:41Z",
+ "measuredAt": "2026-12-21T22:43:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T22:40:21Z",
-  "revision": "2dc89bfb28edd88969e76837e6b4b0b86f4bb5ba",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50916806416",
-  "title": "GV4E69-rev0: finish realmem and link 147 complete EA library files (realcore, snd, realgraph, vp6, rcmp, spch) (#303)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2dc89bfb28edd88969e76837e6b4b0b86f4bb5ba"
+  "committedAt": "2026-12-21T22:42:37Z",
+  "revision": "f6f6237c2190fe00fed359de765627a2097ccdc9",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50917212727",
+  "title": "GV4E69-rev0: the steps of a game and of a practice, and the scene's playback base (common/ai/ai_all) (#299)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f6f6237c2190fe00fed359de765627a2097ccdc9"
  },
  "summary": {
   "code": {
-   "fuzzy": 1044703.0396480801,
+   "fuzzy": 1054511.0396480802,
    "linked": 296220,
-   "matched": 965160,
+   "matched": 974968,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 172227.8713184688,
+   "fuzzy": 172227.88257988798,
    "linked": 167772,
    "matched": 167944,
    "total": 1369108
@@ -36,8 +36,8 @@
    "total": 671
   },
   "functions": {
-   "exact": 7888,
-   "named": 8760,
+   "exact": 7986,
+   "named": 8883,
    "total": 24153
   }
  },
