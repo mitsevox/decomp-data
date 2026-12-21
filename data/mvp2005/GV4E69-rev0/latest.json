@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "89b266f565f502ac",
-  "map.json": "be8edfa580d117f1"
+  "history.json": "9100d35dbcb84d9f",
+  "map.json": "9a9d57005bafed66"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T23:07:39Z",
+ "measuredAt": "2026-12-21T23:14:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T23:06:09Z",
-  "revision": "0e38a0af4126b55e9e8d6168424086d2892c897c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50921384770",
-  "title": "Script playback, queue and skip input, 66 functions (script_all; GV4E69-rev0) (#308)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/0e38a0af4126b55e9e8d6168424086d2892c897c"
+  "committedAt": "2026-12-21T23:13:04Z",
+  "revision": "df79078fc4af8ee3cfbae5d42006a2c8fc1f7a17",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50922646688",
+  "title": "Match 44 more pitcher functions: repertoire, windup, speed and delay (pitcher_all; GV4E69-rev0) (#310)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/df79078fc4af8ee3cfbae5d42006a2c8fc1f7a17"
  },
  "summary": {
   "code": {
-   "fuzzy": 1120937.79959312,
+   "fuzzy": 1135604.11964468,
    "linked": 304240,
-   "matched": 1042816,
+   "matched": 1060696,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 176511.930441376,
+   "fuzzy": 189015.0165423336,
    "linked": 170568,
    "matched": 171156,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8318,
-   "named": 9227,
+   "exact": 8361,
+   "named": 9257,
    "total": 24153
   }
  },
