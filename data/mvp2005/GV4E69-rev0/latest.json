@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "6615dd5abf8dd120",
-  "map.json": "8675d4e3ceda5cfe"
+  "history.json": "375275a62bf53812",
+  "map.json": "caf0bb0ea042a7c5"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T22:35:56Z",
+ "measuredAt": "2026-12-21T22:38:51Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T22:34:37Z",
-  "revision": "888d47c1de08b1f1dd67d204c00a8a24d39940c9",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50915769101",
-  "title": "Geomlib: match 19 functions, 109 of 122 exact (geomlib_all, GV4E69-rev0) (#301)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/888d47c1de08b1f1dd67d204c00a8a24d39940c9"
+  "committedAt": "2026-12-21T22:37:22Z",
+  "revision": "0520bf28b763309c6d53299eefdaa750bea7ed01",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50916280559",
+  "title": "Player generator tables read from .csv, 40 functions (unk_8052A208, GV4E69-rev0) (#302)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/0520bf28b763309c6d53299eefdaa750bea7ed01"
  },
  "summary": {
   "code": {
-   "fuzzy": 1031101.4397280003,
+   "fuzzy": 1042397.1996704002,
    "linked": 248576,
-   "matched": 950364,
+   "matched": 960748,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 7829,
-   "named": 8732,
+   "exact": 7869,
+   "named": 8758,
    "total": 24153
   }
  },
