@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "9100d35dbcb84d9f",
-  "map.json": "9a9d57005bafed66"
+  "history.json": "6e9147f7880d599d",
+  "map.json": "099e8c5a255cea10"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T23:14:15Z",
+ "measuredAt": "2026-12-21T23:19:13Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T23:13:04Z",
-  "revision": "df79078fc4af8ee3cfbae5d42006a2c8fc1f7a17",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50922646688",
-  "title": "Match 44 more pitcher functions: repertoire, windup, speed and delay (pitcher_all; GV4E69-rev0) (#310)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/df79078fc4af8ee3cfbae5d42006a2c8fc1f7a17"
+  "committedAt": "2026-12-21T23:17:57Z",
+  "revision": "9482fbf0cba8f433e5362e00ec401b81afa4daaf",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50923522026",
+  "title": "Menu screens batch 1: 34 franchise and lineup screens, 277 functions (unk_8043FDB8, GV4E69-rev0) (#307)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/9482fbf0cba8f433e5362e00ec401b81afa4daaf"
  },
  "summary": {
   "code": {
-   "fuzzy": 1135604.11964468,
+   "fuzzy": 1153244.11964468,
    "linked": 304240,
-   "matched": 1060696,
+   "matched": 1078336,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8361,
-   "named": 9257,
+   "exact": 8637,
+   "named": 9577,
    "total": 24153
   }
  },
