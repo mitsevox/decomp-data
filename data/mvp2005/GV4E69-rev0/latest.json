@@ -1,33 +1,33 @@
 {
  "digests": {
-  "history.json": "c909115c696bd3b7",
-  "map.json": "edf7c6c1de0c6051"
+  "history.json": "6615dd5abf8dd120",
+  "map.json": "8675d4e3ceda5cfe"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T22:32:57Z",
+ "measuredAt": "2026-12-21T22:35:56Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T22:31:38Z",
-  "revision": "8e856f5b209ad618fb096e9a577efb29bcd9aa5c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50915215737",
-  "title": "Match the matrix chooser, its helpers and the start-up registration (animation_all; GV4E69-rev0) (#298)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8e856f5b209ad618fb096e9a577efb29bcd9aa5c"
+  "committedAt": "2026-12-21T22:34:37Z",
+  "revision": "888d47c1de08b1f1dd67d204c00a8a24d39940c9",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50915769101",
+  "title": "Geomlib: match 19 functions, 109 of 122 exact (geomlib_all, GV4E69-rev0) (#301)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/888d47c1de08b1f1dd67d204c00a8a24d39940c9"
  },
  "summary": {
   "code": {
-   "fuzzy": 1019401.2397627602,
+   "fuzzy": 1031101.4397280003,
    "linked": 248576,
-   "matched": 935828,
+   "matched": 950364,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 166391.8713184688,
+   "fuzzy": 166515.8713184688,
    "linked": 161908,
-   "matched": 162108,
+   "matched": 162232,
    "total": 1369112
   },
   "files": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 7810,
-   "named": 8721,
+   "exact": 7829,
+   "named": 8732,
    "total": 24153
   }
  },
