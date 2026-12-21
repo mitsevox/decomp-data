@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "68ddfd0f51dcfe63",
-  "map.json": "b1cc5c96e67e687c"
+  "history.json": "f5098dcab3661336",
+  "map.json": "1a71ceff92e443a5"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T23:50:46Z",
+ "measuredAt": "2026-12-21T23:54:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T23:49:14Z",
-  "revision": "6872d1d0c92d70aa257bb005f89e169c0b824404",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50928891839",
-  "title": "Match the game loop, tuning record and capture tools (exception_all; GV4E69-rev0) (#309)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6872d1d0c92d70aa257bb005f89e169c0b824404"
+  "committedAt": "2026-12-21T23:52:48Z",
+  "revision": "e87c43e56d1032933309d3a6506efbfbf95b77f1",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50929476384",
+  "title": "EAGL: the file loader and model drawing (eagl/dlopen, eagl/model, GV4E69-rev0) (#316)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/e87c43e56d1032933309d3a6506efbfbf95b77f1"
  },
  "summary": {
   "code": {
-   "fuzzy": 1196370.55964672,
+   "fuzzy": 1204587.7596727202,
    "linked": 304240,
-   "matched": 1122380,
+   "matched": 1130796,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8860,
-   "named": 9792,
+   "exact": 8868,
+   "named": 9796,
    "total": 24153
   }
  },
