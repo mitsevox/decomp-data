@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "9d6f12cf9ccf862c",
-  "map.json": "e8d0b7390a6bbc09"
+  "history.json": "33d11bc6192fa254",
+  "map.json": "ec972eee9ee4af80"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T22:12:30Z",
+ "measuredAt": "2026-12-21T22:20:52Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T22:11:11Z",
-  "revision": "db1f76a058dfa2fad14e4e846de69d944593cf18",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50911410826",
-  "title": "Early game code: name the 504 speech-event functions in unk_8000F598 (GV4E69-rev0) (#295)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/db1f76a058dfa2fad14e4e846de69d944593cf18"
+  "committedAt": "2026-12-21T22:19:41Z",
+  "revision": "652678e2e4e7f31d453e14c4cc5e7e30f4c75b6c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50912996604",
+  "title": "GV4E69-rev0: the crash handler, colours and base positions (gc/exception/exception_all) (#297)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/652678e2e4e7f31d453e14c4cc5e7e30f4c75b6c"
  },
  "summary": {
   "code": {
-   "fuzzy": 994395.0797756404,
+   "fuzzy": 1000503.0797756403,
    "linked": 248576,
-   "matched": 905716,
+   "matched": 911824,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 7665,
-   "named": 8594,
+   "exact": 7689,
+   "named": 8613,
    "total": 24153
   }
  },
