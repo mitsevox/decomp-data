@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "fb0cbc1a2fc16ddf",
-  "map.json": "41dd6e683a84a3a0"
+  "history.json": "9d6f12cf9ccf862c",
+  "map.json": "e8d0b7390a6bbc09"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-03T23:39:52Z",
+ "measuredAt": "2026-12-21T22:12:30Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-03T23:38:34Z",
-  "revision": "78e3dcb222044f909831905e592cca61bb371ea0",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/47229208829",
-  "title": "GV4E69-rev0: upper native database and frontend archive storage (unk_8052A208, frontend_all) (#294)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/78e3dcb222044f909831905e592cca61bb371ea0"
+  "committedAt": "2026-12-21T22:11:11Z",
+  "revision": "db1f76a058dfa2fad14e4e846de69d944593cf18",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50911410826",
+  "title": "Early game code: name the 504 speech-event functions in unk_8000F598 (GV4E69-rev0) (#295)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/db1f76a058dfa2fad14e4e846de69d944593cf18"
  },
  "summary": {
   "code": {
-   "fuzzy": 944291.07977564,
+   "fuzzy": 994395.0797756404,
    "linked": 248576,
-   "matched": 855612,
+   "matched": 905716,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 650
   },
   "functions": {
-   "exact": 7161,
-   "named": 8089,
+   "exact": 7665,
+   "named": 8594,
    "total": 24153
   }
  },
