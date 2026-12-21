@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "849563429982c087",
-  "map.json": "46b044de0b424c39"
+  "history.json": "d1b1c7f54287da31",
+  "map.json": "eb8e6c536a55c768"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T22:48:40Z",
+ "measuredAt": "2026-12-21T22:52:57Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T22:47:28Z",
-  "revision": "624b95b281cbae02acd86856c5f6977f7c19df57",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50918086182",
-  "title": "Fielder: act out a fielder's command, 42 of 43 functions exact (fielder_all, GV4E69-rev0) (#300)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/624b95b281cbae02acd86856c5f6977f7c19df57"
+  "committedAt": "2026-12-21T22:51:51Z",
+  "revision": "58cfaa6240fed56699a147bdb0be888480556a23",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50918862238",
+  "title": "[GV4E69-rev0] Front end menu flow and shared settings, 165 functions (common/frontend/frontend_all) (#305)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/58cfaa6240fed56699a147bdb0be888480556a23"
  },
  "summary": {
   "code": {
-   "fuzzy": 1072062.6396592802,
+   "fuzzy": 1087261.39964808,
    "linked": 296220,
-   "matched": 992312,
+   "matched": 1006952,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 172622.371024064,
+   "fuzzy": 173139.635970976,
    "linked": 167772,
    "matched": 167944,
    "total": 1369108
@@ -36,8 +36,8 @@
    "total": 671
   },
   "functions": {
-   "exact": 8030,
-   "named": 8926,
+   "exact": 8195,
+   "named": 9115,
    "total": 24153
   }
  },
