@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "c792cd6946f616c8",
-  "map.json": "ac120fc363db98bd"
+  "history.json": "d934423099c80728",
+  "map.json": "f9967a0eec9e5469"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T23:32:45Z",
+ "measuredAt": "2026-12-21T23:44:00Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T23:31:38Z",
-  "revision": "1e754ebd28e5c68898d5364b333d83f06427f0b5",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50925910042",
-  "title": "Match 36 more batter functions: contact quality, timing and bunts (batter_all; GV4E69-rev0) (#311)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1e754ebd28e5c68898d5364b333d83f06427f0b5"
+  "committedAt": "2026-12-21T23:42:36Z",
+  "revision": "6a06fee46c5826ec37cd2b5a17ec1daf9d61c8aa",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50927787226",
+  "title": "Match 61 more player functions: pitcher stamina, fielding rolls, ratings and statistics (#322)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6a06fee46c5826ec37cd2b5a17ec1daf9d61c8aa"
  },
  "summary": {
   "code": {
-   "fuzzy": 1178939.9996657202,
+   "fuzzy": 1189698.15964672,
    "linked": 304240,
-   "matched": 1104824,
+   "matched": 1115688,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8759,
-   "named": 9702,
+   "exact": 8820,
+   "named": 9747,
    "total": 24153
   }
  },
