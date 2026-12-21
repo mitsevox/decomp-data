@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "33d11bc6192fa254",
-  "map.json": "ec972eee9ee4af80"
+  "history.json": "466679b05b170e3e",
+  "map.json": "246617d1e469c9ed"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T22:20:52Z",
+ "measuredAt": "2026-12-21T22:28:17Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T22:19:41Z",
-  "revision": "652678e2e4e7f31d453e14c4cc5e7e30f4c75b6c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50912996604",
-  "title": "GV4E69-rev0: the crash handler, colours and base positions (gc/exception/exception_all) (#297)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/652678e2e4e7f31d453e14c4cc5e7e30f4c75b6c"
+  "committedAt": "2026-12-21T22:27:10Z",
+  "revision": "bcd94dfddae8c799bcc517e9b37c40c128f19e42",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50914405898",
+  "title": "Match 18 more batter functions with shared vector and random-draw helpers (batter_all, ai_all, pitcher_all; GV4E69-rev0) (#296)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/bcd94dfddae8c799bcc517e9b37c40c128f19e42"
  },
  "summary": {
   "code": {
-   "fuzzy": 1000503.0797756403,
+   "fuzzy": 1001601.2397627602,
    "linked": 248576,
-   "matched": 911824,
+   "matched": 918028,
    "total": 5896240
   },
   "data": {
@@ -36,7 +36,7 @@
    "total": 650
   },
   "functions": {
-   "exact": 7689,
+   "exact": 7709,
    "named": 8613,
    "total": 24153
   }
