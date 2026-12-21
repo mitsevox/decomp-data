@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d934423099c80728",
-  "map.json": "f9967a0eec9e5469"
+  "history.json": "68ddfd0f51dcfe63",
+  "map.json": "b1cc5c96e67e687c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T23:44:00Z",
+ "measuredAt": "2026-12-21T23:50:46Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T23:42:36Z",
-  "revision": "6a06fee46c5826ec37cd2b5a17ec1daf9d61c8aa",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50927787226",
-  "title": "Match 61 more player functions: pitcher stamina, fielding rolls, ratings and statistics (#322)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6a06fee46c5826ec37cd2b5a17ec1daf9d61c8aa"
+  "committedAt": "2026-12-21T23:49:14Z",
+  "revision": "6872d1d0c92d70aa257bb005f89e169c0b824404",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50928891839",
+  "title": "Match the game loop, tuning record and capture tools (exception_all; GV4E69-rev0) (#309)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6872d1d0c92d70aa257bb005f89e169c0b824404"
  },
  "summary": {
   "code": {
-   "fuzzy": 1189698.15964672,
+   "fuzzy": 1196370.55964672,
    "linked": 304240,
-   "matched": 1115688,
+   "matched": 1122380,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8820,
-   "named": 9747,
+   "exact": 8860,
+   "named": 9792,
    "total": 24153
   }
  },
