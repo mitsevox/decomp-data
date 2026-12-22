@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "848fa89e97bdb9ce",
-  "map.json": "8a2e06ad6ec3f6a6"
+  "history.json": "547c8bf76267336f",
+  "map.json": "a78d716489c74cfa"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T08:53:52Z",
+ "measuredAt": "2026-12-22T08:59:17Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T08:52:26Z",
-  "revision": "5273bf10be9f0b102c63c882d6cd3022de3eabe9",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51015379172",
-  "title": "Match the lead-off goal and the short player goals, 80 functions (animation_all; GV4E69-rev0) (#365)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/5273bf10be9f0b102c63c882d6cd3022de3eabe9"
+  "committedAt": "2026-12-22T08:57:40Z",
+  "revision": "a46738ba29b51c84f3077b9dc6d2736545ab44f2",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51016357258",
+  "title": "Match the in-game screens, 453 functions (frontend_all, linkonce/pool; GV4E69-rev0) (#366)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/a46738ba29b51c84f3077b9dc6d2736545ab44f2"
  },
  "summary": {
   "code": {
-   "fuzzy": 2420757.11991944,
+   "fuzzy": 2496757.5198546397,
    "linked": 608152,
-   "matched": 2348736,
+   "matched": 2418304,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 240709.8721915696,
+   "fuzzy": 240667.0993538736,
    "linked": 197672,
    "matched": 197672,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 13741,
-   "named": 14577,
+   "exact": 14194,
+   "named": 15045,
    "total": 24149
   }
  },
