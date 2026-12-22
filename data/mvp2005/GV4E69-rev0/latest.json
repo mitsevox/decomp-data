@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "0a85c225603a9e3a",
-  "map.json": "11d80ff9ccd04286"
+  "history.json": "38c4b18991530186",
+  "map.json": "3c66838e7bfe4060"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:15:08Z",
+ "measuredAt": "2026-12-22T01:19:59Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:13:34Z",
-  "revision": "1224eb5c966d6404fd968bf2797bad4f562f827d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50942570724",
-  "title": "The scorekeeper, 65 functions (database_all; GV4E69-rev0) (#335)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1224eb5c966d6404fd968bf2797bad4f562f827d"
+  "committedAt": "2026-12-22T01:18:34Z",
+  "revision": "52edf4faf38d9138e18062790c0aa0aeca51e5d3",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50943357709",
+  "title": "Script commands: cameras, lens, replays, waits and actor goals, 34 functions (script_all; GV4E69-rev0) (#318)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/52edf4faf38d9138e18062790c0aa0aeca51e5d3"
  },
  "summary": {
   "code": {
-   "fuzzy": 1615626.3997626398,
+   "fuzzy": 1625918.9197513596,
    "linked": 307804,
-   "matched": 1541980,
+   "matched": 1553164,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 683
   },
   "functions": {
-   "exact": 10788,
-   "named": 12086,
+   "exact": 10822,
+   "named": 12091,
    "total": 24153
   }
  },
