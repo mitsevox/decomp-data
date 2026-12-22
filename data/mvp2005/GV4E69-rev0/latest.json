@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "13dfa70c68d138f7",
-  "map.json": "19548fdd6bbf90e4"
+  "history.json": "0a85c225603a9e3a",
+  "map.json": "11d80ff9ccd04286"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:08:16Z",
+ "measuredAt": "2026-12-22T01:15:08Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:06:51Z",
-  "revision": "3b69dbc597b13e306bc83552ea0142d715d53ae9",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50941511876",
-  "title": "Match the sixteen kinds of season email, 194 functions (unk_8052A208; GV4E69-rev0) (#328)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/3b69dbc597b13e306bc83552ea0142d715d53ae9"
+  "committedAt": "2026-12-22T01:13:34Z",
+  "revision": "1224eb5c966d6404fd968bf2797bad4f562f827d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50942570724",
+  "title": "The scorekeeper, 65 functions (database_all; GV4E69-rev0) (#335)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1224eb5c966d6404fd968bf2797bad4f562f827d"
  },
  "summary": {
   "code": {
-   "fuzzy": 1596509.2797392397,
+   "fuzzy": 1615626.3997626398,
    "linked": 307804,
-   "matched": 1523808,
+   "matched": 1541980,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 199551.4372484696,
+   "fuzzy": 199634.8950968096,
    "linked": 173124,
    "matched": 173712,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 683
   },
   "functions": {
-   "exact": 10723,
-   "named": 12009,
+   "exact": 10788,
+   "named": 12086,
    "total": 24153
   }
  },
