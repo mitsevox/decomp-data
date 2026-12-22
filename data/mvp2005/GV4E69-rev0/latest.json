@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "7aefdf2d8a24ec33",
-  "map.json": "4539de51fb2a5404"
+  "history.json": "f7cbe74e50d58e36",
+  "map.json": "38d0c739451a3be1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T02:41:53Z",
+ "measuredAt": "2026-12-22T02:47:30Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T02:40:26Z",
-  "revision": "aa3d452053ba0249aeb161bdea33dad1e4bb2744",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50956117933",
-  "title": "Match the crowd, the hecklers and the stadium announcer, 238 functions (unk_8000F598; GV4E69-rev0) (#348)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/aa3d452053ba0249aeb161bdea33dad1e4bb2744"
+  "committedAt": "2026-12-22T02:45:47Z",
+  "revision": "7f9ce5a93a8bdaf731376ec11734ae6e5c699dfc",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50956932203",
+  "title": "Match the pitch log, the game settings and the season save, 77 functions (database_all; GV4E69-rev0) (#346)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/7f9ce5a93a8bdaf731376ec11734ae6e5c699dfc"
  },
  "summary": {
   "code": {
-   "fuzzy": 2040878.7600267595,
+   "fuzzy": 2059986.760026759,
    "linked": 391184,
-   "matched": 1968072,
+   "matched": 1987180,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 692
   },
   "functions": {
-   "exact": 12113,
-   "named": 13355,
+   "exact": 12190,
+   "named": 13431,
    "total": 24149
   }
  },
