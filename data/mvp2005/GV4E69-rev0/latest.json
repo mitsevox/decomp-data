@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "0f9330883ce82359",
-  "map.json": "c8ff9570a78a65fe"
+  "history.json": "de0abe9e94883920",
+  "map.json": "4310cf52e8005690"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T14:00:39Z",
+ "measuredAt": "2026-12-22T14:08:40Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T13:58:23Z",
-  "revision": "8ad7ea4268707c50052418f9025eba192abc7cf5",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51075826921",
-  "title": "Match the table lookups, the staff, the team strengths and the loading of the database, 234 functions (database_all, exception_all, linkonce/pool; GV4E69-rev0) (#386)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8ad7ea4268707c50052418f9025eba192abc7cf5"
+  "committedAt": "2026-12-22T14:06:53Z",
+  "revision": "84bfc7ec09c580ac2a2d03d40a15c5c7460a5af9",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51077652727",
+  "title": "Match the debug menu and its pages, 320 functions (unk_80328234, linkonce/pool, unk_80303AC4; GV4E69-rev0) (#387)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/84bfc7ec09c580ac2a2d03d40a15c5c7460a5af9"
  },
  "summary": {
   "code": {
-   "fuzzy": 3313938.19965644,
+   "fuzzy": 3403762.39966604,
    "linked": 626220,
-   "matched": 3223244,
+   "matched": 3310668,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 252748.1246640696,
+   "fuzzy": 254038.2840384096,
    "linked": 200064,
    "matched": 200064,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 706
   },
   "functions": {
-   "exact": 17769,
-   "named": 18723,
+   "exact": 18089,
+   "named": 19046,
    "total": 24149
   }
  },
