@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "d90f99d83f46d8c1",
-  "map.json": "71c4fc08d6f0c721"
+  "history.json": "f7d562bac15cfe3e",
+  "map.json": "babbaa13d2498e52"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T00:44:46Z",
+ "measuredAt": "2026-12-22T00:49:14Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T00:43:15Z",
-  "revision": "629c697ad0812a5223cf8f1a1bdd3198c1e259b4",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50937757885",
-  "title": "Match start-up, the menus-to-game switch and game loading (exception_all; GV4E69-rev0) (#327)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/629c697ad0812a5223cf8f1a1bdd3198c1e259b4"
+  "committedAt": "2026-12-22T00:47:39Z",
+  "revision": "70189347abcdd3600f2f24473264dedf021bbffe",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50938469917",
+  "title": "Match the movement planning and player action functions, 42 functions (animation_all; GV4E69-rev0) (#334)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/70189347abcdd3600f2f24473264dedf021bbffe"
  },
  "summary": {
   "code": {
-   "fuzzy": 1520803.0796649996,
+   "fuzzy": 1536243.0796649996,
    "linked": 307804,
-   "matched": 1447364,
+   "matched": 1462804,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 198903.3468620696,
+   "fuzzy": 199320.9372500696,
    "linked": 173124,
    "matched": 173712,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 681
   },
   "functions": {
-   "exact": 10419,
-   "named": 11641,
+   "exact": 10461,
+   "named": 11728,
    "total": 24153
   }
  },
