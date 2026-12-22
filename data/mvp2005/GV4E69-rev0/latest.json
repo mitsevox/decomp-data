@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "fca2cd92caf8025f",
-  "map.json": "b84abd0a8538d7ca"
+  "history.json": "6d93c5d49b1c790a",
+  "map.json": "54889cc7fef3a0d4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T00:02:05Z",
+ "measuredAt": "2026-12-22T00:07:02Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T00:00:25Z",
-  "revision": "53a8d20732041b7f3c42c93a324b97122c976f5c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50930692369",
-  "title": "Match the ray tests, box against box and the shape loader, 12 functions (geomlib_all; GV4E69-rev0) (#325)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/53a8d20732041b7f3c42c93a324b97122c976f5c"
+  "committedAt": "2026-12-22T00:05:40Z",
+  "revision": "2d108a345de6fb4b930bb5ab576d879e3a3293b8",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50931570487",
+  "title": "Match 104 more functions: fielder commands, live play, throwing practice (fielder_all, exception_all; GV4E69-rev0) (#323)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2d108a345de6fb4b930bb5ab576d879e3a3293b8"
  },
  "summary": {
   "code": {
-   "fuzzy": 1290143.27964224,
+   "fuzzy": 1312530.63963748,
    "linked": 304240,
-   "matched": 1217512,
+   "matched": 1240656,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 189804.1597131336,
+   "fuzzy": 191117.0336388136,
    "linked": 170568,
    "matched": 171156,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8985,
-   "named": 9947,
+   "exact": 9089,
+   "named": 10036,
    "total": 24153
   }
  },
