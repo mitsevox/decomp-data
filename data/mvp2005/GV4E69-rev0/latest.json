@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "6f8301cce9669550",
-  "map.json": "dffa23ce037e3dfc"
+  "history.json": "156a9d32f85dc19c",
+  "map.json": "bc6f7d1e20885e61"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T02:24:21Z",
+ "measuredAt": "2026-12-22T02:30:38Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T02:22:53Z",
-  "revision": "536066ee3fa4f0fcd73754e5fce9f3162803bc9c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50953386794",
-  "title": "Match owner mode's business code and the last season emails, 165 functions (unk_8052A208; GV4E69-rev0) (#344)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/536066ee3fa4f0fcd73754e5fce9f3162803bc9c"
+  "committedAt": "2026-12-22T02:29:02Z",
+  "revision": "76618fa7620e7d1590598267eadb4a01e5e68045",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50954352953",
+  "title": "Match 45 more batter functions: setting up the batter, the CPU batter's swing and the at bat's result (batter_all; GV4E69-rev0) (#342)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/76618fa7620e7d1590598267eadb4a01e5e68045"
  },
  "summary": {
   "code": {
-   "fuzzy": 1884155.0799964392,
+   "fuzzy": 1917277.1200239593,
    "linked": 391184,
-   "matched": 1811760,
+   "matched": 1845616,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 206282.37899184,
+   "fuzzy": 207909.32239984,
    "linked": 176820,
    "matched": 177408,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 692
   },
   "functions": {
-   "exact": 11741,
-   "named": 13003,
+   "exact": 11786,
+   "named": 13038,
    "total": 24149
   }
  },
