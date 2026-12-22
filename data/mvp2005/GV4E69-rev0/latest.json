@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "813097561fe51191",
-  "map.json": "64e658cee66e45e8"
+  "history.json": "eb070f7bd7c79c96",
+  "map.json": "3d0199517c5db80c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T09:50:39Z",
+ "measuredAt": "2026-12-22T09:56:30Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T09:49:06Z",
-  "revision": "1a215f9d2f6e13d212d22a526a9ab05f79ac1240",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51026427415",
-  "title": "Match how a player is posed, drawn and moved by a frame, 32 functions (player_all; GV4E69-rev0) (#372)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1a215f9d2f6e13d212d22a526a9ab05f79ac1240"
+  "committedAt": "2026-12-22T09:54:48Z",
+  "revision": "7c3c75b02d950e37d4e4de56cd6a067f7f60440c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51027524936",
+  "title": "Match the season, the high scores and the standings lists, 171 functions (database_all, linkonce/pool; GV4E69-rev0) (#364)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/7c3c75b02d950e37d4e4de56cd6a067f7f60440c"
  },
  "summary": {
   "code": {
-   "fuzzy": 2758065.31971476,
+   "fuzzy": 2790861.3197147604,
    "linked": 608152,
-   "matched": 2675716,
+   "matched": 2708512,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 244671.7849028816,
+   "fuzzy": 244700.9969265896,
    "linked": 197672,
    "matched": 197672,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 15284,
-   "named": 16207,
+   "exact": 15455,
+   "named": 16395,
    "total": 24149
   }
  },
