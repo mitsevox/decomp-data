@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d4bc22e7875dec79",
-  "map.json": "683187fbae0dd3c6"
+  "history.json": "3e2c52a7b1715d0a",
+  "map.json": "af13ed072c3a0b62"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T12:13:55Z",
+ "measuredAt": "2026-12-22T12:20:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T12:12:26Z",
-  "revision": "1227871040da7e49d11479ec6a1f6b86fabda00d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51054347148",
-  "title": "Match the fielders' relays, loose balls, throws and task updates, 55 functions (fielder_all; GV4E69-rev0) (#377)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1227871040da7e49d11479ec6a1f6b86fabda00d"
+  "committedAt": "2026-12-22T12:18:43Z",
+  "revision": "cbcd4e0e1a98dc1b7861772a60ac5be1cf79144b",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51055576676",
+  "title": "Match the offseason logic: player lists, awards, drafts and team goals, 187 functions (unk_8052A208; GV4E69-rev0) (#379)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/cbcd4e0e1a98dc1b7861772a60ac5be1cf79144b"
  },
  "summary": {
   "code": {
-   "fuzzy": 2971959.55971644,
+   "fuzzy": 3031543.15971684,
    "linked": 608152,
-   "matched": 2886884,
+   "matched": 2946072,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 16467,
-   "named": 17386,
+   "exact": 16655,
+   "named": 17583,
    "total": 24149
   }
  },
