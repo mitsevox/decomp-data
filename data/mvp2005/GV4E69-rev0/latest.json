@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "61ccdbf405407d5c",
-  "map.json": "e8608294ef3d2613"
+  "history.json": "e697196ff7767318",
+  "map.json": "28db11c28c85aeb9"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T23:06:43Z",
+ "measuredAt": "2026-12-22T23:12:41Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T23:04:52Z",
-  "revision": "4441af27deefd890f77ca7244bbea28ced68b6a5",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51193463661",
-  "title": "Match the spoken lines, sound streams, songs and name recordings, 168 functions (unk/unk_8000F598, linkonce/pool; GV4E69-rev0) (#397)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/4441af27deefd890f77ca7244bbea28ced68b6a5"
+  "committedAt": "2026-12-22T23:10:36Z",
+  "revision": "a842d8df78931e9e0373096753d934009bf37676",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51194544100",
+  "title": "Match the player and staff generators, contract demands and free agent offers, 123 functions (unk/unk_8052A208, linkonce/pool; GV4E69-rev0) (#399)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/a842d8df78931e9e0373096753d934009bf37676"
  },
  "summary": {
   "code": {
-   "fuzzy": 3887808.4393614805,
+   "fuzzy": 3921326.7992578805,
    "linked": 648844,
-   "matched": 3783052,
+   "matched": 3812956,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 19698,
-   "named": 20524,
+   "exact": 19821,
+   "named": 20635,
    "total": 24149
   }
  },
