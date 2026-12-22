@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "329c4b2e64e29cd7",
-  "map.json": "3e19e49db7152b2e"
+  "history.json": "9b681a494e299af5",
+  "map.json": "0026d8d3091f5503"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T07:49:45Z",
+ "measuredAt": "2026-12-22T07:56:25Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T07:48:23Z",
-  "revision": "f041dd3d5e9b69a18e64257263fdd63d0e462e12",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51003833483",
-  "title": "Name the batter's code, define its data and match GetSwingSpeedForAngle (batter_all; GV4E69-rev0) (#356)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/f041dd3d5e9b69a18e64257263fdd63d0e462e12"
+  "committedAt": "2026-12-22T07:54:38Z",
+  "revision": "6a8eb6f83473c4878554620a851f67bfcd8537fa",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51004877421",
+  "title": "Match what a runner does with a ball in play (runner_all; GV4E69-rev0) (#358)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6a8eb6f83473c4878554620a851f67bfcd8537fa"
  },
  "summary": {
   "code": {
-   "fuzzy": 2207912.28006932,
+   "fuzzy": 2217601.96007524,
    "linked": 512424,
-   "matched": 2132556,
+   "matched": 2142716,
    "total": 5896240
   },
   "data": {
@@ -36,7 +36,7 @@
    "total": 697
   },
   "functions": {
-   "exact": 12770,
+   "exact": 12772,
    "named": 14001,
    "total": 24149
   }
