@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "3dae2cebc0105133",
-  "map.json": "8a4f9d50acd92212"
+  "history.json": "7f182240fbd47c24",
+  "map.json": "81519458e6e08f9d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T12:34:28Z",
+ "measuredAt": "2026-12-22T12:39:46Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T12:32:19Z",
-  "revision": "96d9e8eb1af83326fa33e1a61bb5f19cae8d2aef",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51058269439",
-  "title": "Match the loading and building of the ballpark, 60 functions (assetmanager_all, linkonce/pool; GV4E69-rev0) (#380)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/96d9e8eb1af83326fa33e1a61bb5f19cae8d2aef"
+  "committedAt": "2026-12-22T12:38:04Z",
+  "revision": "41b6acf1e27f2d7ffd94faf7f43fe95046f4c779",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51059403276",
+  "title": "Match EAGL's run, turn and state animation code and the last light and matrix functions, 48 functions (eagl/Unk803BD944, irradiance, transform, state, spheremapmanager, rendercontext, SkinGenerateMatrices, Unk803EA338; GV4E69-rev0) (#381)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/41b6acf1e27f2d7ffd94faf7f43fe95046f4c779"
  },
  "summary": {
   "code": {
-   "fuzzy": 3083120.6797260395,
-   "linked": 608152,
-   "matched": 3000512,
+   "fuzzy": 3103542.83962404,
+   "linked": 626220,
+   "matched": 3019540,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 249784.71249975762,
-   "linked": 197672,
-   "matched": 197672,
+   "fuzzy": 252176.7124997576,
+   "linked": 200064,
+   "matched": 200064,
    "total": 1326760
   },
   "files": {
-   "exact": 476,
+   "exact": 482,
    "named": 581,
-   "total": 710
+   "total": 706
   },
   "functions": {
-   "exact": 16727,
-   "named": 17665,
+   "exact": 16775,
+   "named": 17740,
    "total": 24149
   }
  },
