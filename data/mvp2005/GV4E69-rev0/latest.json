@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "38c4b18991530186",
-  "map.json": "3c66838e7bfe4060"
+  "history.json": "ecfb8465c28585ec",
+  "map.json": "77607d8a4d5ee97e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:19:59Z",
+ "measuredAt": "2026-12-22T01:24:27Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:18:34Z",
-  "revision": "52edf4faf38d9138e18062790c0aa0aeca51e5d3",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50943357709",
-  "title": "Script commands: cameras, lens, replays, waits and actor goals, 34 functions (script_all; GV4E69-rev0) (#318)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/52edf4faf38d9138e18062790c0aa0aeca51e5d3"
+  "committedAt": "2026-12-22T01:23:11Z",
+  "revision": "86c525df6a6827dd71818567a1c9deb19ba9c4f5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50944097641",
+  "title": "The pitcher's own data, one header for the animation events (pitcher_all, animation_all, animlib; GV4E69-rev0) (#337)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/86c525df6a6827dd71818567a1c9deb19ba9c4f5"
  },
  "summary": {
   "code": {
-   "fuzzy": 1625918.9197513596,
+   "fuzzy": 1626102.9197513596,
    "linked": 307804,
-   "matched": 1553164,
+   "matched": 1553348,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 199634.8950968096,
+   "fuzzy": 200531.503824336,
    "linked": 173124,
    "matched": 173712,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 683
   },
   "functions": {
-   "exact": 10822,
-   "named": 12091,
+   "exact": 10824,
+   "named": 12093,
    "total": 24153
   }
  },
