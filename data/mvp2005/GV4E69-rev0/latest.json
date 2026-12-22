@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "ecfb8465c28585ec",
-  "map.json": "77607d8a4d5ee97e"
+  "history.json": "4c5dc8f274be085f",
+  "map.json": "4832d2fd70b8a340"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:24:27Z",
+ "measuredAt": "2026-12-22T01:28:22Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:23:11Z",
-  "revision": "86c525df6a6827dd71818567a1c9deb19ba9c4f5",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50944097641",
-  "title": "The pitcher's own data, one header for the animation events (pitcher_all, animation_all, animlib; GV4E69-rev0) (#337)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/86c525df6a6827dd71818567a1c9deb19ba9c4f5"
+  "committedAt": "2026-12-22T01:26:52Z",
+  "revision": "3a1fe92d08d39714e12e927f46f2060ab9967e64",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50944686619",
+  "title": "Match 57 more runner AI functions: leads, steals, throws and commands (runner_all; GV4E69-rev0) (#329)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/3a1fe92d08d39714e12e927f46f2060ab9967e64"
  },
  "summary": {
   "code": {
-   "fuzzy": 1626102.9197513596,
+   "fuzzy": 1645426.5997599596,
    "linked": 307804,
-   "matched": 1553348,
+   "matched": 1573696,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 200531.503824336,
+   "fuzzy": 200983.321956496,
    "linked": 173124,
    "matched": 173712,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 683
   },
   "functions": {
-   "exact": 10824,
-   "named": 12093,
+   "exact": 10881,
+   "named": 12148,
    "total": 24153
   }
  },
