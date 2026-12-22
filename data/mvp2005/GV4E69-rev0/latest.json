@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "e54c4381219334e1",
-  "map.json": "2bfc5214ab267f2d"
+  "history.json": "fca2cd92caf8025f",
+  "map.json": "b84abd0a8538d7ca"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-21T23:58:58Z",
+ "measuredAt": "2026-12-22T00:02:05Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-21T23:57:29Z",
-  "revision": "ed369717d0406db7d3020604213cfd5478bdea9e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50930231286",
-  "title": "In-game team and game state, 105 functions (database_all; GV4E69-rev0) (#315)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ed369717d0406db7d3020604213cfd5478bdea9e"
+  "committedAt": "2026-12-22T00:00:25Z",
+  "revision": "53a8d20732041b7f3c42c93a324b97122c976f5c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50930692369",
+  "title": "Match the ray tests, box against box and the shape loader, 12 functions (geomlib_all; GV4E69-rev0) (#325)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/53a8d20732041b7f3c42c93a324b97122c976f5c"
  },
  "summary": {
   "code": {
-   "fuzzy": 1240283.03965384,
+   "fuzzy": 1290143.27964224,
    "linked": 304240,
-   "matched": 1165720,
+   "matched": 1217512,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 8973,
-   "named": 9942,
+   "exact": 8985,
+   "named": 9947,
    "total": 24153
   }
  },
