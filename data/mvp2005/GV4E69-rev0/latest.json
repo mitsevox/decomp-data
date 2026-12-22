@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "a3d910de0f39e3ca",
-  "map.json": "d986d300e6b6ba0f"
+  "history.json": "7aefdf2d8a24ec33",
+  "map.json": "4539de51fb2a5404"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T02:36:40Z",
+ "measuredAt": "2026-12-22T02:41:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T02:35:17Z",
-  "revision": "8931fa0418feaee3be02f91a64172df7b2e3b023",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50955345893",
-  "title": "Match the script manager: which scenes and replays a game shows, 89 functions (script_all; GV4E69-rev0) (#343)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8931fa0418feaee3be02f91a64172df7b2e3b023"
+  "committedAt": "2026-12-22T02:40:26Z",
+  "revision": "aa3d452053ba0249aeb161bdea33dad1e4bb2744",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50956117933",
+  "title": "Match the crowd, the hecklers and the stadium announcer, 238 functions (unk_8000F598; GV4E69-rev0) (#348)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/aa3d452053ba0249aeb161bdea33dad1e4bb2744"
  },
  "summary": {
   "code": {
-   "fuzzy": 1994517.5200239592,
+   "fuzzy": 2040878.7600267595,
    "linked": 391184,
-   "matched": 1921992,
+   "matched": 1968072,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 216036.05875904,
+   "fuzzy": 216035.389556912,
    "linked": 176820,
    "matched": 177408,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 692
   },
   "functions": {
-   "exact": 11875,
-   "named": 13122,
+   "exact": 12113,
+   "named": 13355,
    "total": 24149
   }
  },
