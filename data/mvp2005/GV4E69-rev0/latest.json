@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "07bbf87949535c5e",
-  "map.json": "1b856f96f3f0b673"
+  "history.json": "439c06fb123f382d",
+  "map.json": "0b632412540ce7a5"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T22:10:40Z",
+ "measuredAt": "2026-12-22T22:22:41Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T22:08:53Z",
-  "revision": "e3e00ef39c32b300ab4404e3f90470d0f8daa4e7",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51182663134",
-  "title": "Match the season overlay, the box score and the panel screens, 116 functions (frontend_all: feutil, feboxscore, feseasonoverlay, fepanelscreen, feoneteamscreen, feoverlay, fepanel; GV4E69-rev0) (#392)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e3e00ef39c32b300ab4404e3f90470d0f8daa4e7"
+  "committedAt": "2026-12-22T22:20:55Z",
+  "revision": "b898711cf2c959a7dc9d4b03f46ce72ccc3fb343",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51185083974",
+  "title": "Match the fielders' task dispatch and the rest of the task updates, 27 functions (fielder_all; GV4E69-rev0) (#394)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/b898711cf2c959a7dc9d4b03f46ce72ccc3fb343"
  },
  "summary": {
   "code": {
-   "fuzzy": 3732191.83952844,
+   "fuzzy": 3761834.63945964,
    "linked": 648844,
-   "matched": 3629712,
+   "matched": 3657164,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 268753.36927896563,
+   "fuzzy": 269616.7098148056,
    "linked": 210396,
    "matched": 211104,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 19301,
-   "named": 20197,
+   "exact": 19328,
+   "named": 20228,
    "total": 24149
   }
  },
