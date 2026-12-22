@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "fc02256f45dd0503",
-  "map.json": "90e9607160d7b93b"
+  "history.json": "cb0b8ba8263d424d",
+  "map.json": "0255507f3bbf4ba1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T00:58:12Z",
+ "measuredAt": "2026-12-22T01:04:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T00:56:19Z",
-  "revision": "dc48ee3596d4a67c3987e256fd4b0127c9406104",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50939840964",
-  "title": "AI manager and game intensity, 67 functions (ai_all; GV4E69-rev0) (#324)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/dc48ee3596d4a67c3987e256fd4b0127c9406104"
+  "committedAt": "2026-12-22T01:03:42Z",
+  "revision": "795d11dd0e7df7171f3c3ea7ddff5d77581d2b7b",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50941010153",
+  "title": "Match the mesh set-up, geomlib's last function, and its global variables (geomlib_all; GV4E69-rev0) (#336)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/795d11dd0e7df7171f3c3ea7ddff5d77581d2b7b"
  },
  "summary": {
   "code": {
-   "fuzzy": 1558476.8796776396,
+   "fuzzy": 1558513.2797392397,
    "linked": 307804,
-   "matched": 1483884,
+   "matched": 1485812,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 199534.4372484696,
+   "fuzzy": 199551.4372484696,
    "linked": 173124,
    "matched": 173712,
    "total": 1369104
@@ -33,10 +33,10 @@
   "files": {
    "exact": 389,
    "named": 578,
-   "total": 682
+   "total": 683
   },
   "functions": {
-   "exact": 10528,
+   "exact": 10529,
    "named": 11813,
    "total": 24153
   }
