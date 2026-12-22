@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "e697196ff7767318",
-  "map.json": "28db11c28c85aeb9"
+  "history.json": "31b87ff71a6904b8",
+  "map.json": "42047285533dfd44"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T23:12:41Z",
+ "measuredAt": "2026-12-22T23:18:30Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T23:10:36Z",
-  "revision": "a842d8df78931e9e0373096753d934009bf37676",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51194544100",
-  "title": "Match the player and staff generators, contract demands and free agent offers, 123 functions (unk/unk_8052A208, linkonce/pool; GV4E69-rev0) (#399)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/a842d8df78931e9e0373096753d934009bf37676"
+  "committedAt": "2026-12-22T23:16:44Z",
+  "revision": "7dcafb18865961ea5e24bd3ee390b975c5bd0b3d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51195687878",
+  "title": "Match the calendars, the player editing lists and the trade confirmation, 235 functions (unk/unk_8043FDB8, linkonce/pool; GV4E69-rev0) (#402)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/7dcafb18865961ea5e24bd3ee390b975c5bd0b3d"
  },
  "summary": {
   "code": {
-   "fuzzy": 3921326.7992578805,
+   "fuzzy": 3971306.7992578805,
    "linked": 648844,
-   "matched": 3812956,
+   "matched": 3862936,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 19821,
-   "named": 20635,
+   "exact": 20056,
+   "named": 20868,
    "total": 24149
   }
  },
