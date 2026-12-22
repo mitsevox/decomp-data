@@ -1,33 +1,33 @@
 {
  "digests": {
-  "history.json": "202aab4fd9a74d57",
-  "map.json": "4121d1e9f263e8d1"
+  "history.json": "59796db01e2f52e1",
+  "map.json": "20f22e43a59a0e54"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T22:35:36Z",
+ "measuredAt": "2026-12-22T22:47:13Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T22:33:47Z",
-  "revision": "38a9bba73f8264405184c392455c1258d77dfd8c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51187596992",
-  "title": "Match the last database functions, 59 functions (common/database/database_all, linkonce/pool; GV4E69-rev0) (#396)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/38a9bba73f8264405184c392455c1258d77dfd8c"
+  "committedAt": "2026-12-22T22:44:55Z",
+  "revision": "e8486a7acdfc01fe91a9e16bf1a6f5c1627076e3",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51189726723",
+  "title": "Match the rest of the debug menu's block, 56 functions (unk_80328234, linkonce/pool; GV4E69-rev0) (#393)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/e8486a7acdfc01fe91a9e16bf1a6f5c1627076e3"
  },
  "summary": {
   "code": {
-   "fuzzy": 3792544.59943644,
+   "fuzzy": 3807308.3593990803,
    "linked": 648844,
-   "matched": 3690908,
+   "matched": 3705412,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 269956.0586308056,
+   "fuzzy": 271144.1785495056,
    "linked": 210396,
-   "matched": 211104,
+   "matched": 213040,
    "total": 1326760
   },
   "files": {
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 19442,
-   "named": 20315,
+   "exact": 19498,
+   "named": 20369,
    "total": 24149
   }
  },
