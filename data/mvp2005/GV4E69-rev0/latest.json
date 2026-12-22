@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "f19d30d217dda620",
-  "map.json": "f1e99b76f1fbabc1"
+  "history.json": "42beba2283164a96",
+  "map.json": "bb6dc29709e082d4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:40:40Z",
+ "measuredAt": "2026-12-22T01:50:18Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:39:22Z",
-  "revision": "38698b02d5dafca0c5df7906106643af0d06fe9f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50946632540",
-  "title": "Match the catch goal: how a fielder catches the ball, 49 functions (animation_all; GV4E69-rev0) (#339)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/38698b02d5dafca0c5df7906106643af0d06fe9f"
+  "committedAt": "2026-12-22T01:48:55Z",
+  "revision": "25d778a85bb30591403fe229ed754dbf8dbbef55",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50948088748",
+  "title": "[GV4E69-rev0] Front end manager, movie player, layouts and demonstrations, 116 functions (common/frontend/frontend_all) (#321)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/25d778a85bb30591403fe229ed754dbf8dbbef55"
  },
  "summary": {
   "code": {
-   "fuzzy": 1708567.6798769194,
+   "fuzzy": 1727323.6798769196,
    "linked": 315196,
-   "matched": 1634944,
+   "matched": 1653700,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 202601.308117136,
+   "fuzzy": 202636.785498168,
    "linked": 174012,
    "matched": 174600,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 684
   },
   "functions": {
-   "exact": 11154,
-   "named": 12429,
+   "exact": 11270,
+   "named": 12553,
    "total": 24153
   }
  },
