@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "42beba2283164a96",
-  "map.json": "bb6dc29709e082d4"
+  "history.json": "75b9a87141a2b2d3",
+  "map.json": "740b3ab3a39a55d9"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:50:18Z",
+ "measuredAt": "2026-12-22T01:54:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:48:55Z",
-  "revision": "25d778a85bb30591403fe229ed754dbf8dbbef55",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50948088748",
-  "title": "[GV4E69-rev0] Front end manager, movie player, layouts and demonstrations, 116 functions (common/frontend/frontend_all) (#321)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/25d778a85bb30591403fe229ed754dbf8dbbef55"
+  "committedAt": "2026-12-22T01:53:32Z",
+  "revision": "86856b4eb1aa837b22a4da22b1c161da8055a366",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50948789423",
+  "title": "Match the render manager and the loading screens, 72 functions (unk_80303AC4; GV4E69-rev0) (#338)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/86856b4eb1aa837b22a4da22b1c161da8055a366"
  },
  "summary": {
   "code": {
-   "fuzzy": 1727323.6798769196,
+   "fuzzy": 1745290.5598785197,
    "linked": 315196,
-   "matched": 1653700,
+   "matched": 1670648,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 684
   },
   "functions": {
-   "exact": 11270,
-   "named": 12553,
+   "exact": 11342,
+   "named": 12611,
    "total": 24153
   }
  },
