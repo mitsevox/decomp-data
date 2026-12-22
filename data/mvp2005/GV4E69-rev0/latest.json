@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "33e77ffa627af29d",
-  "map.json": "c753b378a5ff3737"
+  "history.json": "813097561fe51191",
+  "map.json": "64e658cee66e45e8"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T09:37:59Z",
+ "measuredAt": "2026-12-22T09:50:39Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T09:35:56Z",
-  "revision": "98328e1e5d8a37262b939858468bdda6ac850381",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51023870771",
-  "title": "Match the sounds of game events, 303 functions (unk_8000F598; GV4E69-rev0) (#371)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/98328e1e5d8a37262b939858468bdda6ac850381"
+  "committedAt": "2026-12-22T09:49:06Z",
+  "revision": "1a215f9d2f6e13d212d22a526a9ab05f79ac1240",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51026427415",
+  "title": "Match how a player is posed, drawn and moved by a frame, 32 functions (player_all; GV4E69-rev0) (#372)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1a215f9d2f6e13d212d22a526a9ab05f79ac1240"
  },
  "summary": {
   "code": {
-   "fuzzy": 2734623.8797101197,
+   "fuzzy": 2758065.31971476,
    "linked": 608152,
-   "matched": 2649452,
+   "matched": 2675716,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 244484.1001916816,
+   "fuzzy": 244671.7849028816,
    "linked": 197672,
    "matched": 197672,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 15252,
-   "named": 16175,
+   "exact": 15284,
+   "named": 16207,
    "total": 24149
   }
  },
