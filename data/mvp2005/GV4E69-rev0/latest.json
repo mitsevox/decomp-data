@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "7f182240fbd47c24",
-  "map.json": "81519458e6e08f9d"
+  "history.json": "99681f2843f7be07",
+  "map.json": "c4230b0a2d2f7fbc"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T12:39:46Z",
+ "measuredAt": "2026-12-22T12:47:26Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T12:38:04Z",
-  "revision": "41b6acf1e27f2d7ffd94faf7f43fe95046f4c779",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51059403276",
-  "title": "Match EAGL's run, turn and state animation code and the last light and matrix functions, 48 functions (eagl/Unk803BD944, irradiance, transform, state, spheremapmanager, rendercontext, SkinGenerateMatrices, Unk803EA338; GV4E69-rev0) (#381)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/41b6acf1e27f2d7ffd94faf7f43fe95046f4c779"
+  "committedAt": "2026-12-22T12:45:50Z",
+  "revision": "9fa4b8789b3ac556aeae3d74e97cac50bad48b60",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51060947021",
+  "title": "Match the second batch of in-game screens, 314 functions (frontend_all, linkonce/pool; GV4E69-rev0) (#382)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/9fa4b8789b3ac556aeae3d74e97cac50bad48b60"
  },
  "summary": {
   "code": {
-   "fuzzy": 3103542.83962404,
+   "fuzzy": 3169637.31962348,
    "linked": 626220,
-   "matched": 3019540,
+   "matched": 3082208,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 252176.7124997576,
+   "fuzzy": 252221.83488543762,
    "linked": 200064,
    "matched": 200064,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 706
   },
   "functions": {
-   "exact": 16775,
-   "named": 17740,
+   "exact": 17089,
+   "named": 18064,
    "total": 24149
   }
  },
