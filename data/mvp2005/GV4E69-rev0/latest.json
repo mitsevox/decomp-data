@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "75b9a87141a2b2d3",
-  "map.json": "740b3ab3a39a55d9"
+  "history.json": "b00003b4c78db1ed",
+  "map.json": "a8b48e17138c3682"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:54:53Z",
+ "measuredAt": "2026-12-22T02:03:18Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:53:32Z",
-  "revision": "86856b4eb1aa837b22a4da22b1c161da8055a366",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50948789423",
-  "title": "Match the render manager and the loading screens, 72 functions (unk_80303AC4; GV4E69-rev0) (#338)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/86856b4eb1aa837b22a4da22b1c161da8055a366"
+  "committedAt": "2026-12-22T02:01:57Z",
+  "revision": "dac555bc400573e952ee7c75ccaffb55e6c6d1a0",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50950077219",
+  "title": "Speech library, shapes and fonts: 77 functions, both libraries fully linked (spch, realgraph; GV4E69-rev0) (#320)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/dac555bc400573e952ee7c75ccaffb55e6c6d1a0"
  },
  "summary": {
   "code": {
-   "fuzzy": 1745290.5598785197,
-   "linked": 315196,
-   "matched": 1670648,
+   "fuzzy": 1759139.8399231196,
+   "linked": 336512,
+   "matched": 1687192,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 202636.785498168,
-   "linked": 174012,
-   "matched": 174600,
+   "fuzzy": 204816.785498168,
+   "linked": 176192,
+   "matched": 176780,
    "total": 1369104
   },
   "files": {
-   "exact": 392,
-   "named": 578,
-   "total": 684
+   "exact": 411,
+   "named": 579,
+   "total": 689
   },
   "functions": {
-   "exact": 11342,
-   "named": 12611,
+   "exact": 11419,
+   "named": 12663,
    "total": 24153
   }
  },
