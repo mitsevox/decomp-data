@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "070d912c6844113d",
-  "map.json": "7bc0af0278b0ec44"
+  "history.json": "06f966acb2458829",
+  "map.json": "204211d6c1f99a76"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T00:17:04Z",
+ "measuredAt": "2026-12-22T00:20:38Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T00:15:28Z",
-  "revision": "544c5f0b528d9b6209df2f98965106d4a40f8757",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50933183659",
-  "title": "Match 46 more batter functions: the swing from input to contact (batter_all; GV4E69-rev0) (#326)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/544c5f0b528d9b6209df2f98965106d4a40f8757"
+  "committedAt": "2026-12-22T00:19:00Z",
+  "revision": "aba4c4058a332fcd52bdfcc96dd6fe3031ac03d4",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50933764214",
+  "title": "Match the sound banks, volumes and audio start-up, 178 functions (unk_8000F598; GV4E69-rev0) (#313)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/aba4c4058a332fcd52bdfcc96dd6fe3031ac03d4"
  },
  "summary": {
   "code": {
-   "fuzzy": 1376244.23963748,
+   "fuzzy": 1406040.23963748,
    "linked": 304240,
-   "matched": 1304072,
+   "matched": 1333868,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 193889.5840959336,
+   "fuzzy": 194720.3265379176,
    "linked": 170568,
    "matched": 171156,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 9592,
-   "named": 10538,
+   "exact": 9770,
+   "named": 10765,
    "total": 24153
   }
  },
