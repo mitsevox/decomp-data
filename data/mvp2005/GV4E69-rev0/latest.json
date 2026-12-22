@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d3b79fdac8165084",
-  "map.json": "9942e62b0fcbb674"
+  "history.json": "5bdddd844916efdc",
+  "map.json": "ae4a0ee96038f03b"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T08:33:15Z",
+ "measuredAt": "2026-12-22T08:38:47Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T08:31:34Z",
-  "revision": "43f7d48bc1c0ef7a6a0c864bfcc4fb9b044457ed",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51011477462",
-  "title": "EAGL: link the 26 render methods, pcode, singledraw, model and viewport (111 functions; GV4E69-rev0) (#362)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/43f7d48bc1c0ef7a6a0c864bfcc4fb9b044457ed"
+  "committedAt": "2026-12-22T08:36:50Z",
+  "revision": "754624b59c1e1d42ea271845080ee2b9ebde3591",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51012466908",
+  "title": "Match the MVP Points goals, the season calendar, team records and trade ratings, 87 functions (unk_8052A208; GV4E69-rev0) (#363)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/754624b59c1e1d42ea271845080ee2b9ebde3591"
  },
  "summary": {
   "code": {
-   "fuzzy": 2363464.8400332,
+   "fuzzy": 2394976.0400172,
    "linked": 608152,
-   "matched": 2292848,
+   "matched": 2323088,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 13524,
-   "named": 14399,
+   "exact": 13661,
+   "named": 14540,
    "total": 24149
   }
  },
