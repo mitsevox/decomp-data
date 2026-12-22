@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "547c8bf76267336f",
-  "map.json": "a78d716489c74cfa"
+  "history.json": "8c897896b5b51620",
+  "map.json": "3f2251c961c1e0e7"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T08:59:17Z",
+ "measuredAt": "2026-12-22T09:13:39Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T08:57:40Z",
-  "revision": "a46738ba29b51c84f3077b9dc6d2736545ab44f2",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51016357258",
-  "title": "Match the in-game screens, 453 functions (frontend_all, linkonce/pool; GV4E69-rev0) (#366)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/a46738ba29b51c84f3077b9dc6d2736545ab44f2"
+  "committedAt": "2026-12-22T09:11:59Z",
+  "revision": "e559831b60f23ac9442b73410308560e6db45a1c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51019136112",
+  "title": "Match 372 more functions of the menu screens (unk_8043FDB8; GV4E69-rev0) (#368)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/e559831b60f23ac9442b73410308560e6db45a1c"
  },
  "summary": {
   "code": {
-   "fuzzy": 2496757.5198546397,
+   "fuzzy": 2555841.5198546397,
    "linked": 608152,
-   "matched": 2418304,
+   "matched": 2477388,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 14194,
-   "named": 15045,
+   "exact": 14566,
+   "named": 15502,
    "total": 24149
   }
  },
