@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "5a500fca0487903b",
-  "map.json": "9e54725a2d116251"
+  "history.json": "b394d216622ca2bb",
+  "map.json": "733317682925692a"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T08:17:11Z",
+ "measuredAt": "2026-12-22T08:25:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T08:15:51Z",
-  "revision": "8ceb311e977e283f2ce995afb6b83feea4717196",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51008597120",
-  "title": "Match how fielders throw, test runners and queue tasks, 72 functions (fielder_all; GV4E69-rev0) (#360)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8ceb311e977e283f2ce995afb6b83feea4717196"
+  "committedAt": "2026-12-22T08:24:26Z",
+  "revision": "2f32b593a75a303b3afdef07e71656a776bf49ff",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51010146064",
+  "title": "Match 452 compiler-made and default functions, and gather the pool for objdiff (linkonce/pool, unk_80328234; GV4E69-rev0) (#361)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2f32b593a75a303b3afdef07e71656a776bf49ff"
  },
  "summary": {
   "code": {
-   "fuzzy": 2260562.48006844,
+   "fuzzy": 2288592.84006844,
    "linked": 512424,
-   "matched": 2186288,
+   "matched": 2214272,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 223473.6398632736,
+   "fuzzy": 223486.7598220496,
    "linked": 180512,
    "matched": 180976,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 697
   },
   "functions": {
-   "exact": 12961,
-   "named": 14204,
+   "exact": 13413,
+   "named": 14293,
    "total": 24149
   }
  },
