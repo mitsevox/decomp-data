@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "5ebed9ba5bac6cfa",
-  "map.json": "3e98139acd660872"
+  "history.json": "fed17fc45680e633",
+  "map.json": "d4ba102469a7caca"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T14:46:51Z",
+ "measuredAt": "2026-12-22T15:56:08Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T14:45:07Z",
-  "revision": "9a2fe380f894b530413109706004df4d2657e31f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51086158652",
-  "title": "Match the owner's shops and prices, the two-team screens and the season popup, 596 functions (unk/unk_8043FDB8, linkonce/pool; GV4E69-rev0) (#388)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/9a2fe380f894b530413109706004df4d2657e31f"
+  "committedAt": "2026-12-22T15:53:50Z",
+  "revision": "aac3e3442486d19860409d407d48cace4eced72b",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51101825937",
+  "title": "Match the ball flight, the bat and the collisions, 145 functions (common/ai/ai_all, linkonce/pool; GV4E69-rev0) (#389)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/aac3e3442486d19860409d407d48cace4eced72b"
  },
  "summary": {
   "code": {
-   "fuzzy": 3590810.59961572,
+   "fuzzy": 3674412.95954464,
    "linked": 626220,
-   "matched": 3491440,
+   "matched": 3570968,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 254070.4836218696,
+   "fuzzy": 254259.6378242296,
    "linked": 200064,
    "matched": 200064,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 706
   },
   "functions": {
-   "exact": 18927,
-   "named": 19928,
+   "exact": 19072,
+   "named": 20048,
    "total": 24149
   }
  },
