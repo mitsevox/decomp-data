@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "80d3470def308fb9",
-  "map.json": "35b2bfc77af1869f"
+  "history.json": "f19d30d217dda620",
+  "map.json": "f1e99b76f1fbabc1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T01:36:33Z",
+ "measuredAt": "2026-12-22T01:40:40Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T01:35:06Z",
-  "revision": "b6a3a173a603e31002d1f1cc2ade31187f3594ec",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50945979156",
-  "title": "Options menus: the rows, the shared screen and seven menus, 205 functions (unk_8043FDB8; GV4E69-rev0) (#341)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b6a3a173a603e31002d1f1cc2ade31187f3594ec"
+  "committedAt": "2026-12-22T01:39:22Z",
+  "revision": "38698b02d5dafca0c5df7906106643af0d06fe9f",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50946632540",
+  "title": "Match the catch goal: how a fielder catches the ball, 49 functions (animation_all; GV4E69-rev0) (#339)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/38698b02d5dafca0c5df7906106643af0d06fe9f"
  },
  "summary": {
   "code": {
-   "fuzzy": 1690018.5597569197,
+   "fuzzy": 1708567.6798769194,
    "linked": 315196,
-   "matched": 1618680,
+   "matched": 1634944,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 201871.321956496,
+   "fuzzy": 202601.308117136,
    "linked": 174012,
    "matched": 174600,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 684
   },
   "functions": {
-   "exact": 11105,
-   "named": 12384,
+   "exact": 11154,
+   "named": 12429,
    "total": 24153
   }
  },
