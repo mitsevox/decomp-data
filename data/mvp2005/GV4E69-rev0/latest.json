@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "321ba740e22c9dd0",
-  "map.json": "9ca022b4775b060e"
+  "history.json": "9f28dc9c806409de",
+  "map.json": "24319ee10fcd8bb9"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T10:08:58Z",
+ "measuredAt": "2026-12-22T11:24:00Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T10:07:09Z",
-  "revision": "2db4b756f129267b9a9483f68b0aeb41726f493e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51029978421",
-  "title": "Match gamelib's core and animation code, 125 functions (corelib/Unk80377048, animlib/Unk8037B3AC; GV4E69-rev0) (#367)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/2db4b756f129267b9a9483f68b0aeb41726f493e"
+  "committedAt": "2026-12-22T11:22:14Z",
+  "revision": "9fdfb5b0e1b3f79fa5df2cfaeb26e93ae5e49b2c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51044726977",
+  "title": "Split runner_all into EA's five source files, with its order, name tables and constants (GV4E69-rev0) (#373)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/9fdfb5b0e1b3f79fa5df2cfaeb26e93ae5e49b2c"
  },
  "summary": {
   "code": {
-   "fuzzy": 2821444.7196904398,
+   "fuzzy": 2821451.1996936398,
    "linked": 608152,
    "matched": 2737988,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 244700.9969265896,
+   "fuzzy": 244669.8183829496,
    "linked": 197672,
    "matched": 197672,
    "total": 1326760
