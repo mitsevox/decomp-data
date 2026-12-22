@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "de0abe9e94883920",
-  "map.json": "4310cf52e8005690"
+  "history.json": "d469d4c25b005bb2",
+  "map.json": "03904151086e6079"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T14:08:40Z",
+ "measuredAt": "2026-12-22T14:18:35Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T14:06:53Z",
-  "revision": "84bfc7ec09c580ac2a2d03d40a15c5c7460a5af9",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51077652727",
-  "title": "Match the debug menu and its pages, 320 functions (unk_80328234, linkonce/pool, unk_80303AC4; GV4E69-rev0) (#387)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/84bfc7ec09c580ac2a2d03d40a15c5c7460a5af9"
+  "committedAt": "2026-12-22T14:16:48Z",
+  "revision": "5d32a03536abaea788ebcfb4f00b2ebf93d5f2ea",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51079868618",
+  "title": "Match the commentary logic, 246 functions (unk/unk_8000F598, linkonce/pool; GV4E69-rev0) (#385)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5d32a03536abaea788ebcfb4f00b2ebf93d5f2ea"
  },
  "summary": {
   "code": {
-   "fuzzy": 3403762.39966604,
+   "fuzzy": 3466560.87961492,
    "linked": 626220,
-   "matched": 3310668,
+   "matched": 3369984,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 254038.2840384096,
+   "fuzzy": 254070.4836218696,
    "linked": 200064,
    "matched": 200064,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 706
   },
   "functions": {
-   "exact": 18089,
-   "named": 19046,
+   "exact": 18331,
+   "named": 19291,
    "total": 24149
   }
  },
