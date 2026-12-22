@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "39dd9164a1098f7b",
-  "map.json": "e5d73ce9d420251d"
+  "history.json": "5773c1e76e156f18",
+  "map.json": "4d84689806a0d322"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T00:28:15Z",
+ "measuredAt": "2026-12-22T00:32:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T00:26:36Z",
-  "revision": "3ac03383f519edbf97436f49d011a3a86caec3d2",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50935016938",
-  "title": "Match 36 more pitcher functions: the CPU's plan, aim, mistakes and the throw (pitcher_all; GV4E69-rev0) (#331)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/3ac03383f519edbf97436f49d011a3a86caec3d2"
+  "committedAt": "2026-12-22T00:31:01Z",
+  "revision": "39e92ed086a7deb5666e3d776544a8cf7f27a2e5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50935752737",
+  "title": "Match the fitness chooser: how fielders pick a catch and a tag (animation_all; GV4E69-rev0) (#317)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/39e92ed086a7deb5666e3d776544a8cf7f27a2e5"
  },
  "summary": {
   "code": {
-   "fuzzy": 1466251.03966348,
+   "fuzzy": 1481207.0396634797,
    "linked": 304240,
-   "matched": 1393104,
+   "matched": 1408060,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 196012.1603587176,
+   "fuzzy": 196507.6257800376,
    "linked": 170568,
    "matched": 171156,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 10115,
-   "named": 11269,
+   "exact": 10140,
+   "named": 11293,
    "total": 24153
   }
  },
