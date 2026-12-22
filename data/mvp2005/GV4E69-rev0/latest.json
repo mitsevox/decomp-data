@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "99681f2843f7be07",
-  "map.json": "c4230b0a2d2f7fbc"
+  "history.json": "789c6874c29e4671",
+  "map.json": "a148575f21a84ba8"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T12:47:26Z",
+ "measuredAt": "2026-12-22T13:02:43Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T12:45:50Z",
-  "revision": "9fa4b8789b3ac556aeae3d74e97cac50bad48b60",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51060947021",
-  "title": "Match the second batch of in-game screens, 314 functions (frontend_all, linkonce/pool; GV4E69-rev0) (#382)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/9fa4b8789b3ac556aeae3d74e97cac50bad48b60"
+  "committedAt": "2026-12-22T13:01:01Z",
+  "revision": "0a6cb707592b01516b90f09efd0df8d31ee2c707",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51063946194",
+  "title": "Match the large animation functions: poses, playing ahead and node updates, 28 functions (gamelib animlib/Unk8037B3AC, linkonce/pool; GV4E69-rev0) (#383)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/0a6cb707592b01516b90f09efd0df8d31ee2c707"
  },
  "summary": {
   "code": {
-   "fuzzy": 3169637.31962348,
+   "fuzzy": 3202702.47967148,
    "linked": 626220,
-   "matched": 3082208,
+   "matched": 3112936,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 706
   },
   "functions": {
-   "exact": 17089,
-   "named": 18064,
+   "exact": 17117,
+   "named": 18087,
    "total": 24149
   }
  },
