@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "a5f2d9e3c7679c3d",
-  "map.json": "bd01572ae6f6d489"
+  "history.json": "070d912c6844113d",
+  "map.json": "7bc0af0278b0ec44"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T00:13:29Z",
+ "measuredAt": "2026-12-22T00:17:04Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T00:11:44Z",
-  "revision": "ce6680e76c1b169442451564238b58046359349d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50932573924",
-  "title": "Menu screens batch 2: 68 more screens, 457 functions (unk_8043FDB8, GV4E69-rev0) (#319)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ce6680e76c1b169442451564238b58046359349d"
+  "committedAt": "2026-12-22T00:15:28Z",
+  "revision": "544c5f0b528d9b6209df2f98965106d4a40f8757",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50933183659",
+  "title": "Match 46 more batter functions: the swing from input to contact (batter_all; GV4E69-rev0) (#326)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/544c5f0b528d9b6209df2f98965106d4a40f8757"
  },
  "summary": {
   "code": {
-   "fuzzy": 1344202.63963748,
+   "fuzzy": 1376244.23963748,
    "linked": 304240,
-   "matched": 1272328,
+   "matched": 1304072,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 191117.0336388136,
+   "fuzzy": 193889.5840959336,
    "linked": 170568,
    "matched": 171156,
    "total": 1369104
@@ -36,8 +36,8 @@
    "total": 680
   },
   "functions": {
-   "exact": 9546,
-   "named": 10493,
+   "exact": 9592,
+   "named": 10538,
    "total": 24153
   }
  },
