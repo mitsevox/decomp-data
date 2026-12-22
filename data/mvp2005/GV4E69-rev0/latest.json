@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "604a78498a64d78a",
-  "map.json": "ee557e5ca8bdffea"
+  "history.json": "69678b4675de98bc",
+  "map.json": "1162fbbc7fe7172e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T09:19:21Z",
+ "measuredAt": "2026-12-22T09:30:58Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T09:17:19Z",
-  "revision": "e7db2a364090b2da889e6c91c117dcf849145866",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51020193476",
-  "title": "Match the manager AI: strategy, substitutions and pitching changes, 128 functions (ai_all; GV4E69-rev0) (#370)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e7db2a364090b2da889e6c91c117dcf849145866"
+  "committedAt": "2026-12-22T09:29:27Z",
+  "revision": "1db45c40b0626c16f7a5c4c6fc6b133f0c14a020",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51022575186",
+  "title": "Match how the menus load their pictures and write their text, 241 functions (frontend_all; GV4E69-rev0) (#369)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1db45c40b0626c16f7a5c4c6fc6b133f0c14a020"
  },
  "summary": {
   "code": {
-   "fuzzy": 2595700.87984372,
+   "fuzzy": 2656040.47974492,
    "linked": 608152,
-   "matched": 2514772,
+   "matched": 2572824,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 240700.62531003362,
+   "fuzzy": 244484.1001916816,
    "linked": 197672,
    "matched": 197672,
    "total": 1326760
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 14695,
-   "named": 15625,
+   "exact": 14945,
+   "named": 15864,
    "total": 24149
   }
  },
