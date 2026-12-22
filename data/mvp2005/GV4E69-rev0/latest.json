@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "3b2994e67882283a",
-  "map.json": "75865644ca1940c1"
+  "history.json": "6f8301cce9669550",
+  "map.json": "dffa23ce037e3dfc"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T02:17:31Z",
+ "measuredAt": "2026-12-22T02:24:21Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T02:16:13Z",
-  "revision": "6c52871c63c5a9e595c0fe047d8ad3d267e0d03b",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50952333091",
-  "title": "VP6 video decoder: 62 functions, all but one of its files linked (vp6; GV4E69-rev0) (#350)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6c52871c63c5a9e595c0fe047d8ad3d267e0d03b"
+  "committedAt": "2026-12-22T02:22:53Z",
+  "revision": "536066ee3fa4f0fcd73754e5fce9f3162803bc9c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/50953386794",
+  "title": "Match owner mode's business code and the last season emails, 165 functions (unk_8052A208; GV4E69-rev0) (#344)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/536066ee3fa4f0fcd73754e5fce9f3162803bc9c"
  },
  "summary": {
   "code": {
-   "fuzzy": 1838175.0799948392,
+   "fuzzy": 1884155.0799964392,
    "linked": 391184,
-   "matched": 1766668,
+   "matched": 1811760,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 692
   },
   "functions": {
-   "exact": 11576,
-   "named": 12831,
+   "exact": 11741,
+   "named": 13003,
    "total": 24149
   }
  },
