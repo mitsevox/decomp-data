@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "7da7510b60b3f770",
-  "map.json": "ba2032773a54654f"
+  "history.json": "dc2bffda520e1acb",
+  "map.json": "5e427e29f83f6c65"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T17:29:55Z",
+ "measuredAt": "2026-12-23T17:47:01Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T17:27:04Z",
-  "revision": "6c2e6a77414d564489804abc8bd6e275eac3b678",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51394321941",
-  "title": "Match what the fielder with the ball does with the chosen out, 22 functions (common/ai/fielder/fielder_all; GV4E69-rev0) (#426)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6c2e6a77414d564489804abc8bd6e275eac3b678"
+  "committedAt": "2026-12-23T17:45:03Z",
+  "revision": "d716b93e36c4f8e4176fb9158d4cd11be8017e28",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51398040617",
+  "title": "Link the cameras; write and link the controllers (common/camera/camera_all, common/input/input_all, linkonce/pool; GV4E69-rev0) (#428)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/d716b93e36c4f8e4176fb9158d4cd11be8017e28"
  },
  "summary": {
   "code": {
-   "fuzzy": 4722968.679639679,
-   "linked": 760212,
-   "matched": 4621004,
+   "fuzzy": 4746086.559632159,
+   "linked": 836860,
+   "matched": 4644956,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 349247.65599414316,
-   "linked": 270464,
-   "matched": 274000,
+   "fuzzy": 355639.5034450232,
+   "linked": 285756,
+   "matched": 288400,
    "total": 1326736
   },
   "files": {
-   "exact": 508,
+   "exact": 510,
    "named": 583,
-   "total": 710
+   "total": 709
   },
   "functions": {
-   "exact": 21580,
-   "named": 22125,
+   "exact": 21615,
+   "named": 22151,
    "total": 24149
   }
  },
