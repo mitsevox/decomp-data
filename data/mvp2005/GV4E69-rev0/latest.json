@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "f73188b7df978977",
-  "map.json": "aa65289bc3b4239a"
+  "history.json": "b68f68fa7f6c0fb7",
+  "map.json": "d097a022531e59b4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T10:09:21Z",
+ "measuredAt": "2026-12-23T10:25:20Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T10:07:17Z",
-  "revision": "9f86be92c79b45689862859491c229aaed490267",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51305475293",
-  "title": "Match the cameras, 77 functions (common/camera/camera_all, linkonce/pool; GV4E69-rev0) (#415)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/9f86be92c79b45689862859491c229aaed490267"
+  "committedAt": "2026-12-23T10:23:10Z",
+  "revision": "5fb40dbcc746c554dcb19be36bcafb15e7f8c2c8",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51308556182",
+  "title": "Match the minigame overlays and the minigame player screen, 86 functions (common/frontend/frontend_all; GV4E69-rev0) (#413)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5fb40dbcc746c554dcb19be36bcafb15e7f8c2c8"
  },
  "summary": {
   "code": {
-   "fuzzy": 4437000.8392114,
+   "fuzzy": 4461932.8392114,
    "linked": 686020,
-   "matched": 4315120,
+   "matched": 4340052,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 306902.1281422632,
+   "fuzzy": 306902.8121372232,
    "linked": 226692,
    "matched": 231688,
    "total": 1326752
@@ -36,8 +36,8 @@
    "total": 708
   },
   "functions": {
-   "exact": 20933,
-   "named": 21652,
+   "exact": 21019,
+   "named": 21714,
    "total": 24149
   }
  },
