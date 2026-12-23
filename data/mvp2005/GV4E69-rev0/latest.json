@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "192ea51b6830a0f0",
-  "map.json": "4a90168d02e5d734"
+  "history.json": "f73188b7df978977",
+  "map.json": "aa65289bc3b4239a"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T10:02:02Z",
+ "measuredAt": "2026-12-23T10:09:21Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T09:59:51Z",
-  "revision": "1fd9ffd68d1e93b5a98a5d9102b92c3968f6e347",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51304002010",
-  "title": "Match the pose mixing code and the rest of the movie player, 43 functions (eagl/Unk803BA9DC, rcmp; GV4E69-rev0) (#416)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1fd9ffd68d1e93b5a98a5d9102b92c3968f6e347"
+  "committedAt": "2026-12-23T10:07:17Z",
+  "revision": "9f86be92c79b45689862859491c229aaed490267",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51305475293",
+  "title": "Match the cameras, 77 functions (common/camera/camera_all, linkonce/pool; GV4E69-rev0) (#415)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/9f86be92c79b45689862859491c229aaed490267"
  },
  "summary": {
   "code": {
-   "fuzzy": 4395885.9992154,
+   "fuzzy": 4437000.8392114,
    "linked": 686020,
-   "matched": 4273776,
+   "matched": 4315120,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 297994.5326791432,
+   "fuzzy": 306902.1281422632,
    "linked": 226692,
-   "matched": 230796,
+   "matched": 231688,
    "total": 1326752
   },
   "files": {
    "exact": 496,
    "named": 581,
-   "total": 707
+   "total": 708
   },
   "functions": {
-   "exact": 20856,
-   "named": 21587,
+   "exact": 20933,
+   "named": 21652,
    "total": 24149
   }
  },
