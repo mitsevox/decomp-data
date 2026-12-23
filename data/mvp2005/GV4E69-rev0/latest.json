@@ -1,33 +1,33 @@
 {
  "digests": {
-  "history.json": "7b3a6f402624fb0e",
-  "map.json": "ed19123e611b95e3"
+  "history.json": "f31642bb2db7bae8",
+  "map.json": "69c7ab4b3b7e6d74"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T08:41:45Z",
+ "measuredAt": "2026-12-23T09:02:28Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T08:39:56Z",
-  "revision": "723080da4ca2b54bfb0e3788f588c1a40f4486f4",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51288896817",
-  "title": "Match the rest of the asset loading code (common/assetmanager/assetmanager_all, GV4E69-rev0) (#406)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/723080da4ca2b54bfb0e3788f588c1a40f4486f4"
+  "committedAt": "2026-12-23T09:00:15Z",
+  "revision": "7fe0b617d47d1472afafae4a00c210c2bd9c6c7e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51292638279",
+  "title": "Match the GameCube platform code, 113 functions (gc/discdrive, cardsession, nativepad, textscreen, platformmemory, virtualmemory; GV4E69-rev0) (#408)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/7fe0b617d47d1472afafae4a00c210c2bd9c6c7e"
  },
  "summary": {
   "code": {
-   "fuzzy": 4189469.398914321,
+   "fuzzy": 4233201.39891432,
    "linked": 656448,
-   "matched": 4060468,
+   "matched": 4104200,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 282182.0875071032,
+   "fuzzy": 284352.1285501832,
    "linked": 214080,
-   "matched": 216724,
+   "matched": 217700,
    "total": 1326756
   },
   "files": {
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20540,
-   "named": 21295,
+   "exact": 20645,
+   "named": 21407,
    "total": 24149
   }
  },
