@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "1b70334650df8b6a",
-  "map.json": "9438394a18590612"
+  "history.json": "7e26787d3574b56e",
+  "map.json": "be07e7a4c15019ea"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T09:17:44Z",
+ "measuredAt": "2026-12-23T09:27:54Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T09:15:51Z",
-  "revision": "450cd3ce15e38b6dde4cf597051f09d73dd46c03",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51295645076",
-  "title": "Match EAGLAnim's players of stepped tracks, 12 functions (eagl/Unk803BD944, linkonce/pool; GV4E69-rev0) (#409)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/450cd3ce15e38b6dde4cf597051f09d73dd46c03"
+  "committedAt": "2026-12-23T09:25:37Z",
+  "revision": "21e1e51a5739eedab49127e5b75ca691bde480c2",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51297533525",
+  "title": "Match the pickup goal, 33 functions (common/animation/animation_all, GV4E69-rev0) (#410)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/21e1e51a5739eedab49127e5b75ca691bde480c2"
  },
  "summary": {
   "code": {
-   "fuzzy": 4269114.999044521,
+   "fuzzy": 4298282.999044521,
    "linked": 656448,
-   "matched": 4144816,
+   "matched": 4173984,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 284352.1285501832,
+   "fuzzy": 285157.5327799432,
    "linked": 214080,
    "matched": 217700,
    "total": 1326756
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20657,
-   "named": 21409,
+   "exact": 20690,
+   "named": 21439,
    "total": 24149
   }
  },
