@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "f52d721436896c76",
-  "map.json": "19fb7b8a5e88f8de"
+  "history.json": "aee6817fa1a2ee7f",
+  "map.json": "6443d4e4ff7a57be"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-22T23:43:52Z",
+ "measuredAt": "2026-12-23T00:08:37Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-22T23:41:56Z",
-  "revision": "c2765bca87e76ba0e4260d2fc3a1f3c32b01ea21",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51200272304",
-  "title": "Match the ballpark's walls and shadow, the uniforms and the player models, 65 functions (common/assetmanager/assetmanager_all; GV4E69-rev0) (#401)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/c2765bca87e76ba0e4260d2fc3a1f3c32b01ea21"
+  "committedAt": "2026-12-23T00:06:03Z",
+  "revision": "e8a1e01a889a63aaf66f8d70602eff31315a7041",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51204518520",
+  "title": "Match more in-game and options screens, 205 functions (common/frontend/frontend_all, linkonce/pool; GV4E69-rev0) (#404)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/e8a1e01a889a63aaf66f8d70602eff31315a7041"
  },
  "summary": {
   "code": {
-   "fuzzy": 4095036.0388451205,
+   "fuzzy": 4177828.5189239206,
    "linked": 656448,
-   "matched": 3972596,
+   "matched": 4048832,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 277935.257615464,
+   "fuzzy": 281688.020195384,
    "linked": 214080,
    "matched": 216724,
    "total": 1326756
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20298,
-   "named": 21058,
+   "exact": 20503,
+   "named": 21261,
    "total": 24149
   }
  },
