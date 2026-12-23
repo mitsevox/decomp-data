@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "f31642bb2db7bae8",
-  "map.json": "69c7ab4b3b7e6d74"
+  "history.json": "1b70334650df8b6a",
+  "map.json": "9438394a18590612"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T09:02:28Z",
+ "measuredAt": "2026-12-23T09:17:44Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T09:00:15Z",
-  "revision": "7fe0b617d47d1472afafae4a00c210c2bd9c6c7e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51292638279",
-  "title": "Match the GameCube platform code, 113 functions (gc/discdrive, cardsession, nativepad, textscreen, platformmemory, virtualmemory; GV4E69-rev0) (#408)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/7fe0b617d47d1472afafae4a00c210c2bd9c6c7e"
+  "committedAt": "2026-12-23T09:15:51Z",
+  "revision": "450cd3ce15e38b6dde4cf597051f09d73dd46c03",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51295645076",
+  "title": "Match EAGLAnim's players of stepped tracks, 12 functions (eagl/Unk803BD944, linkonce/pool; GV4E69-rev0) (#409)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/450cd3ce15e38b6dde4cf597051f09d73dd46c03"
  },
  "summary": {
   "code": {
-   "fuzzy": 4233201.39891432,
+   "fuzzy": 4269114.999044521,
    "linked": 656448,
-   "matched": 4104200,
+   "matched": 4144816,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20645,
-   "named": 21407,
+   "exact": 20657,
+   "named": 21409,
    "total": 24149
   }
  },
