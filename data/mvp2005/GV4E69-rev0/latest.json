@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "02e815a474db9c3c",
-  "map.json": "655b7e162dc4e0f8"
+  "history.json": "cf8851b28c7f0918",
+  "map.json": "b6859950a43a803e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T10:42:38Z",
+ "measuredAt": "2026-12-23T11:08:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T10:40:46Z",
-  "revision": "04a73690e5cb947cb17214283152dd985cdb6de5",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51311936764",
-  "title": "Match the rest of the offseason, roster moves and player happiness, 126 functions (common/tourneylogic/tourneylogic_all; GV4E69-rev0) (#414)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/04a73690e5cb947cb17214283152dd985cdb6de5"
+  "committedAt": "2026-12-23T11:06:24Z",
+  "revision": "a9066314a0787bbaf55bb79a006eff692097149d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51316799591",
+  "title": "Match the lineup, draft, staff, trade block, playoff and email screens, 243 functions (common/frontend/screens/screens_all; GV4E69-rev0) (#418)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/a9066314a0787bbaf55bb79a006eff692097149d"
  },
  "summary": {
   "code": {
-   "fuzzy": 4534060.719313479,
+   "fuzzy": 4655064.719313479,
    "linked": 686020,
-   "matched": 4407776,
+   "matched": 4528780,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 708
   },
   "functions": {
-   "exact": 21223,
-   "named": 21880,
+   "exact": 21466,
+   "named": 22037,
    "total": 24149
   }
  },
