@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "7e26787d3574b56e",
-  "map.json": "be07e7a4c15019ea"
+  "history.json": "67188de99c3a983b",
+  "map.json": "129a509d5508f251"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T09:27:54Z",
+ "measuredAt": "2026-12-23T09:34:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T09:25:37Z",
-  "revision": "21e1e51a5739eedab49127e5b75ca691bde480c2",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51297533525",
-  "title": "Match the pickup goal, 33 functions (common/animation/animation_all, GV4E69-rev0) (#410)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/21e1e51a5739eedab49127e5b75ca691bde480c2"
+  "committedAt": "2026-12-23T09:33:05Z",
+  "revision": "ea30d1eb69c56bbe1280b5031b4d0a21b84559e5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51298945444",
+  "title": "Match what draws the players, umpires, bats and the ball, 49 functions (common/render/render_all, linkonce/pool; GV4E69-rev0) (#407)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ea30d1eb69c56bbe1280b5031b4d0a21b84559e5"
  },
  "summary": {
   "code": {
-   "fuzzy": 4298282.999044521,
+   "fuzzy": 4308410.999044521,
    "linked": 656448,
-   "matched": 4173984,
+   "matched": 4184112,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20690,
-   "named": 21439,
+   "exact": 20739,
+   "named": 21468,
    "total": 24149
   }
  },
