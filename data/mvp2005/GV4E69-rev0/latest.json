@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "55feb43d1151633b",
-  "map.json": "5fe9a35acc7c4d95"
+  "history.json": "7f380233eb0a68c6",
+  "map.json": "0416d5424eb0721c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T09:42:27Z",
+ "measuredAt": "2026-12-23T09:54:28Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T09:40:42Z",
-  "revision": "62f91f4e89d5634cc3b19e9f4f0ea14cef972879",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51300396461",
-  "title": "Match how the fielders pick which out to go for, 20 functions (common/ai/fielder/fielder_all; GV4E69-rev0) (#412)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/62f91f4e89d5634cc3b19e9f4f0ea14cef972879"
+  "committedAt": "2026-12-23T09:52:36Z",
+  "revision": "484c110f9dafd83460826d89ff6f7937d56ba174",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51302648189",
+  "title": "Match the layout reader, screen factory, owner goals and demonstrations, 53 functions (common/frontend/frontend_all, linkonce/pool; GV4E69-rev0) (#411)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/484c110f9dafd83460826d89ff6f7937d56ba174"
  },
  "summary": {
   "code": {
-   "fuzzy": 4325332.799047721,
+   "fuzzy": 4372963.75924292,
    "linked": 656448,
-   "matched": 4200952,
+   "matched": 4248572,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 284872.79234242317,
+   "fuzzy": 284898.5326791432,
    "linked": 214080,
    "matched": 217700,
    "total": 1326756
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20760,
-   "named": 21488,
+   "exact": 20813,
+   "named": 21576,
    "total": 24149
   }
  },
