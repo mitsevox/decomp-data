@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "6019ae1adfa71093",
-  "map.json": "d715a16c88c06cc0"
+  "history.json": "02e815a474db9c3c",
+  "map.json": "655b7e162dc4e0f8"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T10:32:42Z",
+ "measuredAt": "2026-12-23T10:42:38Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T10:30:43Z",
-  "revision": "7f6b3f5f9a9e4519bfc2c5536be53e5d281ddb8c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51310007772",
-  "title": "Match the bullpen, the bench and the ballpark, 78 functions (common/ai/ai_all, GV4E69-rev0) (#417)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/7f6b3f5f9a9e4519bfc2c5536be53e5d281ddb8c"
+  "committedAt": "2026-12-23T10:40:46Z",
+  "revision": "04a73690e5cb947cb17214283152dd985cdb6de5",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51311936764",
+  "title": "Match the rest of the offseason, roster moves and player happiness, 126 functions (common/tourneylogic/tourneylogic_all; GV4E69-rev0) (#414)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/04a73690e5cb947cb17214283152dd985cdb6de5"
  },
  "summary": {
   "code": {
-   "fuzzy": 4495286.71939108,
+   "fuzzy": 4534060.719313479,
    "linked": 686020,
-   "matched": 4371268,
+   "matched": 4407776,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 708
   },
   "functions": {
-   "exact": 21097,
-   "named": 21760,
+   "exact": 21223,
+   "named": 21880,
    "total": 24149
   }
  },
