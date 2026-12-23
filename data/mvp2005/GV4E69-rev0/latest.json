@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "2e9d0bbbc6b613f3",
-  "map.json": "17d8b5bf0f953c77"
+  "history.json": "d2a6bee1f41327f6",
+  "map.json": "4d7e7c9a541eeecb"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T18:03:18Z",
+ "measuredAt": "2026-12-23T18:15:35Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T18:00:54Z",
-  "revision": "7ed6061f679e387c587c4dc89cd2699d883ea5cb",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51401267296",
-  "title": "What draws the scenes, and the GPU timer, 38 functions (common/render/render_all, GV4E69-rev0) (#425)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/7ed6061f679e387c587c4dc89cd2699d883ea5cb"
+  "committedAt": "2026-12-23T18:13:25Z",
+  "revision": "d66360a3a464e501cd996b1fca9db7f269b3df05",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51403855918",
+  "title": "Quick menu and the small in-game panels, 209 functions (common/frontend/frontend_all; GV4E69-rev0) (#427)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/d66360a3a464e501cd996b1fca9db7f269b3df05"
  },
  "summary": {
   "code": {
-   "fuzzy": 4759837.039632159,
+   "fuzzy": 4791214.319567359,
    "linked": 836860,
-   "matched": 4657896,
+   "matched": 4692480,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 355723.9851625592,
+   "fuzzy": 356087.86675311916,
    "linked": 285756,
    "matched": 288400,
    "total": 1326736
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 21653,
-   "named": 22188,
+   "exact": 21862,
+   "named": 22386,
    "total": 24149
   }
  },
