@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "67188de99c3a983b",
-  "map.json": "129a509d5508f251"
+  "history.json": "55feb43d1151633b",
+  "map.json": "5fe9a35acc7c4d95"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T09:34:49Z",
+ "measuredAt": "2026-12-23T09:42:27Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T09:33:05Z",
-  "revision": "ea30d1eb69c56bbe1280b5031b4d0a21b84559e5",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51298945444",
-  "title": "Match what draws the players, umpires, bats and the ball, 49 functions (common/render/render_all, linkonce/pool; GV4E69-rev0) (#407)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ea30d1eb69c56bbe1280b5031b4d0a21b84559e5"
+  "committedAt": "2026-12-23T09:40:42Z",
+  "revision": "62f91f4e89d5634cc3b19e9f4f0ea14cef972879",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51300396461",
+  "title": "Match how the fielders pick which out to go for, 20 functions (common/ai/fielder/fielder_all; GV4E69-rev0) (#412)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/62f91f4e89d5634cc3b19e9f4f0ea14cef972879"
  },
  "summary": {
   "code": {
-   "fuzzy": 4308410.999044521,
+   "fuzzy": 4325332.799047721,
    "linked": 656448,
-   "matched": 4184112,
+   "matched": 4200952,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 285157.5327799432,
+   "fuzzy": 284872.79234242317,
    "linked": 214080,
    "matched": 217700,
    "total": 1326756
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20739,
-   "named": 21468,
+   "exact": 20760,
+   "named": 21488,
    "total": 24149
   }
  },
