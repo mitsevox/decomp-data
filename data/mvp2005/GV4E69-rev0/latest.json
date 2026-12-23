@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "d2a6bee1f41327f6",
-  "map.json": "4d7e7c9a541eeecb"
+  "history.json": "d0f2b448734e01d8",
+  "map.json": "39f69b25d3829451"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T18:15:35Z",
+ "measuredAt": "2026-12-23T18:26:22Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T18:13:25Z",
-  "revision": "d66360a3a464e501cd996b1fca9db7f269b3df05",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51403855918",
-  "title": "Quick menu and the small in-game panels, 209 functions (common/frontend/frontend_all; GV4E69-rev0) (#427)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/d66360a3a464e501cd996b1fca9db7f269b3df05"
+  "committedAt": "2026-12-23T18:24:17Z",
+  "revision": "b0a43684004355ab0a19f1117df047b793a107bd",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51406104236",
+  "title": "Menu screens: franchise desk, contracts, goals and today's game, 150 functions (common/frontend/screens/screens_all, GV4E69-rev0) (#429)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/b0a43684004355ab0a19f1117df047b793a107bd"
  },
  "summary": {
   "code": {
-   "fuzzy": 4791214.319567359,
+   "fuzzy": 4881084.919588759,
    "linked": 836860,
-   "matched": 4692480,
+   "matched": 4777948,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 21862,
-   "named": 22386,
+   "exact": 22012,
+   "named": 22488,
    "total": 24149
   }
  },
