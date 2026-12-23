@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "5b10c94c6f8749b3",
-  "map.json": "b03d6cf22547246e"
+  "history.json": "7b3a6f402624fb0e",
+  "map.json": "ed19123e611b95e3"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T00:30:23Z",
+ "measuredAt": "2026-12-23T08:41:45Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T00:28:39Z",
-  "revision": "4877d842645250302fe4e8e4aa8d75e8bd1b893d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51208512852",
-  "title": "Move audio, rendering, debug menu, menu screens and offseason code out of unk/ (audio_all, render_all, debug_all, screens_all, tourneylogic_all; GV4E69-rev0) (#405)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/4877d842645250302fe4e8e4aa8d75e8bd1b893d"
+  "committedAt": "2026-12-23T08:39:56Z",
+  "revision": "723080da4ca2b54bfb0e3788f588c1a40f4486f4",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51288896817",
+  "title": "Match the rest of the asset loading code (common/assetmanager/assetmanager_all, GV4E69-rev0) (#406)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/723080da4ca2b54bfb0e3788f588c1a40f4486f4"
  },
  "summary": {
   "code": {
-   "fuzzy": 4177828.5189239206,
+   "fuzzy": 4189469.398914321,
    "linked": 656448,
-   "matched": 4048832,
+   "matched": 4060468,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 281688.020195384,
+   "fuzzy": 282182.0875071032,
    "linked": 214080,
    "matched": 216724,
    "total": 1326756
@@ -36,8 +36,8 @@
    "total": 707
   },
   "functions": {
-   "exact": 20503,
-   "named": 21261,
+   "exact": 20540,
+   "named": 21295,
    "total": 24149
   }
  },
