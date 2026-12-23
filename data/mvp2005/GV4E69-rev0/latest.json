@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "dc2bffda520e1acb",
-  "map.json": "5e427e29f83f6c65"
+  "history.json": "2e9d0bbbc6b613f3",
+  "map.json": "17d8b5bf0f953c77"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T17:47:01Z",
+ "measuredAt": "2026-12-23T18:03:18Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T17:45:03Z",
-  "revision": "d716b93e36c4f8e4176fb9158d4cd11be8017e28",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51398040617",
-  "title": "Link the cameras; write and link the controllers (common/camera/camera_all, common/input/input_all, linkonce/pool; GV4E69-rev0) (#428)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/d716b93e36c4f8e4176fb9158d4cd11be8017e28"
+  "committedAt": "2026-12-23T18:00:54Z",
+  "revision": "7ed6061f679e387c587c4dc89cd2699d883ea5cb",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51401267296",
+  "title": "What draws the scenes, and the GPU timer, 38 functions (common/render/render_all, GV4E69-rev0) (#425)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/7ed6061f679e387c587c4dc89cd2699d883ea5cb"
  },
  "summary": {
   "code": {
-   "fuzzy": 4746086.559632159,
+   "fuzzy": 4759837.039632159,
    "linked": 836860,
-   "matched": 4644956,
+   "matched": 4657896,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 355639.5034450232,
+   "fuzzy": 355723.9851625592,
    "linked": 285756,
    "matched": 288400,
    "total": 1326736
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 21615,
-   "named": 22151,
+   "exact": 21653,
+   "named": 22188,
    "total": 24149
   }
  },
