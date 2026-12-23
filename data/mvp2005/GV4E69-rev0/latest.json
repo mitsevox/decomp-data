@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "a8630329d4d66f04",
-  "map.json": "1599f896dacc9a61"
+  "history.json": "7da7510b60b3f770",
+  "map.json": "ba2032773a54654f"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-23T17:21:36Z",
+ "measuredAt": "2026-12-23T17:29:55Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-23T17:19:24Z",
-  "revision": "4572398116238acf0d1143521875272e967c6ecd",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51392709620",
-  "title": "Link spheremapmanager, Unk803D7868, sympool, dlopen, profiler_cmn; six last functions (GV4E69-rev0) (#422)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/4572398116238acf0d1143521875272e967c6ecd"
+  "committedAt": "2026-12-23T17:27:04Z",
+  "revision": "6c2e6a77414d564489804abc8bd6e275eac3b678",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51394321941",
+  "title": "Match what the fielder with the ball does with the chosen out, 22 functions (common/ai/fielder/fielder_all; GV4E69-rev0) (#426)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6c2e6a77414d564489804abc8bd6e275eac3b678"
  },
  "summary": {
   "code": {
-   "fuzzy": 4705416.679639679,
+   "fuzzy": 4722968.679639679,
    "linked": 760212,
-   "matched": 4603452,
+   "matched": 4621004,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 348773.4033525432,
+   "fuzzy": 349247.65599414316,
    "linked": 270464,
    "matched": 274000,
    "total": 1326736
@@ -36,8 +36,8 @@
    "total": 710
   },
   "functions": {
-   "exact": 21556,
-   "named": 22101,
+   "exact": 21580,
+   "named": 22125,
    "total": 24149
   }
  },
