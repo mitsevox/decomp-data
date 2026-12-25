@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "f27e93fd23dc6cb7",
-  "map.json": "dfd2c4fa71e3086b"
+  "history.json": "45db06545f445a9b",
+  "map.json": "e202b5e440864a7a"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T16:49:50Z",
+ "measuredAt": "2026-12-25T17:08:35Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T16:47:46Z",
-  "revision": "fe92aa5104469e1841916d3c76451ad8ef3588f8",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51816985945",
-  "title": "The fielders' throws, base covers and the user's fielder, 20 functions (common/ai/fielder/fielder_all, GV4E69-rev0) (#432)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/fe92aa5104469e1841916d3c76451ad8ef3588f8"
+  "committedAt": "2026-12-25T17:06:28Z",
+  "revision": "80bad6fd89c6aedb4e6965d93726b8ccd3a2831c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51819258209",
+  "title": "Match the in-game roster screen (INGAMEROSTER): common/frontend/frontend_all (GV4E69-rev0) (#433)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/80bad6fd89c6aedb4e6965d93726b8ccd3a2831c"
  },
  "summary": {
   "code": {
-   "fuzzy": 4925516.479625159,
+   "fuzzy": 4947216.479625159,
    "linked": 836860,
-   "matched": 4819948,
+   "matched": 4841648,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 356408.08086623915,
+   "fuzzy": 356424.0808708792,
    "linked": 285756,
    "matched": 288400,
    "total": 1326736
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 22079,
-   "named": 22554,
+   "exact": 22141,
+   "named": 22615,
    "total": 24149
   }
  },
