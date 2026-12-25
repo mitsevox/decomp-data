@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "f0ba672c2214ea1b",
-  "map.json": "2c9006cb03139d8d"
+  "history.json": "9f9e60cccab6af78",
+  "map.json": "56d1f3c7183f8586"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T23:46:19Z",
+ "measuredAt": "2026-12-25T23:53:50Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T23:41:31Z",
-  "revision": "ba8bf0efc4176cc66c668794925fd2a4eee58697",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51865759294",
-  "title": "Write the data of the game database: common/database/database_all (GV4E69-rev0) (#457)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ba8bf0efc4176cc66c668794925fd2a4eee58697"
+  "committedAt": "2026-12-25T23:47:17Z",
+  "revision": "5337ba069eb2c098fc58e466752b05d40e2a9033",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51866383584",
+  "title": "Menu screens, second half: income statement, credits, trophies, rewards, jukebox and four more, screens_all (GV4E69-rev0) (#467)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5337ba069eb2c098fc58e466752b05d40e2a9033"
  },
  "summary": {
   "code": {
-   "fuzzy": 5523010.919809599,
+   "fuzzy": 5558783.5197704,
    "linked": 1012440,
-   "matched": 5398032,
+   "matched": 5432848,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 896976.550566344,
+   "fuzzy": 900528.5504051441,
    "linked": 487840,
    "matched": 602728,
    "total": 1312152
@@ -36,8 +36,8 @@
    "total": 718
   },
   "functions": {
-   "exact": 23244,
-   "named": 23597,
+   "exact": 23276,
+   "named": 23624,
    "total": 24148
   }
  },
