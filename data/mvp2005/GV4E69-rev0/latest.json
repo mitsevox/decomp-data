@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "1695e23e8b5192db",
-  "map.json": "83a1d4051ed73491"
+  "history.json": "b42e7a551db29c29",
+  "map.json": "1e9105f200dd97f1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T20:08:43Z",
+ "measuredAt": "2026-12-25T20:18:16Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T20:06:31Z",
-  "revision": "55075a325e82434454f508cff3d695ab1514333d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51840996086",
-  "title": "tourneylogic_all: how a player's ratings change, and the standings, 21 functions (GV4E69-rev0) (#438)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/55075a325e82434454f508cff3d695ab1514333d"
+  "committedAt": "2026-12-25T20:16:01Z",
+  "revision": "45a22147f2256fc6ac8629d21e0c3e222e3da670",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51842140278",
+  "title": "fielder_all: who goes for the ball, base outs and the throw meter (GV4E69-rev0) (#439)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/45a22147f2256fc6ac8629d21e0c3e222e3da670"
  },
  "summary": {
   "code": {
-   "fuzzy": 5124465.71974316,
+   "fuzzy": 5146453.079774159,
    "linked": 836860,
-   "matched": 5005852,
+   "matched": 5025952,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 356920.0094572792,
+   "fuzzy": 357396.2016637592,
    "linked": 285756,
    "matched": 288400,
    "total": 1312240
@@ -36,8 +36,8 @@
    "total": 711
   },
   "functions": {
-   "exact": 22451,
-   "named": 22889,
+   "exact": 22481,
+   "named": 22914,
    "total": 24149
   }
  },
