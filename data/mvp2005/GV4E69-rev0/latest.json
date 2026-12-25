@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "ed72c793f3b5220e",
-  "map.json": "bad9390e7d4e007f"
+  "history.json": "f27e93fd23dc6cb7",
+  "map.json": "dfd2c4fa71e3086b"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T16:26:13Z",
+ "measuredAt": "2026-12-25T16:49:50Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T16:23:25Z",
-  "revision": "12360908e8b1b46c5a5d11f2c34775253a1299b2",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51813980786",
-  "title": "Who plays for which club: picking players, spring training, open lineup places, 24 functions (common/tourneylogic/tourneylogic_all, GV4E69-rev0) (#431)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/12360908e8b1b46c5a5d11f2c34775253a1299b2"
+  "committedAt": "2026-12-25T16:47:46Z",
+  "revision": "fe92aa5104469e1841916d3c76451ad8ef3588f8",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51816985945",
+  "title": "The fielders' throws, base covers and the user's fielder, 20 functions (common/ai/fielder/fielder_all, GV4E69-rev0) (#432)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/fe92aa5104469e1841916d3c76451ad8ef3588f8"
  },
  "summary": {
   "code": {
-   "fuzzy": 4909940.599613759,
+   "fuzzy": 4925516.479625159,
    "linked": 836860,
-   "matched": 4806044,
+   "matched": 4819948,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 356087.86675311916,
+   "fuzzy": 356408.08086623915,
    "linked": 285756,
    "matched": 288400,
    "total": 1326736
@@ -36,8 +36,8 @@
    "total": 709
   },
   "functions": {
-   "exact": 22056,
-   "named": 22532,
+   "exact": 22079,
+   "named": 22554,
    "total": 24149
   }
  },
