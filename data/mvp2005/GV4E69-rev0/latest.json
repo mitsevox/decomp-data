@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "b42e7a551db29c29",
-  "map.json": "1e9105f200dd97f1"
+  "history.json": "5653971cea171a40",
+  "map.json": "dc2e5ac773b8b246"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T20:18:16Z",
+ "measuredAt": "2026-12-25T20:31:57Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T20:16:01Z",
-  "revision": "45a22147f2256fc6ac8629d21e0c3e222e3da670",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51842140278",
-  "title": "fielder_all: who goes for the ball, base outs and the throw meter (GV4E69-rev0) (#439)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/45a22147f2256fc6ac8629d21e0c3e222e3da670"
+  "committedAt": "2026-12-25T20:29:46Z",
+  "revision": "8519aa69b50a85603243b636265861cc435a5ab7",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51843734104",
+  "title": "frontend_all: the player info bar and the last small screen functions (GV4E69-rev0) (#440)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/8519aa69b50a85603243b636265861cc435a5ab7"
  },
  "summary": {
   "code": {
-   "fuzzy": 5146453.079774159,
+   "fuzzy": 5186257.079774159,
    "linked": 836860,
-   "matched": 5025952,
+   "matched": 5065756,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 357396.2016637592,
+   "fuzzy": 357452.3041083992,
    "linked": 285756,
    "matched": 288400,
    "total": 1312240
@@ -36,8 +36,8 @@
    "total": 711
   },
   "functions": {
-   "exact": 22481,
-   "named": 22914,
+   "exact": 22550,
+   "named": 22974,
    "total": 24149
   }
  },
