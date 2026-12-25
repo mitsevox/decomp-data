@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "45db06545f445a9b",
-  "map.json": "e202b5e440864a7a"
+  "history.json": "d1457e4e77f00a7a",
+  "map.json": "7df088f063610bc2"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T17:08:35Z",
+ "measuredAt": "2026-12-25T17:31:25Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T17:06:28Z",
-  "revision": "80bad6fd89c6aedb4e6965d93726b8ccd3a2831c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51819258209",
-  "title": "Match the in-game roster screen (INGAMEROSTER): common/frontend/frontend_all (GV4E69-rev0) (#433)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/80bad6fd89c6aedb4e6965d93726b8ccd3a2831c"
+  "committedAt": "2026-12-25T17:29:20Z",
+  "revision": "ca25b0e4d07a4ce724f8a1fa082515f4ba9b4d5f",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51822065930",
+  "title": "Match the ballpark, promotions, main menu, profiles and games-of-the-day screens: common/frontend/screens/screens_all (GV4E69-rev0) (#434)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ca25b0e4d07a4ce724f8a1fa082515f4ba9b4d5f"
  },
  "summary": {
   "code": {
-   "fuzzy": 4947216.479625159,
+   "fuzzy": 5009684.479625159,
    "linked": 836860,
-   "matched": 4841648,
+   "matched": 4904116,
    "total": 5896240
   },
   "data": {
@@ -33,11 +33,11 @@
   "files": {
    "exact": 510,
    "named": 583,
-   "total": 709
+   "total": 710
   },
   "functions": {
-   "exact": 22141,
-   "named": 22615,
+   "exact": 22271,
+   "named": 22716,
    "total": 24149
   }
  },
