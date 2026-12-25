@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "66d627bdbac02229",
-  "map.json": "5cbbae9c8afaec45"
+  "history.json": "1115854c87f86caa",
+  "map.json": "70c8908dc453d550"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T23:04:51Z",
+ "measuredAt": "2026-12-25T23:16:00Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T23:00:28Z",
-  "revision": "926240e3fd7df866ce5a3ad9fda36432a8f4dd5c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51861102870",
-  "title": "frontend_all: the values of the menu code's variables, .data and .bss (GV4E69-rev0) (#454)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/926240e3fd7df866ce5a3ad9fda36432a8f4dd5c"
+  "committedAt": "2026-12-25T23:11:06Z",
+  "revision": "2aabecb72206be91eb1be709a0907bae7a6a3297",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51862347163",
+  "title": "Data: the libraries' .data, eagl, snd, vp6, realcore and libc (GV4E69-rev0) (#462)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/2aabecb72206be91eb1be709a0907bae7a6a3297"
  },
  "summary": {
   "code": {
@@ -25,15 +25,15 @@
    "total": 5896224
   },
   "data": {
-   "fuzzy": 822323.5390163839,
-   "linked": 455316,
-   "matched": 545284,
-   "total": 1312188
+   "fuzzy": 861243.5390163839,
+   "linked": 486836,
+   "matched": 584204,
+   "total": 1312152
   },
   "files": {
-   "exact": 534,
-   "named": 618,
-   "total": 723
+   "exact": 538,
+   "named": 623,
+   "total": 718
   },
   "functions": {
    "exact": 23148,
