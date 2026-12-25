@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "b9db6011606e957f",
-  "map.json": "a2fb6609499f043e"
+  "history.json": "b9dabda395c5439d",
+  "map.json": "95d816731c5ec3b7"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T17:58:27Z",
+ "measuredAt": "2026-12-25T19:14:19Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T17:56:13Z",
-  "revision": "eaa809b20d8e0c3930013ea073d43f4024f859ec",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51825336327",
-  "title": "Match what is drawn over the play: common/interface/interface_all (GV4E69-rev0) (#435)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/eaa809b20d8e0c3930013ea073d43f4024f859ec"
+  "committedAt": "2026-12-25T19:12:03Z",
+  "revision": "9c7220f91a75d4aa49c9e54527ab3a42d2cff984",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51834554411",
+  "title": "render_all: the ballpark's flags, what the camera sees and the big screen (GV4E69-rev0) (#436)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/9c7220f91a75d4aa49c9e54527ab3a42d2cff984"
  },
  "summary": {
   "code": {
-   "fuzzy": 5075157.71974316,
+   "fuzzy": 5083557.71974316,
    "linked": 836860,
-   "matched": 4956544,
+   "matched": 4964944,
    "total": 5896240
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 711
   },
   "functions": {
-   "exact": 22407,
-   "named": 22851,
+   "exact": 22430,
+   "named": 22870,
    "total": 24149
   }
  },
