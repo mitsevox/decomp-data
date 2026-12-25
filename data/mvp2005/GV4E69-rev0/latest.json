@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "4cd6a7583596718e",
-  "map.json": "ef91e9d5cf3a8667"
+  "history.json": "eadbd59ca5118c2a",
+  "map.json": "0dc31d217e76574f"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T22:00:50Z",
+ "measuredAt": "2026-12-25T22:07:12Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T21:57:01Z",
-  "revision": "c1c9e414642508563e2a284612c7e6e569b9e89b",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51853888368",
-  "title": "Order the constants and header texts: common/ai/batter/batter_all, common/ai/pitcher/pitcher_all (GV4E69-rev0) (#448)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/c1c9e414642508563e2a284612c7e6e569b9e89b"
+  "committedAt": "2026-12-25T22:01:43Z",
+  "revision": "45816594e3dbed0911d486aaeeb2037a683f3194",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51854431758",
+  "title": "Tools: let the report count data that is already identical (GV4E69-rev0) (#447)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/45816594e3dbed0911d486aaeeb2037a683f3194"
  },
  "summary": {
   "code": {
@@ -25,7 +25,7 @@
    "total": 5896224
   },
   "data": {
-   "fuzzy": 373121.50308512716,
+   "fuzzy": 373205.5031986472,
    "linked": 294284,
    "matched": 297980,
    "total": 1312232
