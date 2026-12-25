@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "d1457e4e77f00a7a",
-  "map.json": "7df088f063610bc2"
+  "history.json": "b9db6011606e957f",
+  "map.json": "a2fb6609499f043e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T17:31:25Z",
+ "measuredAt": "2026-12-25T17:58:27Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T17:29:20Z",
-  "revision": "ca25b0e4d07a4ce724f8a1fa082515f4ba9b4d5f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51822065930",
-  "title": "Match the ballpark, promotions, main menu, profiles and games-of-the-day screens: common/frontend/screens/screens_all (GV4E69-rev0) (#434)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ca25b0e4d07a4ce724f8a1fa082515f4ba9b4d5f"
+  "committedAt": "2026-12-25T17:56:13Z",
+  "revision": "eaa809b20d8e0c3930013ea073d43f4024f859ec",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51825336327",
+  "title": "Match what is drawn over the play: common/interface/interface_all (GV4E69-rev0) (#435)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/eaa809b20d8e0c3930013ea073d43f4024f859ec"
  },
  "summary": {
   "code": {
-   "fuzzy": 5009684.479625159,
+   "fuzzy": 5075157.71974316,
    "linked": 836860,
-   "matched": 4904116,
+   "matched": 4956544,
    "total": 5896240
   },
   "data": {
-   "fuzzy": 356424.0808708792,
+   "fuzzy": 356920.0094572792,
    "linked": 285756,
    "matched": 288400,
-   "total": 1326736
+   "total": 1312240
   },
   "files": {
    "exact": 510,
    "named": 583,
-   "total": 710
+   "total": 711
   },
   "functions": {
-   "exact": 22271,
-   "named": 22716,
+   "exact": 22407,
+   "named": 22851,
    "total": 24149
   }
  },
