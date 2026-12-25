@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "4a421f42cb00a380",
-  "map.json": "0f7e7de19dee7312"
+  "history.json": "66d627bdbac02229",
+  "map.json": "5cbbae9c8afaec45"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-25T22:57:30Z",
+ "measuredAt": "2026-12-25T23:04:51Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-25T22:54:33Z",
-  "revision": "d11abf88b3fba3a6d66eb60cb0ea3d0ceac0197c",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51860463158",
-  "title": "Link the scene scripts from source: common/script/script_all (GV4E69-rev0) (#453)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/d11abf88b3fba3a6d66eb60cb0ea3d0ceac0197c"
+  "committedAt": "2026-12-25T23:00:28Z",
+  "revision": "926240e3fd7df866ce5a3ad9fda36432a8f4dd5c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51861102870",
+  "title": "frontend_all: the values of the menu code's variables, .data and .bss (GV4E69-rev0) (#454)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/926240e3fd7df866ce5a3ad9fda36432a8f4dd5c"
  },
  "summary": {
   "code": {
@@ -25,10 +25,10 @@
    "total": 5896224
   },
   "data": {
-   "fuzzy": 818348.383557664,
+   "fuzzy": 822323.5390163839,
    "linked": 455316,
-   "matched": 544236,
-   "total": 1312192
+   "matched": 545284,
+   "total": 1312188
   },
   "files": {
    "exact": 534,
