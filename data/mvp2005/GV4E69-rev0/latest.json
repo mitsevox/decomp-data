@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "c060348906617bb5",
-  "map.json": "ee49a2371447323b"
+  "history.json": "bcdb6492bfa08b22",
+  "map.json": "fc527cf1c539cc60"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T00:58:50Z",
+ "measuredAt": "2026-12-26T01:05:24Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T00:51:57Z",
-  "revision": "7a250c44782acfa5c0948d0693b5efe32a7f907d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51873551710",
-  "title": "render_all: its constants in EA's order and four more functions: common/render/render_all (GV4E69-rev0) (#478)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/7a250c44782acfa5c0948d0693b5efe32a7f907d"
+  "committedAt": "2026-12-26T01:00:47Z",
+  "revision": "6b868c877812010f24688a1512198af9352d3aa3",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51874512618",
+  "title": "frontend_all: the constants of the menu code, .rodata (GV4E69-rev0) (#476)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6b868c877812010f24688a1512198af9352d3aa3"
  },
  "summary": {
   "code": {
@@ -25,9 +25,9 @@
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1011595.2884448082,
+   "fuzzy": 1057984.7755004882,
    "linked": 487904,
-   "matched": 742692,
+   "matched": 803704,
    "total": 1309136
   },
   "files": {
