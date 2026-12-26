@@ -1,42 +1,42 @@
 {
  "digests": {
-  "history.json": "523b79a3f47e0f22",
-  "map.json": "6ed9dd4a80936b87"
+  "history.json": "9f6b25dc26aa2ee4",
+  "map.json": "fd89283081eb383d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T18:00:04Z",
+ "measuredAt": "2026-12-26T18:22:22Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T17:53:56Z",
-  "revision": "9067abe6dbaf188c775d78864266590a549ea413",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51985701570",
-  "title": "Eleven more exact functions of the audio and commentary code: audio_all (GV4E69-rev0) (#498)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/9067abe6dbaf188c775d78864266590a549ea413"
+  "committedAt": "2026-12-26T18:16:56Z",
+  "revision": "4a2f54dd51e04b918b40508aebaa1e2b5e73547d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51988513754",
+  "title": "Play overlays and debug menus: common/interface/interface_all links, common/debug/debug_all to 425 of 426 (GV4E69-rev0) (#499)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/4a2f54dd51e04b918b40508aebaa1e2b5e73547d"
  },
  "summary": {
   "code": {
-   "fuzzy": 5891437.92004524,
-   "linked": 1343592,
-   "matched": 5762648,
+   "fuzzy": 5891511.239936439,
+   "linked": 1409136,
+   "matched": 5776080,
    "total": 5896832
   },
   "data": {
    "fuzzy": 1298867.22429048,
-   "linked": 822761,
+   "linked": 831917,
    "matched": 1278037,
-   "total": 1308949
+   "total": 1308953
   },
   "files": {
-   "exact": 594,
+   "exact": 595,
    "named": 642,
-   "total": 714
+   "total": 715
   },
   "functions": {
-   "exact": 23961,
+   "exact": 23968,
    "named": 24146,
    "total": 24152
   }
