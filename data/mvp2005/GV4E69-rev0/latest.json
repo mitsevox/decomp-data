@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "0bb89e075d421eff",
-  "map.json": "5678f66ac9e7afae"
+  "history.json": "76cd37cecce1898d",
+  "map.json": "520936ba35b46ba9"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T04:46:10Z",
+ "measuredAt": "2026-12-26T05:09:53Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T04:41:24Z",
-  "revision": "1a65206c8a292ca65f31a5c0d6713f3bd317ca42",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51898143575",
-  "title": "Draw the menus' effects and tinted pictures as EA wrote it: common/render/render_all (GV4E69-rev0) (#489)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/1a65206c8a292ca65f31a5c0d6713f3bd317ca42"
+  "committedAt": "2026-12-26T05:05:09Z",
+  "revision": "496b22b9503d3968e24d020705bcc4ce7634df72",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51900584893",
+  "title": "The constants of the menu screens: common/frontend/screens/screens_all .rodata (GV4E69-rev0) (#484)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/496b22b9503d3968e24d020705bcc4ce7634df72"
  },
  "summary": {
   "code": {
@@ -25,7 +25,7 @@
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1193352.589302232,
+   "fuzzy": 1201435.4312831997,
    "linked": 748820,
    "matched": 1144372,
    "total": 1309140
