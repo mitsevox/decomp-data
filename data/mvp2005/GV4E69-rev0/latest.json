@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "9f6b25dc26aa2ee4",
-  "map.json": "fd89283081eb383d"
+  "history.json": "29dfd803bed46e22",
+  "map.json": "04e0c5b06e62e047"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T18:22:22Z",
+ "measuredAt": "2026-12-26T19:13:35Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T18:16:56Z",
-  "revision": "4a2f54dd51e04b918b40508aebaa1e2b5e73547d",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51988513754",
-  "title": "Play overlays and debug menus: common/interface/interface_all links, common/debug/debug_all to 425 of 426 (GV4E69-rev0) (#499)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/4a2f54dd51e04b918b40508aebaa1e2b5e73547d"
+  "committedAt": "2026-12-26T19:05:25Z",
+  "revision": "34bf8fffca54af03c9d9acd2ca6b1a6b6521fdfb",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51994372833",
+  "title": "Eleven more exact functions of the franchise file: common/tourneylogic/tourneylogic_all (GV4E69-rev0) (#500)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/34bf8fffca54af03c9d9acd2ca6b1a6b6521fdfb"
  },
  "summary": {
   "code": {
-   "fuzzy": 5891511.239936439,
+   "fuzzy": 5891598.400194839,
    "linked": 1409136,
-   "matched": 5776080,
+   "matched": 5785204,
    "total": 5896832
   },
   "data": {
@@ -36,7 +36,7 @@
    "total": 715
   },
   "functions": {
-   "exact": 23968,
+   "exact": 23979,
    "named": 24146,
    "total": 24152
   }
