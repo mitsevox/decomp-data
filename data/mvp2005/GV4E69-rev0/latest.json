@@ -1,33 +1,33 @@
 {
  "digests": {
-  "history.json": "cae773d4e7766471",
-  "map.json": "89d8b6d011c4db59"
+  "history.json": "a7a89319e073f2b9",
+  "map.json": "f0e39cb7717a1922"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T01:48:50Z",
+ "measuredAt": "2026-12-26T01:58:07Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T01:44:25Z",
-  "revision": "b4d97cd127aceba61868c414ab2b1079697a66cc",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51879304986",
-  "title": "Write the data of the general AI, player and runner files: common/ai/ai_all, common/ai/player/player_all, common/ai/runner/runner_all (GV4E69-rev0) (#463)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b4d97cd127aceba61868c414ab2b1079697a66cc"
+  "committedAt": "2026-12-26T01:53:31Z",
+  "revision": "55775bb84c2e60e7e2a2e487d542ffe474ddda7d",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51880271747",
+  "title": "screens_all: the variables of the menu screens, .data and .bss (GV4E69-rev0) (#480)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/55775bb84c2e60e7e2a2e487d542ffe474ddda7d"
  },
  "summary": {
   "code": {
-   "fuzzy": 5776025.759974719,
+   "fuzzy": 5787574.200022719,
    "linked": 1012440,
    "matched": 5645992,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1109316.9574875906,
+   "fuzzy": 1114342.9573159022,
    "linked": 487904,
-   "matched": 849196,
+   "matched": 851352,
    "total": 1309136
   },
   "files": {
@@ -37,7 +37,7 @@
   },
   "functions": {
    "exact": 23706,
-   "named": 23958,
+   "named": 23959,
    "total": 24148
   }
  },
