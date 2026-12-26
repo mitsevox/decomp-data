@@ -1,39 +1,39 @@
 {
  "digests": {
-  "history.json": "628810adb1b99faf",
-  "map.json": "88ec21ca0570c6a1"
+  "history.json": "b56160c6783419f7",
+  "map.json": "ad6ac2937c9840ff"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T03:25:49Z",
+ "measuredAt": "2026-12-26T04:17:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T03:20:55Z",
-  "revision": "b1c85e36c91456756dd4eaf8c7dcdf04b6df2887",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51889664441",
-  "title": "Class tables: the last ten of the menu screens, linkonce/vtables/common/frontend/screens/screens_all (GV4E69-rev0) (#483)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b1c85e36c91456756dd4eaf8c7dcdf04b6df2887"
+  "committedAt": "2026-12-26T04:09:32Z",
+  "revision": "72ba15a31e9db209f58ce887f60a98470dc9a4bc",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51894775784",
+  "title": "Link the crash handler and game loop from our source: data of gc/exception/exception_all (GV4E69-rev0) (#485)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/72ba15a31e9db209f58ce887f60a98470dc9a4bc"
  },
  "summary": {
   "code": {
    "fuzzy": 5795433.600011679,
-   "linked": 1016040,
+   "linked": 1052744,
    "matched": 5655968,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1177555.875944628,
-   "linked": 708552,
-   "matched": 1119408,
-   "total": 1309136
+   "fuzzy": 1193348.589302232,
+   "linked": 733512,
+   "matched": 1144368,
+   "total": 1309140
   },
   "files": {
-   "exact": 562,
+   "exact": 563,
    "named": 623,
-   "total": 715
+   "total": 716
   },
   "functions": {
    "exact": 23754,
