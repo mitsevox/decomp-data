@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "5e6db4357609e5e4",
-  "map.json": "e21e29f632c16164"
+  "history.json": "3323940efe5fbb37",
+  "map.json": "f898812ae627294d"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T00:29:39Z",
+ "measuredAt": "2026-12-26T00:40:15Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T00:24:32Z",
-  "revision": "5bd120f8cc31922aea7f8d40ca7675947f36c290",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51870472578",
-  "title": "Write the sound library's driver, mixer, streams, banks and packets: snd (GV4E69-rev0) (#472)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/5bd120f8cc31922aea7f8d40ca7675947f36c290"
+  "committedAt": "2026-12-26T00:36:19Z",
+  "revision": "d217f7074aa623ddcf79af30273f3387ade11b44",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51871797777",
+  "title": "Player stats, leaders, standings and awards screens: common/frontend/screens/screens_all (GV4E69-rev0) (#470)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/d217f7074aa623ddcf79af30273f3387ade11b44"
  },
  "summary": {
   "code": {
-   "fuzzy": 5599654.7598028,
+   "fuzzy": 5667864.559947999,
    "linked": 1012440,
-   "matched": 5471812,
+   "matched": 5535988,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 981133.597339152,
+   "fuzzy": 989813.6901230641,
    "linked": 487840,
    "matched": 713628,
    "total": 1309136
@@ -36,8 +36,8 @@
    "total": 715
   },
   "functions": {
-   "exact": 23343,
-   "named": 23661,
+   "exact": 23419,
+   "named": 23718,
    "total": 24148
   }
  },
