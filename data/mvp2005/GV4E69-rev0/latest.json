@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "1739a2f4b8659c5c",
-  "map.json": "ea93e392094ee29e"
+  "history.json": "ae8437868adcca31",
+  "map.json": "84981ee0582baefb"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T05:46:49Z",
+ "measuredAt": "2026-12-26T05:54:19Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T05:41:03Z",
-  "revision": "ede69de563853ca1e4869e706a720a15e71863c1",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51904337855",
-  "title": "Write the last functions of the franchise file: common/tourneylogic/tourneylogic_all (GV4E69-rev0) (#488)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/ede69de563853ca1e4869e706a720a15e71863c1"
+  "committedAt": "2026-12-26T05:48:19Z",
+  "revision": "3b2295919d4a5c43451bea6e77c1e4f0a28422d6",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51905084450",
+  "title": "Write the league news screen and five more menu functions: common/frontend/screens/screens_all (GV4E69-rev0) (#487)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/3b2295919d4a5c43451bea6e77c1e4f0a28422d6"
  },
  "summary": {
   "code": {
-   "fuzzy": 5810756.3200382795,
+   "fuzzy": 5853149.519895079,
    "linked": 1178268,
-   "matched": 5673240,
+   "matched": 5719580,
    "total": 5896224
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 716
   },
   "functions": {
-   "exact": 23804,
-   "named": 24036,
+   "exact": 23826,
+   "named": 24041,
    "total": 24148
   }
  },
