@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "36c92e5146476b27",
-  "map.json": "4844dccb6e24ab54"
+  "history.json": "628810adb1b99faf",
+  "map.json": "88ec21ca0570c6a1"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T02:45:17Z",
+ "measuredAt": "2026-12-26T03:25:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T02:30:37Z",
-  "revision": "8b19ddffa9561f48d73fb04c75daf4cb94f0b5a7",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51884284633",
-  "title": "Name the variables the whole game shares: common/database/database_all, common/debug/debug_all (GV4E69-rev0) (#482)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/8b19ddffa9561f48d73fb04c75daf4cb94f0b5a7"
+  "committedAt": "2026-12-26T03:20:55Z",
+  "revision": "b1c85e36c91456756dd4eaf8c7dcdf04b6df2887",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51889664441",
+  "title": "Class tables: the last ten of the menu screens, linkonce/vtables/common/frontend/screens/screens_all (GV4E69-rev0) (#483)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/b1c85e36c91456756dd4eaf8c7dcdf04b6df2887"
  },
  "summary": {
   "code": {
-   "fuzzy": 5795105.600011679,
+   "fuzzy": 5795433.600011679,
    "linked": 1016040,
-   "matched": 5655640,
+   "matched": 5655968,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1170459.874275028,
-   "linked": 595904,
-   "matched": 1006760,
+   "fuzzy": 1177555.875944628,
+   "linked": 708552,
+   "matched": 1119408,
    "total": 1309136
   },
   "files": {
-   "exact": 561,
+   "exact": 562,
    "named": 623,
    "total": 715
   },
   "functions": {
-   "exact": 23745,
-   "named": 23995,
+   "exact": 23754,
+   "named": 24005,
    "total": 24148
   }
  },
