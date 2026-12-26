@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "cac4502b5fd4501b",
-  "map.json": "2e79e5b16e20924f"
+  "history.json": "23b3d5544295198a",
+  "map.json": "83e4eab3eb1d9aaf"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T01:22:17Z",
+ "measuredAt": "2026-12-26T01:29:12Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T01:17:01Z",
-  "revision": "d6a8c147b237f1c8bdab1f0c5ffeda31e08fd439",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51876340679",
-  "title": "Match the game loop, the start-up and the tuning records: gc/exception/exception_all (GV4E69-rev0) (#471)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/d6a8c147b237f1c8bdab1f0c5ffeda31e08fd439"
+  "committedAt": "2026-12-26T01:23:41Z",
+  "revision": "3bef277b6721c354651c1c938cd2ac7c9af4c7a0",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51877082877",
+  "title": "Match the front end debug menu, the draft order and functions of ten menu screens: common/frontend/screens/screens_all (GV4E69-rev0) (#473)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/3bef277b6721c354651c1c938cd2ac7c9af4c7a0"
  },
  "summary": {
   "code": {
-   "fuzzy": 5717279.039971999,
+   "fuzzy": 5748531.039971999,
    "linked": 1012440,
-   "matched": 5587084,
+   "matched": 5618336,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1067122.9813621105,
+   "fuzzy": 1071002.9828884306,
    "linked": 487904,
    "matched": 803704,
    "total": 1309136
@@ -36,8 +36,8 @@
    "total": 715
   },
   "functions": {
-   "exact": 23554,
-   "named": 23832,
+   "exact": 23605,
+   "named": 23873,
    "total": 24148
   }
  },
