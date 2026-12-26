@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "3c0852c98078cd62",
-  "map.json": "4c2fe48e4b70f1eb"
+  "history.json": "c7a37c2e20b4e224",
+  "map.json": "eca6eb653894120c"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T02:07:17Z",
+ "measuredAt": "2026-12-26T02:16:28Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T01:59:23Z",
-  "revision": "3cfe0a297ac04f98af957ab334818ca327b3658e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51880865755",
-  "title": "Write the data of the debug menu: common/debug/debug_all (GV4E69-rev0) (#479)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/3cfe0a297ac04f98af957ab334818ca327b3658e"
+  "committedAt": "2026-12-26T02:06:26Z",
+  "revision": "6a199412e90f27569cea9f4a88dda46c65b24fa4",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51881651533",
+  "title": "Class tables: twelve more runs right, linkonce/vtables (audio, frontend, script, pitcher, camera, interface, render, debug, tourneylogic, exception), database rows (GV4E69-rev0) (#465)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/6a199412e90f27569cea9f4a88dda46c65b24fa4"
  },
  "summary": {
   "code": {
-   "fuzzy": 5787585.600011679,
+   "fuzzy": 5791505.600011679,
    "linked": 1012440,
-   "matched": 5648120,
+   "matched": 5652040,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1151259.0479431252,
-   "linked": 487904,
-   "matched": 884776,
+   "fuzzy": 1153932.2154707254,
+   "linked": 595104,
+   "matched": 985768,
    "total": 1309136
   },
   "files": {
-   "exact": 550,
+   "exact": 560,
    "named": 623,
    "total": 715
   },
   "functions": {
-   "exact": 23708,
-   "named": 23959,
+   "exact": 23743,
+   "named": 23993,
    "total": 24148
   }
  },
