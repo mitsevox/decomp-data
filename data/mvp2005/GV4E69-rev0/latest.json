@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "bcdb6492bfa08b22",
-  "map.json": "fc527cf1c539cc60"
+  "history.json": "e4dd704d00f8aaf8",
+  "map.json": "1c037f2e1ea860fb"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T01:05:24Z",
+ "measuredAt": "2026-12-26T01:14:31Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T01:00:47Z",
-  "revision": "6b868c877812010f24688a1512198af9352d3aa3",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51874512618",
-  "title": "frontend_all: the constants of the menu code, .rodata (GV4E69-rev0) (#476)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6b868c877812010f24688a1512198af9352d3aa3"
+  "committedAt": "2026-12-26T01:09:02Z",
+  "revision": "f0e5604255490bf3a4b23b358a1868e980e302f6",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51875439678",
+  "title": "Match the user's fielder, backups and how a throw goes wrong: common/ai/fielder/fielder_all (GV4E69-rev0) (#474)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f0e5604255490bf3a4b23b358a1868e980e302f6"
  },
  "summary": {
   "code": {
-   "fuzzy": 5680055.039971999,
+   "fuzzy": 5705899.039971999,
    "linked": 1012440,
-   "matched": 5549860,
+   "matched": 5575704,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1057984.7755004882,
+   "fuzzy": 1058267.352807528,
    "linked": 487904,
    "matched": 803704,
    "total": 1309136
@@ -36,8 +36,8 @@
    "total": 715
   },
   "functions": {
-   "exact": 23502,
-   "named": 23782,
+   "exact": 23512,
+   "named": 23791,
    "total": 24148
   }
  },
