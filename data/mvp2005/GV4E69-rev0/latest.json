@@ -1,33 +1,33 @@
 {
  "digests": {
-  "history.json": "1703e8987091d474",
-  "map.json": "47e6c38fe46cb40c"
+  "history.json": "fc8d0eac551b920f",
+  "map.json": "f44bdd0eb2a727f4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T12:49:04Z",
+ "measuredAt": "2026-12-26T13:29:10Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T12:44:04Z",
-  "revision": "de209880ab7af38bf6db685f515cc7aabce10165",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51949482816",
-  "title": "The data of the franchise file: common/tourneylogic/tourneylogic_all (GV4E69-rev0) (#492)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/de209880ab7af38bf6db685f515cc7aabce10165"
+  "committedAt": "2026-12-26T13:24:16Z",
+  "revision": "22b05378e078014258ce80e5b2957e05fcb329f1",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51953985335",
+  "title": "Write the last unwritten fielder functions and place their data: common/ai/fielder/fielder_all (GV4E69-rev0) (#494)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/22b05378e078014258ce80e5b2957e05fcb329f1"
  },
  "summary": {
   "code": {
-   "fuzzy": 5853219.039895079,
+   "fuzzy": 5874339.999942679,
    "linked": 1309460,
-   "matched": 5720460,
+   "matched": 5739944,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1255695.2240165598,
+   "fuzzy": 1256532.8911175197,
    "linked": 776824,
-   "matched": 1214496,
+   "matched": 1229960,
    "total": 1309140
   },
   "files": {
@@ -36,8 +36,8 @@
    "total": 716
   },
   "functions": {
-   "exact": 23827,
-   "named": 24041,
+   "exact": 23835,
+   "named": 24048,
    "total": 24148
   }
  },
