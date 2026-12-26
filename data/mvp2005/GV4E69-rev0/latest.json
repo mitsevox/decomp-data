@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "c7a37c2e20b4e224",
-  "map.json": "eca6eb653894120c"
+  "history.json": "3f3ac468f8983c91",
+  "map.json": "3abcc9daabd9d2f7"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T02:16:28Z",
+ "measuredAt": "2026-12-26T02:24:41Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T02:06:26Z",
-  "revision": "6a199412e90f27569cea9f4a88dda46c65b24fa4",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51881651533",
-  "title": "Class tables: twelve more runs right, linkonce/vtables (audio, frontend, script, pitcher, camera, interface, render, debug, tourneylogic, exception), database rows (GV4E69-rev0) (#465)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6a199412e90f27569cea9f4a88dda46c65b24fa4"
+  "committedAt": "2026-12-26T02:16:04Z",
+  "revision": "d920429ff324a41b686ee917242f1115ca70ac1f",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51882691946",
+  "title": "Write the data of the asset loading: common/assetmanager/assetmanager_all (GV4E69-rev0) (#475)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/d920429ff324a41b686ee917242f1115ca70ac1f"
  },
  "summary": {
   "code": {
@@ -25,9 +25,9 @@
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1153932.2154707254,
+   "fuzzy": 1168703.796399028,
    "linked": 595104,
-   "matched": 985768,
+   "matched": 1001072,
    "total": 1309136
   },
   "files": {
