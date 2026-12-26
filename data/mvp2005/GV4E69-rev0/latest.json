@@ -1,31 +1,31 @@
 {
  "digests": {
-  "history.json": "76cd37cecce1898d",
-  "map.json": "520936ba35b46ba9"
+  "history.json": "1739a2f4b8659c5c",
+  "map.json": "ea93e392094ee29e"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T05:09:53Z",
+ "measuredAt": "2026-12-26T05:46:49Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T05:05:09Z",
-  "revision": "496b22b9503d3968e24d020705bcc4ce7634df72",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51900584893",
-  "title": "The constants of the menu screens: common/frontend/screens/screens_all .rodata (GV4E69-rev0) (#484)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/496b22b9503d3968e24d020705bcc4ce7634df72"
+  "committedAt": "2026-12-26T05:41:03Z",
+  "revision": "ede69de563853ca1e4869e706a720a15e71863c1",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51904337855",
+  "title": "Write the last functions of the franchise file: common/tourneylogic/tourneylogic_all (GV4E69-rev0) (#488)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ede69de563853ca1e4869e706a720a15e71863c1"
  },
  "summary": {
   "code": {
-   "fuzzy": 5795556.000037479,
+   "fuzzy": 5810756.3200382795,
    "linked": 1178268,
-   "matched": 5657356,
+   "matched": 5673240,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1201435.4312831997,
+   "fuzzy": 1201511.6042961439,
    "linked": 748820,
    "matched": 1144372,
    "total": 1309140
@@ -36,8 +36,8 @@
    "total": 716
   },
   "functions": {
-   "exact": 23760,
-   "named": 24005,
+   "exact": 23804,
+   "named": 24036,
    "total": 24148
   }
  },
