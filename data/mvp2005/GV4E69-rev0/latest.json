@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "43afa202cd040bfc",
-  "map.json": "fe571577e04d3648"
+  "history.json": "cae773d4e7766471",
+  "map.json": "89d8b6d011c4db59"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T01:42:25Z",
+ "measuredAt": "2026-12-26T01:48:50Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T01:38:07Z",
-  "revision": "b685262b81bff68077b9a141396a09a544328618",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51878623157",
-  "title": "Data: gamelib/corelib/Unk80377048, gamelib/animlib/Unk8037B3AC .data (GV4E69-rev0) (#477)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/b685262b81bff68077b9a141396a09a544328618"
+  "committedAt": "2026-12-26T01:44:25Z",
+  "revision": "b4d97cd127aceba61868c414ab2b1079697a66cc",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51879304986",
+  "title": "Write the data of the general AI, player and runner files: common/ai/ai_all, common/ai/player/player_all, common/ai/runner/runner_all (GV4E69-rev0) (#463)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/b4d97cd127aceba61868c414ab2b1079697a66cc"
  },
  "summary": {
   "code": {
@@ -25,9 +25,9 @@
    "total": 5896224
   },
   "data": {
-   "fuzzy": 1071866.4827399505,
+   "fuzzy": 1109316.9574875906,
    "linked": 487904,
-   "matched": 803768,
+   "matched": 849196,
    "total": 1309136
   },
   "files": {
