@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "f22951e988b981d0",
-  "map.json": "3823c7988d3384f2"
+  "history.json": "5e6db4357609e5e4",
+  "map.json": "e21e29f632c16164"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T00:17:58Z",
+ "measuredAt": "2026-12-26T00:29:39Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T00:14:25Z",
-  "revision": "6ba8585240dd19243a138c223780a19afdaa4d59",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51869362326",
-  "title": "Data of the animation, interface and fielder objects, and leftover rows: common/animation/animation_all, common/interface/interface_all, common/ai/fielder/fielder_all (GV4E69-rev0) (#460)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/6ba8585240dd19243a138c223780a19afdaa4d59"
+  "committedAt": "2026-12-26T00:24:32Z",
+  "revision": "5bd120f8cc31922aea7f8d40ca7675947f36c290",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51870472578",
+  "title": "Write the sound library's driver, mixer, streams, banks and packets: snd (GV4E69-rev0) (#472)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/5bd120f8cc31922aea7f8d40ca7675947f36c290"
  },
  "summary": {
   "code": {
-   "fuzzy": 5566399.5197704,
+   "fuzzy": 5599654.7598028,
    "linked": 1012440,
-   "matched": 5440464,
+   "matched": 5471812,
    "total": 5896224
   },
   "data": {
-   "fuzzy": 980860.4472523121,
+   "fuzzy": 981133.597339152,
    "linked": 487840,
-   "matched": 713288,
+   "matched": 713628,
    "total": 1309136
   },
   "files": {
-   "exact": 539,
+   "exact": 549,
    "named": 623,
    "total": 715
   },
   "functions": {
-   "exact": 23281,
-   "named": 23629,
+   "exact": 23343,
+   "named": 23661,
    "total": 24148
   }
  },
