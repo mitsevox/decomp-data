@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "b51ca540d307fe52",
-  "map.json": "a4bd65abec2cdb0c"
+  "history.json": "0bb89e075d421eff",
+  "map.json": "5678f66ac9e7afae"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T04:26:25Z",
+ "measuredAt": "2026-12-26T04:46:10Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T04:16:24Z",
-  "revision": "cda1f91f933df8d73293f663d8f75f887f0a52e8",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51895510261",
-  "title": "Link the asset manager from source: common/assetmanager/assetmanager_all (GV4E69-rev0) (#486)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/cda1f91f933df8d73293f663d8f75f887f0a52e8"
+  "committedAt": "2026-12-26T04:41:24Z",
+  "revision": "1a65206c8a292ca65f31a5c0d6713f3bd317ca42",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51898143575",
+  "title": "Draw the menus' effects and tinted pictures as EA wrote it: common/render/render_all (GV4E69-rev0) (#489)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/1a65206c8a292ca65f31a5c0d6713f3bd317ca42"
  },
  "summary": {
   "code": {
-   "fuzzy": 5795480.36002808,
+   "fuzzy": 5795556.000037479,
    "linked": 1178268,
-   "matched": 5656852,
+   "matched": 5657356,
    "total": 5896224
   },
   "data": {
@@ -36,7 +36,7 @@
    "total": 716
   },
   "functions": {
-   "exact": 23758,
+   "exact": 23760,
    "named": 24005,
    "total": 24148
   }
