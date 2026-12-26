@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "0652c1ee4145927e",
-  "map.json": "9e53574193d41004"
+  "history.json": "0f128bc4d6beb558",
+  "map.json": "96318596be266533"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T15:05:36Z",
+ "measuredAt": "2026-12-26T16:11:01Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T15:00:10Z",
-  "revision": "56112fe492eac081ec009792d35c318a20608687",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51964859147",
-  "title": "EA's names for the library files, src/unk emptied, 556 placeholders of the game code named (GV4E69-rev0) (#493)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/56112fe492eac081ec009792d35c318a20608687"
+  "committedAt": "2026-12-26T16:03:46Z",
+  "revision": "14cbb3fdeaa554a0051ab5302214ae9b3d294b5c",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/51972396368",
+  "title": "Small variables of realcore, realshape and realmemcard, and the game's small common block (GV4E69-rev0) (#497)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/14cbb3fdeaa554a0051ab5302214ae9b3d294b5c"
  },
  "summary": {
   "code": {
@@ -25,15 +25,15 @@
    "total": 5896832
   },
   "data": {
-   "fuzzy": 1298679.22429048,
-   "linked": 822601,
-   "matched": 1277849,
-   "total": 1309109
+   "fuzzy": 1298867.22429048,
+   "linked": 822761,
+   "matched": 1278037,
+   "total": 1308949
   },
   "files": {
-   "exact": 592,
-   "named": 640,
-   "total": 719
+   "exact": 594,
+   "named": 642,
+   "total": 714
   },
   "functions": {
    "exact": 23950,
