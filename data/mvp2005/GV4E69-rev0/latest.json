@@ -1,42 +1,42 @@
 {
  "digests": {
-  "history.json": "82d0c9a5549532c0",
-  "map.json": "4ad8ea018b77b99c"
+  "history.json": "fff0939921528b32",
+  "map.json": "2bc9ff2fdd15accf"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-27T03:21:44Z",
+ "measuredAt": "2026-12-27T04:03:07Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-27T03:14:38Z",
-  "revision": "e3adb6c38cac01e2bc7a87989247232ab4f3fe37",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52049252646",
-  "title": "Link the player and the runner from our source: common/ai/player/player_all, common/ai/runner/runner_all (GV4E69-rev0) (#517)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e3adb6c38cac01e2bc7a87989247232ab4f3fe37"
+  "committedAt": "2026-12-27T03:54:51Z",
+  "revision": "d7330bb0e2e9e9526e311656e9a11aed06af6d1f",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52053394670",
+  "title": "Link the front end from our source: common/frontend/frontend_all (GV4E69-rev0) (#518)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/d7330bb0e2e9e9526e311656e9a11aed06af6d1f"
  },
  "summary": {
   "code": {
-   "fuzzy": 5893969.279907038,
-   "linked": 4367188,
-   "matched": 5865256,
+   "fuzzy": 5894024.519909279,
+   "linked": 5019904,
+   "matched": 5868180,
    "total": 5896832
   },
   "data": {
-   "fuzzy": 1298897.2275224798,
-   "linked": 1104169,
-   "matched": 1280529,
-   "total": 1308961
+   "fuzzy": 1298901.2275224798,
+   "linked": 1166233,
+   "matched": 1280533,
+   "total": 1308965
   },
   "files": {
-   "exact": 606,
+   "exact": 607,
    "named": 642,
    "total": 720
   },
   "functions": {
-   "exact": 24073,
+   "exact": 24079,
    "named": 24151,
    "total": 24152
   }
