@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "07ae539daa856aac",
-  "map.json": "71346c1af8db08fc"
+  "history.json": "1a4e2742fcf55510",
+  "map.json": "fb486fe08c2a2011"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-27T00:09:28Z",
+ "measuredAt": "2026-12-27T00:30:50Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-27T00:04:21Z",
-  "revision": "f4dec312810f6293ce79f17002f1c3b0e68955a2",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52028945042",
-  "title": "16 more exact functions of the fielder code: common/ai/fielder/fielder_all (GV4E69-rev0) (#508)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/f4dec312810f6293ce79f17002f1c3b0e68955a2"
+  "committedAt": "2026-12-27T00:22:42Z",
+  "revision": "41561c613e08a2cff3541ff5dfa704ec1ae54971",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52030954410",
+  "title": "24 more exact functions of the front end: common/frontend/frontend_all, common/ai/ai_all (GV4E69-rev0) (#507)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/41561c613e08a2cff3541ff5dfa704ec1ae54971"
  },
  "summary": {
   "code": {
-   "fuzzy": 5893021.919936238,
+   "fuzzy": 5893416.559987599,
    "linked": 2521472,
-   "matched": 5829784,
+   "matched": 5845284,
    "total": 5896832
   },
   "data": {
@@ -36,7 +36,7 @@
    "total": 719
   },
   "functions": {
-   "exact": 24018,
+   "exact": 24043,
    "named": 24151,
    "total": 24152
   }
