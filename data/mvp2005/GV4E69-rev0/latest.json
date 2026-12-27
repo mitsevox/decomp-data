@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "3689c7178e2b14ba",
-  "map.json": "67c1056fc24918cf"
+  "history.json": "07ae539daa856aac",
+  "map.json": "71346c1af8db08fc"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-26T20:51:39Z",
+ "measuredAt": "2026-12-27T00:09:28Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-26T20:45:25Z",
-  "revision": "fb3b5e5380ee1265300321edb6fbcb24c4ca8b42",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52006238940",
-  "title": "Seven more exact functions of the general AI code: common/ai/ai_all (GV4E69-rev0) (#503)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/fb3b5e5380ee1265300321edb6fbcb24c4ca8b42"
+  "committedAt": "2026-12-27T00:04:21Z",
+  "revision": "f4dec312810f6293ce79f17002f1c3b0e68955a2",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52028945042",
+  "title": "16 more exact functions of the fielder code: common/ai/fielder/fielder_all (GV4E69-rev0) (#508)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/f4dec312810f6293ce79f17002f1c3b0e68955a2"
  },
  "summary": {
   "code": {
-   "fuzzy": 5892170.680011639,
+   "fuzzy": 5893021.919936238,
    "linked": 2521472,
-   "matched": 5817004,
+   "matched": 5829784,
    "total": 5896832
   },
   "data": {
@@ -36,8 +36,8 @@
    "total": 719
   },
   "functions": {
-   "exact": 24002,
-   "named": 24146,
+   "exact": 24018,
+   "named": 24151,
    "total": 24152
   }
  },
