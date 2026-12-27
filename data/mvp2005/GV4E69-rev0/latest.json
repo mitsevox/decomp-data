@@ -1,27 +1,27 @@
 {
  "digests": {
-  "history.json": "fff0939921528b32",
-  "map.json": "2bc9ff2fdd15accf"
+  "history.json": "a43d455efc510f3b",
+  "map.json": "fe2028e6d78dd813"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-27T04:03:07Z",
+ "measuredAt": "2026-12-27T04:21:58Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-27T03:54:51Z",
-  "revision": "d7330bb0e2e9e9526e311656e9a11aed06af6d1f",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52053394670",
-  "title": "Link the front end from our source: common/frontend/frontend_all (GV4E69-rev0) (#518)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/d7330bb0e2e9e9526e311656e9a11aed06af6d1f"
+  "committedAt": "2026-12-27T04:11:32Z",
+  "revision": "ed278e3695c822c6375caf8be25573d316ed33f2",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52055096034",
+  "title": "Five more exact functions of the franchise file: common/tourneylogic/tourneylogic_all (GV4E69-rev0) (#519)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/ed278e3695c822c6375caf8be25573d316ed33f2"
  },
  "summary": {
   "code": {
-   "fuzzy": 5894024.519909279,
+   "fuzzy": 5894067.03989028,
    "linked": 5019904,
-   "matched": 5868180,
+   "matched": 5870652,
    "total": 5896832
   },
   "data": {
@@ -36,7 +36,7 @@
    "total": 720
   },
   "functions": {
-   "exact": 24079,
+   "exact": 24084,
    "named": 24151,
    "total": 24152
   }
