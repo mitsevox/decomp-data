@@ -1,43 +1,43 @@
 {
  "digests": {
-  "history.json": "9ac6852d9bb219fd",
-  "map.json": "3d2bab6f4712fb69"
+  "history.json": "f34fc4bff0bebe84",
+  "map.json": "246bf143ce64daa7"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-31T12:16:36Z",
+ "measuredAt": "2026-12-31T13:45:13Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-31T12:08:46Z",
-  "revision": "067991ff6a909e685942d00b557a0ad59b245f16",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52961905575",
-  "title": "Match and link the second half of the sound library: snd/satospkr, spktplay, sreallocbuf, srender, saramman, sfhpffir8, sfilter, sfir, sflpf, sfrsf, supxalf, eaxadecf, sdownmix (GV4E69-rev0) (#522)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/067991ff6a909e685942d00b557a0ad59b245f16"
+  "committedAt": "2026-12-31T13:39:31Z",
+  "revision": "bb4f3db92223763b8b12f5d48de55f0063ca72b0",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52974739642",
+  "title": "Match and link gamelib/corelib/corelib_all, realcore stream and refencode, vp6/decodemv; SetTuningMember of animlib_all (GV4E69-rev0) (#523)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/bb4f3db92223763b8b12f5d48de55f0063ca72b0"
  },
  "summary": {
   "code": {
-   "fuzzy": 5895383.59979736,
-   "linked": 5208768,
-   "matched": 5879624,
+   "fuzzy": 5895604.319891,
+   "linked": 5235604,
+   "matched": 5885148,
    "total": 5896832
   },
   "data": {
-   "fuzzy": 1299188.99999728,
-   "linked": 1244449,
-   "matched": 1298901,
+   "fuzzy": 1299984.99999728,
+   "linked": 1246465,
+   "matched": 1299697,
    "total": 1308965
   },
   "files": {
-   "exact": 664,
+   "exact": 668,
    "named": 679,
    "total": 758
   },
   "functions": {
-   "exact": 24115,
-   "named": 24151,
+   "exact": 24124,
+   "named": 24152,
    "total": 24152
   }
  },
