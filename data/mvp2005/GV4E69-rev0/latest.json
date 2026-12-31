@@ -1,42 +1,42 @@
 {
  "digests": {
-  "history.json": "f34fc4bff0bebe84",
-  "map.json": "246bf143ce64daa7"
+  "history.json": "9499fff9540322df",
+  "map.json": "61e9df3d06f7c6a3"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-31T13:45:13Z",
+ "measuredAt": "2026-12-31T15:27:47Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-31T13:39:31Z",
-  "revision": "bb4f3db92223763b8b12f5d48de55f0063ca72b0",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52974739642",
-  "title": "Match and link gamelib/corelib/corelib_all, realcore stream and refencode, vp6/decodemv; SetTuningMember of animlib_all (GV4E69-rev0) (#523)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/bb4f3db92223763b8b12f5d48de55f0063ca72b0"
+  "committedAt": "2026-12-31T15:19:59Z",
+  "revision": "41950cd335ae3ef9af39fe406c9d90099666048e",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52989452205",
+  "title": "Match and link eagl/anim (EAGL's animation library, 29 files) and eagl/fonteagl (GV4E69-rev0) (#524)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/41950cd335ae3ef9af39fe406c9d90099666048e"
  },
  "summary": {
   "code": {
-   "fuzzy": 5895604.319891,
-   "linked": 5235604,
-   "matched": 5885148,
+   "fuzzy": 5895941.2400605995,
+   "linked": 5334280,
+   "matched": 5893040,
    "total": 5896832
   },
   "data": {
-   "fuzzy": 1299984.99999728,
-   "linked": 1246465,
-   "matched": 1299697,
-   "total": 1308965
+   "fuzzy": 1301808.99999728,
+   "linked": 1249793,
+   "matched": 1301521,
+   "total": 1308969
   },
   "files": {
-   "exact": 668,
-   "named": 679,
-   "total": 758
+   "exact": 722,
+   "named": 731,
+   "total": 809
   },
   "functions": {
-   "exact": 24124,
+   "exact": 24134,
    "named": 24152,
    "total": 24152
   }
