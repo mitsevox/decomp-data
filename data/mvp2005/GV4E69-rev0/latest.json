@@ -1,28 +1,28 @@
 {
  "digests": {
-  "history.json": "9499fff9540322df",
-  "map.json": "61e9df3d06f7c6a3"
+  "history.json": "7e6c6591ec8c530a",
+  "map.json": "09dfe49bc362a046"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-31T15:27:47Z",
+ "measuredAt": "2026-12-31T19:13:32Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-31T15:19:59Z",
-  "revision": "41950cd335ae3ef9af39fe406c9d90099666048e",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/52989452205",
-  "title": "Match and link eagl/anim (EAGL's animation library, 29 files) and eagl/fonteagl (GV4E69-rev0) (#524)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/41950cd335ae3ef9af39fe406c9d90099666048e"
+  "committedAt": "2026-12-31T19:07:08Z",
+  "revision": "e124f4c21a46215285e92960ee8568a496670404",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/53022507903",
+  "title": "Padding has a file, and the data of 18 linked files counts in full: realstd/ustrspf, vmbase/VMBase, screens_all, tourneylogic_all, SDK data (GV4E69-rev0) (#525)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/e124f4c21a46215285e92960ee8568a496670404"
  },
  "summary": {
   "code": {
    "fuzzy": 5895941.2400605995,
    "linked": 5334280,
    "matched": 5893040,
-   "total": 5896832
+   "total": 5896792
   },
   "data": {
    "fuzzy": 1301808.99999728,
@@ -33,12 +33,12 @@
   "files": {
    "exact": 722,
    "named": 731,
-   "total": 809
+   "total": 807
   },
   "functions": {
    "exact": 24134,
-   "named": 24152,
-   "total": 24152
+   "named": 24149,
+   "total": 24149
   }
  },
  "target": "GV4E69-rev0",
