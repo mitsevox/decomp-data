@@ -1,42 +1,42 @@
 {
  "digests": {
-  "history.json": "7e6c6591ec8c530a",
-  "map.json": "09dfe49bc362a046"
+  "history.json": "b0d32272c5c51c25",
+  "map.json": "6c9e9297c57174d4"
  },
  "game": "mvp2005",
- "measuredAt": "2026-12-31T19:13:32Z",
+ "measuredAt": "2026-12-31T19:35:23Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-12-31T19:07:08Z",
-  "revision": "e124f4c21a46215285e92960ee8568a496670404",
-  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/53022507903",
-  "title": "Padding has a file, and the data of 18 linked files counts in full: realstd/ustrspf, vmbase/VMBase, screens_all, tourneylogic_all, SDK data (GV4E69-rev0) (#525)",
-  "url": "https://github.com/mitsevox/mvp2005/commit/e124f4c21a46215285e92960ee8568a496670404"
+  "committedAt": "2026-12-31T19:29:12Z",
+  "revision": "c43c89b905ddb5d43aefcf0425d9165292a44b07",
+  "runUrl": "https://github.com/mitsevox/mvp2005/actions/runs/53025527004",
+  "title": "The last 12 pooled functions, from a labelled stand-in: linkonce/pool, linkonce/vtables (GV4E69-rev0) (#527)",
+  "url": "https://github.com/mitsevox/mvp2005/commit/c43c89b905ddb5d43aefcf0425d9165292a44b07"
  },
  "summary": {
   "code": {
-   "fuzzy": 5895941.2400605995,
-   "linked": 5334280,
-   "matched": 5893040,
+   "fuzzy": 5896729.2400605995,
+   "linked": 5335068,
+   "matched": 5893828,
    "total": 5896792
   },
   "data": {
-   "fuzzy": 1301808.99999728,
-   "linked": 1249793,
-   "matched": 1301521,
+   "fuzzy": 1302056.9999968,
+   "linked": 1250185,
+   "matched": 1301913,
    "total": 1308969
   },
   "files": {
-   "exact": 722,
-   "named": 731,
-   "total": 807
+   "exact": 721,
+   "named": 724,
+   "total": 800
   },
   "functions": {
-   "exact": 24134,
+   "exact": 24146,
    "named": 24149,
    "total": 24149
   }
