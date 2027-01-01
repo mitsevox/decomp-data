@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "1c5b29f6f287883f",
+  "history.json": "d6c057dd228e54e1",
   "map.json": "5ffe5f5999022408"
  },
  "game": "tw2004",
- "measuredAt": "2027-01-01T15:35:22Z",
+ "measuredAt": "2027-01-01T15:49:01Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2027-01-01T15:34:29Z",
-  "revision": "58a70a249692d394904a5ea72246ac9e87e4e0a9",
-  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53159543424",
-  "title": "Merge pull request #97 from mitsevox/claude/project-thread-wq75jb",
-  "url": "https://github.com/mitsevox/tw2004/commit/58a70a249692d394904a5ea72246ac9e87e4e0a9"
+  "committedAt": "2027-01-01T15:48:10Z",
+  "revision": "d9afe217a294486ed6aafe087446cce44896bde4",
+  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53161165498",
+  "title": "Merge pull request #99 from mitsevox/claude/project-thread-9trpfd",
+  "url": "https://github.com/mitsevox/tw2004/commit/d9afe217a294486ed6aafe087446cce44896bde4"
  },
  "summary": {
   "code": {
