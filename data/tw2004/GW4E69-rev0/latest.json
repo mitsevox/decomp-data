@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "969011e252c7f904",
-  "map.json": "53bc0065004c5150"
+  "history.json": "1c5b29f6f287883f",
+  "map.json": "5ffe5f5999022408"
  },
  "game": "tw2004",
- "measuredAt": "2026-10-28T13:08:26Z",
+ "measuredAt": "2027-01-01T15:35:22Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2026-10-28T13:07:29Z",
-  "revision": "3730ac9a8250d15cf1f601555fa9fd5256848544",
-  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/40693602335",
-  "title": "Merge pull request #96 from mitsevox/kit-sync/2026-10-28",
-  "url": "https://github.com/mitsevox/tw2004/commit/3730ac9a8250d15cf1f601555fa9fd5256848544"
+  "committedAt": "2027-01-01T15:34:29Z",
+  "revision": "58a70a249692d394904a5ea72246ac9e87e4e0a9",
+  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53159543424",
+  "title": "Merge pull request #97 from mitsevox/claude/project-thread-wq75jb",
+  "url": "https://github.com/mitsevox/tw2004/commit/58a70a249692d394904a5ea72246ac9e87e4e0a9"
  },
  "summary": {
   "code": {
@@ -25,13 +25,13 @@
    "total": 1550724
   },
   "data": {
-   "fuzzy": 1078851.5714296,
+   "fuzzy": 1078855.0,
    "linked": 1078855,
-   "matched": 1078831,
+   "matched": 1078855,
    "total": 1078855
   },
   "files": {
-   "exact": 440,
+   "exact": 441,
    "named": 441,
    "total": 441
   },
