@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "919b8769f55aa812",
+  "history.json": "01ea723065f02076",
   "map.json": "5333aa0a7ef4598e"
  },
  "game": "tw2004",
- "measuredAt": "2027-01-01T16:53:18Z",
+ "measuredAt": "2027-01-01T16:54:58Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2027-01-01T16:52:18Z",
-  "revision": "49791211aea0bc471369f235960429cd05504534",
-  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53168904015",
-  "title": "Merge pull request #104 from mitsevox/claude/project-thread-9trpfd",
-  "url": "https://github.com/mitsevox/tw2004/commit/49791211aea0bc471369f235960429cd05504534"
+  "committedAt": "2027-01-01T16:54:08Z",
+  "revision": "41e27cd409707570e20221bd9212aac7b360106f",
+  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53169115844",
+  "title": "Merge pull request #105 from mitsevox/claude/project-thread-fntwnz",
+  "url": "https://github.com/mitsevox/tw2004/commit/41e27cd409707570e20221bd9212aac7b360106f"
  },
  "summary": {
   "code": {
