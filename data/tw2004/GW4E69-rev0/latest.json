@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "33b3b78eb1fea08c",
-  "map.json": "b8756000eb61c9bc"
+  "history.json": "db9232faab70cb98",
+  "map.json": "633cfb0d8b89e013"
  },
  "game": "tw2004",
- "measuredAt": "2027-01-02T09:11:44Z",
+ "measuredAt": "2027-01-02T09:14:17Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2027-01-02T09:10:46Z",
-  "revision": "466546abb2b95b20f0f28d083fd45627deba5010",
-  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53276623638",
-  "title": "Merge pull request #156 from mitsevox/claude/project-thread-g02y2l",
-  "url": "https://github.com/mitsevox/tw2004/commit/466546abb2b95b20f0f28d083fd45627deba5010"
+  "committedAt": "2027-01-02T09:13:10Z",
+  "revision": "e378a80229fcc93774914f88a55729b5723bd3ce",
+  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53276881788",
+  "title": "Merge pull request #157 from mitsevox/claude/project-thread-bwg6t7",
+  "url": "https://github.com/mitsevox/tw2004/commit/e378a80229fcc93774914f88a55729b5723bd3ce"
  },
  "summary": {
   "code": {
