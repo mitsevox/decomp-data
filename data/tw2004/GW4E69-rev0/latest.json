@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "4469e943175d1258",
-  "map.json": "58271965bd4f9f09"
+  "history.json": "79c8b0b3d2786e24",
+  "map.json": "dea1b3ab740ab151"
  },
  "game": "tw2004",
- "measuredAt": "2027-01-02T07:32:36Z",
+ "measuredAt": "2027-01-02T07:46:56Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2027-01-02T07:31:29Z",
-  "revision": "bcacce11e7a940922524c46fafbe74304620313a",
-  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53266578461",
-  "title": "Merge pull request #146 from mitsevox/claude/project-thread-bwg6t7",
-  "url": "https://github.com/mitsevox/tw2004/commit/bcacce11e7a940922524c46fafbe74304620313a"
+  "committedAt": "2027-01-02T07:46:05Z",
+  "revision": "6c53a3140944c8263b35cf485b4e631ba29156e8",
+  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53268030413",
+  "title": "Merge pull request #147 from mitsevox/claude/project-thread-bwg6t7",
+  "url": "https://github.com/mitsevox/tw2004/commit/6c53a3140944c8263b35cf485b4e631ba29156e8"
  },
  "summary": {
   "code": {
@@ -31,9 +31,9 @@
    "total": 1078851
   },
   "files": {
-   "exact": 449,
-   "named": 449,
-   "total": 449
+   "exact": 450,
+   "named": 450,
+   "total": 450
   },
   "functions": {
    "exact": 7647,
