@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "07a0f433608950d0",
-  "map.json": "e566e4a71f7a90f0"
+  "history.json": "3be673a307724df6",
+  "map.json": "388ca7713bfc2196"
  },
  "game": "tw2004",
- "measuredAt": "2027-01-02T08:35:08Z",
+ "measuredAt": "2027-01-02T08:38:43Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2027-01-02T08:34:03Z",
-  "revision": "1e2e554e7f1b75973cf65f073a304ee7386d08b9",
-  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53272894218",
-  "title": "Merge pull request #150 from mitsevox/claude/project-thread-cuuk5v",
-  "url": "https://github.com/mitsevox/tw2004/commit/1e2e554e7f1b75973cf65f073a304ee7386d08b9"
+  "committedAt": "2027-01-02T08:37:43Z",
+  "revision": "db1b92db71202f3776623a3d83bf6701058b1d4f",
+  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53273265675",
+  "title": "Merge pull request #151 from mitsevox/claude/project-thread-rkv2i9",
+  "url": "https://github.com/mitsevox/tw2004/commit/db1b92db71202f3776623a3d83bf6701058b1d4f"
  },
  "summary": {
   "code": {
@@ -31,13 +31,13 @@
    "total": 1078851
   },
   "files": {
-   "exact": 450,
-   "named": 450,
-   "total": 450
+   "exact": 451,
+   "named": 451,
+   "total": 451
   },
   "functions": {
    "exact": 7647,
-   "named": 7539,
+   "named": 7594,
    "total": 7647
   }
  },
