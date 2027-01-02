@@ -1,21 +1,21 @@
 {
  "digests": {
-  "history.json": "c9dd3de8746a3cca",
-  "map.json": "3e8d1549726a80ee"
+  "history.json": "76c68235e9c1f2ad",
+  "map.json": "0e497873c2392e07"
  },
  "game": "tw2004",
- "measuredAt": "2027-01-02T09:27:54Z",
+ "measuredAt": "2027-01-02T09:34:59Z",
  "modules": {
   "contributors": null,
   "map": "map.json"
  },
  "schema": 1,
  "source": {
-  "committedAt": "2027-01-02T09:26:54Z",
-  "revision": "4d55d32e97cebfea8e592577769dd31be9c5c31d",
-  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53278329786",
-  "title": "Merge pull request #160 from mitsevox/claude/project-thread-bwg6t7",
-  "url": "https://github.com/mitsevox/tw2004/commit/4d55d32e97cebfea8e592577769dd31be9c5c31d"
+  "committedAt": "2027-01-02T09:34:09Z",
+  "revision": "e1f961eb268edfec922e403f9c7275ae3b18c31b",
+  "runUrl": "https://github.com/mitsevox/tw2004/actions/runs/53279074980",
+  "title": "Merge pull request #161 from mitsevox/claude/project-thread-cuuk5v",
+  "url": "https://github.com/mitsevox/tw2004/commit/e1f961eb268edfec922e403f9c7275ae3b18c31b"
  },
  "summary": {
   "code": {
@@ -37,7 +37,7 @@
   },
   "functions": {
    "exact": 7647,
-   "named": 7635,
+   "named": 7638,
    "total": 7647
   }
  },
